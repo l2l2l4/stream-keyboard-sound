@@ -1,0 +1,2039 @@
+{"t": 9784.550382, "type": "start"}
+{"t": 9790.940767, "type": "press", "id": 0, "key": "j", "ch": "j", "item": "D091", "rep": 1, "pos": 0}
+{"t": 9791.002158, "type": "release", "id": 0}
+{"t": 9791.130367, "type": "press", "id": 1, "key": "l", "ch": "l", "item": "D091", "rep": 1, "pos": 1}
+{"t": 9791.226084, "type": "release", "id": 1}
+{"t": 9791.554255, "type": "press", "id": 2, "key": "n", "ch": "n", "item": "D091", "rep": 1, "pos": 2}
+{"t": 9791.650581, "type": "release", "id": 2}
+{"t": 9791.850146, "type": "press", "id": 3, "key": "t", "ch": "t", "item": "D091", "rep": 1, "pos": 3}
+{"t": 9791.946103, "type": "release", "id": 3}
+{"t": 9792.170088, "type": "press", "id": 4, "key": "x", "ch": "x", "item": "D091", "rep": 1, "pos": 4}
+{"t": 9792.30602, "type": "release", "id": 4}
+{"t": 9792.924525, "type": "press", "id": 5, "key": "i", "ch": "i", "item": "D091", "rep": 1, "pos": 5}
+{"t": 9793.018514, "type": "release", "id": 5}
+{"t": 9793.114039, "type": "press", "id": 6, "key": "l", "ch": "l", "item": "D091", "rep": 1, "pos": 6}
+{"t": 9793.210692, "type": "release", "id": 6}
+{"t": 9793.706137, "type": "other", "name": "backspace", "item": "D091"}
+{"t": 9793.93081, "type": "press", "id": 7, "key": "1", "ch": "1", "item": "D091", "rep": 1, "pos": 6}
+{"t": 9794.02596, "type": "release", "id": 7}
+{"t": 9794.162102, "type": "press", "id": 8, "key": "l", "ch": "l", "item": "D091", "rep": 1, "pos": 7}
+{"t": 9794.258159, "type": "release", "id": 8}
+{"t": 9794.419191, "type": "other", "name": "backspace", "item": "D091"}
+{"t": 9794.546181, "type": "press", "id": 9, "key": "e", "ch": "e", "item": "D091", "rep": 1, "pos": 7}
+{"t": 9794.610055, "type": "release", "id": 9}
+{"t": 9794.682166, "type": "other", "name": "enter", "item": "D091"}
+{"t": 9794.682166, "type": "item", "item": "D091", "rep": 1, "kind": "pw", "text": "jlntxi1e", "chars": "jlntxi1e", "kept": [0, 1, 2, 3, 4, 5, 7, 9], "pressed": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], "backs": 2, "first": 9790.940767}
+{"t": 9796.042154, "type": "press", "id": 10, "key": "l", "ch": "l", "item": "D016", "rep": 1, "pos": 0}
+{"t": 9796.17223, "type": "release", "id": 10}
+{"t": 9796.306313, "type": "press", "id": 11, "key": "6", "ch": "6", "item": "D016", "rep": 1, "pos": 1}
+{"t": 9796.402064, "type": "release", "id": 11}
+{"t": 9797.018432, "type": "press", "id": 12, "key": "a", "ch": "a", "item": "D016", "rep": 1, "pos": 2}
+{"t": 9797.14607, "type": "release", "id": 12}
+{"t": 9797.740093, "type": "press", "id": 13, "key": "9", "ch": "9", "item": "D016", "rep": 1, "pos": 3}
+{"t": 9797.834187, "type": "release", "id": 13}
+{"t": 9797.994082, "type": "press", "id": 14, "key": "q", "ch": "q", "item": "D016", "rep": 1, "pos": 4}
+{"t": 9798.090059, "type": "release", "id": 14}
+{"t": 9798.938133, "type": "press", "id": 15, "key": "h", "ch": "h", "item": "D016", "rep": 1, "pos": 5}
+{"t": 9799.002087, "type": "release", "id": 15}
+{"t": 9799.17017, "type": "press", "id": 16, "key": "m", "ch": "m", "item": "D016", "rep": 1, "pos": 6}
+{"t": 9799.266052, "type": "release", "id": 16}
+{"t": 9799.554442, "type": "other", "name": "backspace", "item": "D016"}
+{"t": 9799.754089, "type": "other", "name": "backspace", "item": "D016"}
+{"t": 9800.338099, "type": "press", "id": 17, "key": "j", "ch": "j", "item": "D016", "rep": 1, "pos": 5}
+{"t": 9800.402037, "type": "release", "id": 17}
+{"t": 9800.498065, "type": "press", "id": 18, "key": "m", "ch": "m", "item": "D016", "rep": 1, "pos": 6}
+{"t": 9800.594108, "type": "release", "id": 18}
+{"t": 9800.698095, "type": "press", "id": 19, "key": "q", "ch": "q", "item": "D016", "rep": 1, "pos": 7}
+{"t": 9800.793969, "type": "release", "id": 19}
+{"t": 9800.922656, "type": "other", "name": "enter", "item": "D016"}
+{"t": 9800.922656, "type": "item", "item": "D016", "rep": 1, "kind": "pw", "text": "l6a9qjmq", "chars": "l6a9qjmq", "kept": [10, 11, 12, 13, 14, 17, 18, 19], "pressed": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19], "backs": 2, "first": 9796.042154}
+{"t": 9802.130133, "type": "press", "id": 20, "key": "2", "ch": "2", "item": "D028", "rep": 1, "pos": 0}
+{"t": 9802.22618, "type": "release", "id": 20}
+{"t": 9802.354117, "type": "press", "id": 21, "key": "5", "ch": "5", "item": "D028", "rep": 1, "pos": 1}
+{"t": 9802.45009, "type": "release", "id": 21}
+{"t": 9802.586434, "type": "press", "id": 22, "key": "6", "ch": "6", "item": "D028", "rep": 1, "pos": 2}
+{"t": 9802.682013, "type": "release", "id": 22}
+{"t": 9803.786397, "type": "press", "id": 23, "key": "n", "ch": "n", "item": "D028", "rep": 1, "pos": 3}
+{"t": 9803.884288, "type": "release", "id": 23}
+{"t": 9804.082101, "type": "press", "id": 24, "key": "0", "ch": "0", "item": "D028", "rep": 1, "pos": 4}
+{"t": 9804.178099, "type": "release", "id": 24}
+{"t": 9804.826092, "type": "press", "id": 25, "key": "t", "ch": "t", "item": "D028", "rep": 1, "pos": 5}
+{"t": 9804.922054, "type": "release", "id": 25}
+{"t": 9805.547105, "type": "press", "id": 26, "key": "5", "ch": "5", "item": "D028", "rep": 1, "pos": 6}
+{"t": 9805.642249, "type": "release", "id": 26}
+{"t": 9805.834335, "type": "press", "id": 27, "key": "q", "ch": "q", "item": "D028", "rep": 1, "pos": 7}
+{"t": 9805.898042, "type": "release", "id": 27}
+{"t": 9806.130116, "type": "other", "name": "enter", "item": "D028"}
+{"t": 9806.130116, "type": "item", "item": "D028", "rep": 1, "kind": "pw", "text": "256n0t5q", "chars": "256n0t5q", "kept": [20, 21, 22, 23, 24, 25, 26, 27], "pressed": [20, 21, 22, 23, 24, 25, 26, 27], "backs": 0, "first": 9802.130133}
+{"t": 9807.170089, "type": "press", "id": 28, "key": "m", "ch": "m", "item": "D042", "rep": 1, "pos": 0}
+{"t": 9807.265986, "type": "release", "id": 28}
+{"t": 9807.466128, "type": "press", "id": 29, "key": "z", "ch": "z", "item": "D042", "rep": 1, "pos": 1}
+{"t": 9807.522079, "type": "release", "id": 29}
+{"t": 9807.72207, "type": "press", "id": 30, "key": "u", "ch": "u", "item": "D042", "rep": 1, "pos": 2}
+{"t": 9807.818277, "type": "release", "id": 30}
+{"t": 9808.826195, "type": "press", "id": 31, "key": "t", "ch": "t", "item": "D042", "rep": 1, "pos": 3}
+{"t": 9808.922028, "type": "release", "id": 31}
+{"t": 9808.996303, "type": "press", "id": 32, "key": "u", "ch": "u", "item": "D042", "rep": 1, "pos": 4}
+{"t": 9809.090037, "type": "release", "id": 32}
+{"t": 9809.25003, "type": "press", "id": 33, "key": "o", "ch": "o", "item": "D042", "rep": 1, "pos": 5}
+{"t": 9809.346046, "type": "release", "id": 33}
+{"t": 9810.13014, "type": "press", "id": 34, "key": "7", "ch": "7", "item": "D042", "rep": 1, "pos": 6}
+{"t": 9810.226135, "type": "release", "id": 34}
+{"t": 9810.386144, "type": "press", "id": 35, "key": "3", "ch": "3", "item": "D042", "rep": 1, "pos": 7}
+{"t": 9810.449984, "type": "release", "id": 35}
+{"t": 9810.554225, "type": "other", "name": "enter", "item": "D042"}
+{"t": 9810.554225, "type": "item", "item": "D042", "rep": 1, "kind": "pw", "text": "mzutuo73", "chars": "mzutuo73", "kept": [28, 29, 30, 31, 32, 33, 34, 35], "pressed": [28, 29, 30, 31, 32, 33, 34, 35], "backs": 0, "first": 9807.170089}
+{"t": 9812.540361, "type": "press", "id": 36, "key": "x", "ch": "x", "item": "D039", "rep": 1, "pos": 0}
+{"t": 9812.6342, "type": "release", "id": 36}
+{"t": 9812.762175, "type": "press", "id": 37, "key": "h", "ch": "h", "item": "D039", "rep": 1, "pos": 1}
+{"t": 9812.858082, "type": "release", "id": 37}
+{"t": 9813.026381, "type": "press", "id": 38, "key": "q", "ch": "q", "item": "D039", "rep": 1, "pos": 2}
+{"t": 9813.090016, "type": "release", "id": 38}
+{"t": 9813.738031, "type": "press", "id": 39, "key": "9", "ch": "9", "item": "D039", "rep": 1, "pos": 3}
+{"t": 9813.834379, "type": "release", "id": 39}
+{"t": 9814.066604, "type": "press", "id": 40, "key": "n", "ch": "n", "item": "D039", "rep": 1, "pos": 4}
+{"t": 9814.162111, "type": "release", "id": 40}
+{"t": 9814.748822, "type": "press", "id": 41, "key": "d", "ch": "d", "item": "D039", "rep": 1, "pos": 5}
+{"t": 9814.81043, "type": "release", "id": 41}
+{"t": 9815.370098, "type": "press", "id": 42, "key": "t", "ch": "t", "item": "D039", "rep": 1, "pos": 6}
+{"t": 9815.43417, "type": "release", "id": 42}
+{"t": 9815.562469, "type": "press", "id": 43, "key": "1", "ch": "1", "item": "D039", "rep": 1, "pos": 7}
+{"t": 9815.626074, "type": "release", "id": 43}
+{"t": 9815.690108, "type": "other", "name": "enter", "item": "D039"}
+{"t": 9815.690108, "type": "item", "item": "D039", "rep": 1, "kind": "pw", "text": "xhq9ndt1", "chars": "xhq9ndt1", "kept": [36, 37, 38, 39, 40, 41, 42, 43], "pressed": [36, 37, 38, 39, 40, 41, 42, 43], "backs": 0, "first": 9812.540361}
+{"t": 9816.442068, "type": "press", "id": 44, "key": "r", "ch": "r", "item": "D055", "rep": 1, "pos": 0}
+{"t": 9816.50648, "type": "release", "id": 44}
+{"t": 9817.450222, "type": "press", "id": 45, "key": "0", "ch": "0", "item": "D055", "rep": 1, "pos": 1}
+{"t": 9817.514195, "type": "release", "id": 45}
+{"t": 9817.674147, "type": "press", "id": 46, "key": "g", "ch": "g", "item": "D055", "rep": 1, "pos": 2}
+{"t": 9817.77805, "type": "release", "id": 46}
+{"t": 9818.882183, "type": "press", "id": 47, "key": "i", "ch": "i", "item": "D055", "rep": 1, "pos": 3}
+{"t": 9818.97797, "type": "release", "id": 47}
+{"t": 9819.074022, "type": "press", "id": 48, "key": "g", "ch": "g", "item": "D055", "rep": 1, "pos": 4}
+{"t": 9819.170046, "type": "release", "id": 48}
+{"t": 9819.434779, "type": "press", "id": 49, "key": "6", "ch": "6", "item": "D055", "rep": 1, "pos": 5}
+{"t": 9819.498055, "type": "release", "id": 49}
+{"t": 9820.082887, "type": "press", "id": 50, "key": "2", "ch": "2", "item": "D055", "rep": 1, "pos": 6}
+{"t": 9820.178061, "type": "release", "id": 50}
+{"t": 9820.382136, "type": "press", "id": 51, "key": "k", "ch": "k", "item": "D055", "rep": 1, "pos": 7}
+{"t": 9820.442061, "type": "release", "id": 51}
+{"t": 9820.634406, "type": "other", "name": "enter", "item": "D055"}
+{"t": 9820.634406, "type": "item", "item": "D055", "rep": 1, "kind": "pw", "text": "r0gig62k", "chars": "r0gig62k", "kept": [44, 45, 46, 47, 48, 49, 50, 51], "pressed": [44, 45, 46, 47, 48, 49, 50, 51], "backs": 0, "first": 9816.442068}
+{"t": 9822.202126, "type": "press", "id": 52, "key": "1", "ch": "1", "item": "D090", "rep": 1, "pos": 0}
+{"t": 9822.297988, "type": "release", "id": 52}
+{"t": 9822.586075, "type": "press", "id": 53, "key": "4", "ch": "4", "item": "D090", "rep": 1, "pos": 1}
+{"t": 9822.6501, "type": "release", "id": 53}
+{"t": 9823.498053, "type": "press", "id": 54, "key": "k", "ch": "k", "item": "D090", "rep": 1, "pos": 2}
+{"t": 9823.626051, "type": "release", "id": 54}
+{"t": 9823.826084, "type": "press", "id": 55, "key": "y", "ch": "y", "item": "D090", "rep": 1, "pos": 3}
+{"t": 9823.890036, "type": "release", "id": 55}
+{"t": 9824.674018, "type": "press", "id": 56, "key": "i", "ch": "i", "item": "D090", "rep": 1, "pos": 4}
+{"t": 9824.80225, "type": "release", "id": 56}
+{"t": 9824.898138, "type": "press", "id": 57, "key": "a", "ch": "a", "item": "D090", "rep": 1, "pos": 5}
+{"t": 9825.026056, "type": "release", "id": 57}
+{"t": 9825.165224, "type": "press", "id": 58, "key": "s", "ch": "s", "item": "D090", "rep": 1, "pos": 6}
+{"t": 9825.258096, "type": "release", "id": 58}
+{"t": 9825.354718, "type": "press", "id": 59, "key": "w", "ch": "w", "item": "D090", "rep": 1, "pos": 7}
+{"t": 9825.450119, "type": "release", "id": 59}
+{"t": 9825.746512, "type": "other", "name": "enter", "item": "D090"}
+{"t": 9825.746512, "type": "item", "item": "D090", "rep": 1, "kind": "pw", "text": "14kyiasw", "chars": "14kyiasw", "kept": [52, 53, 54, 55, 56, 57, 58, 59], "pressed": [52, 53, 54, 55, 56, 57, 58, 59], "backs": 0, "first": 9822.202126}
+{"t": 9826.690116, "type": "press", "id": 60, "key": "3", "ch": "3", "item": "D102", "rep": 1, "pos": 0}
+{"t": 9826.786096, "type": "release", "id": 60}
+{"t": 9826.94604, "type": "press", "id": 61, "key": "e", "ch": "e", "item": "D102", "rep": 1, "pos": 1}
+{"t": 9827.042032, "type": "release", "id": 61}
+{"t": 9828.058192, "type": "press", "id": 62, "key": "5", "ch": "5", "item": "D102", "rep": 1, "pos": 2}
+{"t": 9828.154003, "type": "release", "id": 62}
+{"t": 9828.314038, "type": "press", "id": 63, "key": "4", "ch": "4", "item": "D102", "rep": 1, "pos": 3}
+{"t": 9828.410106, "type": "release", "id": 63}
+{"t": 9829.162617, "type": "press", "id": 64, "key": "b", "ch": "b", "item": "D102", "rep": 1, "pos": 4}
+{"t": 9829.226068, "type": "release", "id": 64}
+{"t": 9829.322193, "type": "press", "id": 65, "key": "b", "ch": "b", "item": "D102", "rep": 1, "pos": 5}
+{"t": 9829.386041, "type": "release", "id": 65}
+{"t": 9829.650027, "type": "press", "id": 66, "key": "0", "ch": "0", "item": "D102", "rep": 1, "pos": 6}
+{"t": 9829.71398, "type": "release", "id": 66}
+{"t": 9830.01019, "type": "press", "id": 67, "key": "4", "ch": "4", "item": "D102", "rep": 1, "pos": 7}
+{"t": 9830.066051, "type": "release", "id": 67}
+{"t": 9830.202183, "type": "other", "name": "enter", "item": "D102"}
+{"t": 9830.202183, "type": "item", "item": "D102", "rep": 1, "kind": "pw", "text": "3e54bb04", "chars": "3e54bb04", "kept": [60, 61, 62, 63, 64, 65, 66, 67], "pressed": [60, 61, 62, 63, 64, 65, 66, 67], "backs": 0, "first": 9826.690116}
+{"t": 9831.082155, "type": "press", "id": 68, "key": "q", "ch": "q", "item": "D030", "rep": 1, "pos": 0}
+{"t": 9831.178083, "type": "release", "id": 68}
+{"t": 9831.474388, "type": "press", "id": 69, "key": "u", "ch": "u", "item": "D030", "rep": 1, "pos": 1}
+{"t": 9831.570321, "type": "release", "id": 69}
+{"t": 9831.826124, "type": "press", "id": 70, "key": "c", "ch": "c", "item": "D030", "rep": 1, "pos": 2}
+{"t": 9831.921952, "type": "release", "id": 70}
+{"t": 9832.314175, "type": "press", "id": 71, "key": "q", "ch": "q", "item": "D030", "rep": 1, "pos": 3}
+{"t": 9832.41022, "type": "release", "id": 71}
+{"t": 9832.67413, "type": "press", "id": 72, "key": "z", "ch": "z", "item": "D030", "rep": 1, "pos": 4}
+{"t": 9832.738125, "type": "release", "id": 72}
+{"t": 9833.746158, "type": "press", "id": 73, "key": "8", "ch": "8", "item": "D030", "rep": 1, "pos": 5}
+{"t": 9833.810038, "type": "release", "id": 73}
+{"t": 9834.010384, "type": "press", "id": 74, "key": "s", "ch": "s", "item": "D030", "rep": 1, "pos": 6}
+{"t": 9834.106079, "type": "release", "id": 74}
+{"t": 9835.114219, "type": "press", "id": 75, "key": "f", "ch": "f", "item": "D030", "rep": 1, "pos": 7}
+{"t": 9835.178255, "type": "release", "id": 75}
+{"t": 9835.306129, "type": "other", "name": "enter", "item": "D030"}
+{"t": 9835.306129, "type": "item", "item": "D030", "rep": 1, "kind": "pw", "text": "qucqz8sf", "chars": "qucqz8sf", "kept": [68, 69, 70, 71, 72, 73, 74, 75], "pressed": [68, 69, 70, 71, 72, 73, 74, 75], "backs": 0, "first": 9831.082155}
+{"t": 9836.482052, "type": "press", "id": 76, "key": "b", "ch": "b", "item": "D086", "rep": 1, "pos": 0}
+{"t": 9836.548781, "type": "release", "id": 76}
+{"t": 9836.804988, "type": "press", "id": 77, "key": "7", "ch": "7", "item": "D086", "rep": 1, "pos": 1}
+{"t": 9836.898157, "type": "release", "id": 77}
+{"t": 9838.074104, "type": "press", "id": 78, "key": "l", "ch": "l", "item": "D086", "rep": 1, "pos": 2}
+{"t": 9838.170169, "type": "release", "id": 78}
+{"t": 9838.533356, "type": "press", "id": 79, "key": "z", "ch": "z", "item": "D086", "rep": 1, "pos": 3}
+{"t": 9838.626083, "type": "release", "id": 79}
+{"t": 9839.378129, "type": "press", "id": 80, "key": "g", "ch": "g", "item": "D086", "rep": 1, "pos": 4}
+{"t": 9839.443011, "type": "release", "id": 80}
+{"t": 9839.538483, "type": "press", "id": 81, "key": "p", "ch": "p", "item": "D086", "rep": 1, "pos": 5}
+{"t": 9839.634377, "type": "release", "id": 81}
+{"t": 9840.282045, "type": "press", "id": 82, "key": "h", "ch": "h", "item": "D086", "rep": 1, "pos": 6}
+{"t": 9840.386189, "type": "release", "id": 82}
+{"t": 9840.514029, "type": "press", "id": 83, "key": "i", "ch": "i", "item": "D086", "rep": 1, "pos": 7}
+{"t": 9840.610093, "type": "release", "id": 83}
+{"t": 9840.706097, "type": "other", "name": "enter", "item": "D086"}
+{"t": 9840.706097, "type": "item", "item": "D086", "rep": 1, "kind": "pw", "text": "b7lzgphi", "chars": "b7lzgphi", "kept": [76, 77, 78, 79, 80, 81, 82, 83], "pressed": [76, 77, 78, 79, 80, 81, 82, 83], "backs": 0, "first": 9836.482052}
+{"t": 9842.106308, "type": "press", "id": 84, "key": "f", "ch": "f", "item": "D056", "rep": 1, "pos": 0}
+{"t": 9842.170324, "type": "release", "id": 84}
+{"t": 9842.40211, "type": "press", "id": 85, "key": "8", "ch": "8", "item": "D056", "rep": 1, "pos": 1}
+{"t": 9842.49813, "type": "release", "id": 85}
+{"t": 9843.738138, "type": "press", "id": 86, "key": "o", "ch": "o", "item": "D056", "rep": 1, "pos": 2}
+{"t": 9843.834367, "type": "release", "id": 86}
+{"t": 9844.058166, "type": "press", "id": 87, "key": "9", "ch": "9", "item": "D056", "rep": 1, "pos": 3}
+{"t": 9844.122027, "type": "release", "id": 87}
+{"t": 9844.354059, "type": "press", "id": 88, "key": "0", "ch": "0", "item": "D056", "rep": 1, "pos": 4}
+{"t": 9844.482049, "type": "release", "id": 88}
+{"t": 9844.874426, "type": "press", "id": 89, "key": "r", "ch": "r", "item": "D056", "rep": 1, "pos": 5}
+{"t": 9844.970116, "type": "release", "id": 89}
+{"t": 9845.098083, "type": "press", "id": 90, "key": "a", "ch": "a", "item": "D056", "rep": 1, "pos": 6}
+{"t": 9845.195203, "type": "release", "id": 90}
+{"t": 9845.234674, "type": "press", "id": 91, "key": "r", "ch": "r", "item": "D056", "rep": 1, "pos": 7}
+{"t": 9845.330095, "type": "release", "id": 91}
+{"t": 9845.426171, "type": "other", "name": "enter", "item": "D056"}
+{"t": 9845.426171, "type": "item", "item": "D056", "rep": 1, "kind": "pw", "text": "f8o90rar", "chars": "f8o90rar", "kept": [84, 85, 86, 87, 88, 89, 90, 91], "pressed": [84, 85, 86, 87, 88, 89, 90, 91], "backs": 0, "first": 9842.106308}
+{"t": 9846.466019, "type": "press", "id": 92, "key": "x", "ch": "x", "item": "D100", "rep": 1, "pos": 0}
+{"t": 9846.562003, "type": "release", "id": 92}
+{"t": 9846.76228, "type": "press", "id": 93, "key": "y", "ch": "y", "item": "D100", "rep": 1, "pos": 1}
+{"t": 9846.858058, "type": "release", "id": 93}
+{"t": 9848.05828, "type": "press", "id": 94, "key": "8", "ch": "8", "item": "D100", "rep": 1, "pos": 2}
+{"t": 9848.154075, "type": "release", "id": 94}
+{"t": 9848.515328, "type": "press", "id": 95, "key": "p", "ch": "p", "item": "D100", "rep": 1, "pos": 3}
+{"t": 9848.642072, "type": "release", "id": 95}
+{"t": 9850.114066, "type": "press", "id": 96, "key": "4", "ch": "4", "item": "D100", "rep": 1, "pos": 4}
+{"t": 9850.178027, "type": "release", "id": 96}
+{"t": 9850.434518, "type": "press", "id": 97, "key": "y", "ch": "y", "item": "D100", "rep": 1, "pos": 5}
+{"t": 9850.530076, "type": "release", "id": 97}
+{"t": 9851.899028, "type": "press", "id": 98, "key": "8", "ch": "8", "item": "D100", "rep": 1, "pos": 6}
+{"t": 9851.994493, "type": "release", "id": 98}
+{"t": 9852.226108, "type": "press", "id": 99, "key": "p", "ch": "p", "item": "D100", "rep": 1, "pos": 7}
+{"t": 9852.322017, "type": "release", "id": 99}
+{"t": 9852.418345, "type": "other", "name": "enter", "item": "D100"}
+{"t": 9852.418345, "type": "item", "item": "D100", "rep": 1, "kind": "pw", "text": "xy8p4y8p", "chars": "xy8p4y8p", "kept": [92, 93, 94, 95, 96, 97, 98, 99], "pressed": [92, 93, 94, 95, 96, 97, 98, 99], "backs": 0, "first": 9846.466019}
+{"t": 9853.594202, "type": "press", "id": 100, "key": "5", "ch": "5", "item": "D079", "rep": 1, "pos": 0}
+{"t": 9853.690055, "type": "release", "id": 100}
+{"t": 9853.946208, "type": "press", "id": 101, "key": "n", "ch": "n", "item": "D079", "rep": 1, "pos": 1}
+{"t": 9854.074103, "type": "release", "id": 101}
+{"t": 9854.274075, "type": "press", "id": 102, "key": "f", "ch": "f", "item": "D079", "rep": 1, "pos": 2}
+{"t": 9854.339217, "type": "release", "id": 102}
+{"t": 9854.466111, "type": "press", "id": 103, "key": "k", "ch": "k", "item": "D079", "rep": 1, "pos": 3}
+{"t": 9854.603024, "type": "release", "id": 103}
+{"t": 9855.706087, "type": "press", "id": 104, "key": "p", "ch": "p", "item": "D079", "rep": 1, "pos": 4}
+{"t": 9855.802036, "type": "release", "id": 104}
+{"t": 9855.930224, "type": "press", "id": 105, "key": "m", "ch": "m", "item": "D079", "rep": 1, "pos": 5}
+{"t": 9855.998302, "type": "release", "id": 105}
+{"t": 9856.874183, "type": "press", "id": 106, "key": "z", "ch": "z", "item": "D079", "rep": 1, "pos": 6}
+{"t": 9856.9785, "type": "release", "id": 106}
+{"t": 9856.978686, "type": "press", "id": 107, "key": "p", "ch": "p", "item": "D079", "rep": 1, "pos": 7}
+{"t": 9857.106075, "type": "release", "id": 107}
+{"t": 9857.266172, "type": "other", "name": "enter", "item": "D079"}
+{"t": 9857.266172, "type": "item", "item": "D079", "rep": 1, "kind": "pw", "text": "5nfkpmzp", "chars": "5nfkpmzp", "kept": [100, 101, 102, 103, 104, 105, 106, 107], "pressed": [100, 101, 102, 103, 104, 105, 106, 107], "backs": 0, "first": 9853.594202}
+{"t": 9858.402134, "type": "press", "id": 108, "key": "g", "ch": "g", "item": "D044", "rep": 1, "pos": 0}
+{"t": 9858.506851, "type": "release", "id": 108}
+{"t": 9858.730564, "type": "press", "id": 109, "key": "7", "ch": "7", "item": "D044", "rep": 1, "pos": 1}
+{"t": 9858.794062, "type": "release", "id": 109}
+{"t": 9859.866179, "type": "press", "id": 110, "key": "x", "ch": "x", "item": "D044", "rep": 1, "pos": 2}
+{"t": 9859.962061, "type": "release", "id": 110}
+{"t": 9860.650469, "type": "press", "id": 111, "key": "g", "ch": "g", "item": "D044", "rep": 1, "pos": 3}
+{"t": 9860.714017, "type": "release", "id": 111}
+{"t": 9860.810077, "type": "press", "id": 112, "key": "g", "ch": "g", "item": "D044", "rep": 1, "pos": 4}
+{"t": 9860.906049, "type": "release", "id": 112}
+{"t": 9861.56207, "type": "press", "id": 113, "key": "p", "ch": "p", "item": "D044", "rep": 1, "pos": 5}
+{"t": 9861.65809, "type": "release", "id": 113}
+{"t": 9861.890206, "type": "press", "id": 114, "key": "9", "ch": "9", "item": "D044", "rep": 1, "pos": 6}
+{"t": 9861.95561, "type": "release", "id": 114}
+{"t": 9862.050424, "type": "press", "id": 115, "key": "2", "ch": "2", "item": "D044", "rep": 1, "pos": 7}
+{"t": 9862.114164, "type": "release", "id": 115}
+{"t": 9862.146276, "type": "other", "name": "enter", "item": "D044"}
+{"t": 9862.146276, "type": "item", "item": "D044", "rep": 1, "kind": "pw", "text": "g7xggp92", "chars": "g7xggp92", "kept": [108, 109, 110, 111, 112, 113, 114, 115], "pressed": [108, 109, 110, 111, 112, 113, 114, 115], "backs": 0, "first": 9858.402134}
+{"t": 9863.354227, "type": "press", "id": 116, "key": "8", "ch": "8", "item": "D021", "rep": 1, "pos": 0}
+{"t": 9863.450566, "type": "release", "id": 116}
+{"t": 9864.746416, "type": "press", "id": 117, "key": "l", "ch": "l", "item": "D021", "rep": 1, "pos": 1}
+{"t": 9864.842208, "type": "release", "id": 117}
+{"t": 9865.138738, "type": "press", "id": 118, "key": "n", "ch": "n", "item": "D021", "rep": 1, "pos": 2}
+{"t": 9865.234167, "type": "release", "id": 118}
+{"t": 9865.30625, "type": "press", "id": 119, "key": "a", "ch": "a", "item": "D021", "rep": 1, "pos": 3}
+{"t": 9865.434223, "type": "release", "id": 119}
+{"t": 9866.378202, "type": "press", "id": 120, "key": "c", "ch": "c", "item": "D021", "rep": 1, "pos": 4}
+{"t": 9866.47485, "type": "release", "id": 120}
+{"t": 9866.698256, "type": "press", "id": 121, "key": "r", "ch": "r", "item": "D021", "rep": 1, "pos": 5}
+{"t": 9866.76204, "type": "release", "id": 121}
+{"t": 9866.834152, "type": "press", "id": 122, "key": "c", "ch": "c", "item": "D021", "rep": 1, "pos": 6}
+{"t": 9866.930529, "type": "release", "id": 122}
+{"t": 9866.930958, "type": "press", "id": 123, "key": "r", "ch": "r", "item": "D021", "rep": 1, "pos": 7}
+{"t": 9867.026084, "type": "release", "id": 123}
+{"t": 9867.386222, "type": "other", "name": "enter", "item": "D021"}
+{"t": 9867.386222, "type": "item", "item": "D021", "rep": 1, "kind": "pw", "text": "8lnacrcr", "chars": "8lnacrcr", "kept": [116, 117, 118, 119, 120, 121, 122, 123], "pressed": [116, 117, 118, 119, 120, 121, 122, 123], "backs": 0, "first": 9863.354227}
+{"t": 9868.458461, "type": "press", "id": 124, "key": "h", "ch": "h", "item": "D013", "rep": 1, "pos": 0}
+{"t": 9868.554442, "type": "release", "id": 124}
+{"t": 9869.074659, "type": "press", "id": 125, "key": "x", "ch": "x", "item": "D013", "rep": 1, "pos": 1}
+{"t": 9869.170387, "type": "release", "id": 125}
+{"t": 9869.370264, "type": "press", "id": 126, "key": "i", "ch": "i", "item": "D013", "rep": 1, "pos": 2}
+{"t": 9869.466108, "type": "release", "id": 126}
+{"t": 9870.146198, "type": "press", "id": 127, "key": "3", "ch": "3", "item": "D013", "rep": 1, "pos": 3}
+{"t": 9870.210306, "type": "release", "id": 127}
+{"t": 9870.346172, "type": "press", "id": 128, "key": "k", "ch": "k", "item": "D013", "rep": 1, "pos": 4}
+{"t": 9870.442065, "type": "release", "id": 128}
+{"t": 9870.539724, "type": "press", "id": 129, "key": "p", "ch": "p", "item": "D013", "rep": 1, "pos": 5}
+{"t": 9870.634097, "type": "release", "id": 129}
+{"t": 9871.322192, "type": "press", "id": 130, "key": "0", "ch": "0", "item": "D013", "rep": 1, "pos": 6}
+{"t": 9871.45043, "type": "release", "id": 130}
+{"t": 9871.610134, "type": "press", "id": 131, "key": "3", "ch": "3", "item": "D013", "rep": 1, "pos": 7}
+{"t": 9871.706066, "type": "release", "id": 131}
+{"t": 9871.746115, "type": "other", "name": "enter", "item": "D013"}
+{"t": 9871.746115, "type": "item", "item": "D013", "rep": 1, "kind": "pw", "text": "hxi3kp03", "chars": "hxi3kp03", "kept": [124, 125, 126, 127, 128, 129, 130, 131], "pressed": [124, 125, 126, 127, 128, 129, 130, 131], "backs": 0, "first": 9868.458461}
+{"t": 9872.690267, "type": "press", "id": 132, "key": "k", "ch": "k", "item": "D043", "rep": 1, "pos": 0}
+{"t": 9872.786308, "type": "release", "id": 132}
+{"t": 9873.012496, "type": "press", "id": 133, "key": "f", "ch": "f", "item": "D043", "rep": 1, "pos": 1}
+{"t": 9873.074025, "type": "release", "id": 133}
+{"t": 9874.018078, "type": "press", "id": 134, "key": "9", "ch": "9", "item": "D043", "rep": 1, "pos": 2}
+{"t": 9874.11407, "type": "release", "id": 134}
+{"t": 9874.314128, "type": "press", "id": 135, "key": "e", "ch": "e", "item": "D043", "rep": 1, "pos": 3}
+{"t": 9874.41015, "type": "release", "id": 135}
+{"t": 9876.066241, "type": "press", "id": 136, "key": "g", "ch": "g", "item": "D043", "rep": 1, "pos": 4}
+{"t": 9876.162106, "type": "release", "id": 136}
+{"t": 9876.298328, "type": "press", "id": 137, "key": "j", "ch": "j", "item": "D043", "rep": 1, "pos": 5}
+{"t": 9876.426068, "type": "release", "id": 137}
+{"t": 9877.242272, "type": "press", "id": 138, "key": "d", "ch": "d", "item": "D043", "rep": 1, "pos": 6}
+{"t": 9877.30612, "type": "release", "id": 138}
+{"t": 9877.498082, "type": "press", "id": 139, "key": "h", "ch": "h", "item": "D043", "rep": 1, "pos": 7}
+{"t": 9877.594169, "type": "release", "id": 139}
+{"t": 9877.730135, "type": "other", "name": "enter", "item": "D043"}
+{"t": 9877.730135, "type": "item", "item": "D043", "rep": 1, "kind": "pw", "text": "kf9egjdh", "chars": "kf9egjdh", "kept": [132, 133, 134, 135, 136, 137, 138, 139], "pressed": [132, 133, 134, 135, 136, 137, 138, 139], "backs": 0, "first": 9872.690267}
+{"t": 9878.866135, "type": "press", "id": 140, "key": "7", "ch": "7", "item": "D085", "rep": 1, "pos": 0}
+{"t": 9878.962194, "type": "release", "id": 140}
+{"t": 9879.162227, "type": "press", "id": 141, "key": "u", "ch": "u", "item": "D085", "rep": 1, "pos": 1}
+{"t": 9879.226139, "type": "release", "id": 141}
+{"t": 9879.586158, "type": "press", "id": 142, "key": "i", "ch": "i", "item": "D085", "rep": 1, "pos": 2}
+{"t": 9879.682101, "type": "release", "id": 142}
+{"t": 9880.330127, "type": "press", "id": 143, "key": "n", "ch": "n", "item": "D085", "rep": 1, "pos": 3}
+{"t": 9880.426122, "type": "release", "id": 143}
+{"t": 9880.946064, "type": "press", "id": 144, "key": "r", "ch": "r", "item": "D085", "rep": 1, "pos": 4}
+{"t": 9881.042053, "type": "release", "id": 144}
+{"t": 9881.794138, "type": "press", "id": 145, "key": "h", "ch": "h", "item": "D085", "rep": 1, "pos": 5}
+{"t": 9881.890085, "type": "release", "id": 145}
+{"t": 9882.090173, "type": "press", "id": 146, "key": "v", "ch": "v", "item": "D085", "rep": 1, "pos": 6}
+{"t": 9882.186109, "type": "release", "id": 146}
+{"t": 9882.314029, "type": "press", "id": 147, "key": "y", "ch": "y", "item": "D085", "rep": 1, "pos": 7}
+{"t": 9882.410094, "type": "release", "id": 147}
+{"t": 9882.5786, "type": "other", "name": "enter", "item": "D085"}
+{"t": 9882.5786, "type": "item", "item": "D085", "rep": 1, "kind": "pw", "text": "7uinrhvy", "chars": "7uinrhvy", "kept": [140, 141, 142, 143, 144, 145, 146, 147], "pressed": [140, 141, 142, 143, 144, 145, 146, 147], "backs": 0, "first": 9878.866135}
+{"t": 9883.618635, "type": "press", "id": 148, "key": "a", "ch": "a", "item": "D004", "rep": 1, "pos": 0}
+{"t": 9883.714186, "type": "release", "id": 148}
+{"t": 9883.874095, "type": "press", "id": 149, "key": "j", "ch": "j", "item": "D004", "rep": 1, "pos": 1}
+{"t": 9883.970229, "type": "release", "id": 149}
+{"t": 9884.170396, "type": "press", "id": 150, "key": "2", "ch": "2", "item": "D004", "rep": 1, "pos": 2}
+{"t": 9884.234233, "type": "release", "id": 150}
+{"t": 9884.426146, "type": "press", "id": 151, "key": "e", "ch": "e", "item": "D004", "rep": 1, "pos": 3}
+{"t": 9884.530113, "type": "release", "id": 151}
+{"t": 9885.146109, "type": "press", "id": 152, "key": "s", "ch": "s", "item": "D004", "rep": 1, "pos": 4}
+{"t": 9885.210172, "type": "release", "id": 152}
+{"t": 9885.338208, "type": "press", "id": 153, "key": "f", "ch": "f", "item": "D004", "rep": 1, "pos": 5}
+{"t": 9885.43413, "type": "release", "id": 153}
+{"t": 9885.538521, "type": "press", "id": 154, "key": "f", "ch": "f", "item": "D004", "rep": 1, "pos": 6}
+{"t": 9885.602075, "type": "release", "id": 154}
+{"t": 9885.698145, "type": "press", "id": 155, "key": "q", "ch": "q", "item": "D004", "rep": 1, "pos": 7}
+{"t": 9885.79405, "type": "release", "id": 155}
+{"t": 9885.858296, "type": "other", "name": "enter", "item": "D004"}
+{"t": 9885.858296, "type": "item", "item": "D004", "rep": 1, "kind": "pw", "text": "aj2esffq", "chars": "aj2esffq", "kept": [148, 149, 150, 151, 152, 153, 154, 155], "pressed": [148, 149, 150, 151, 152, 153, 154, 155], "backs": 0, "first": 9883.618635}
+{"t": 9886.738223, "type": "press", "id": 156, "key": "e", "ch": "e", "item": "D083", "rep": 1, "pos": 0}
+{"t": 9886.866113, "type": "release", "id": 156}
+{"t": 9887.002164, "type": "press", "id": 157, "key": "f", "ch": "f", "item": "D083", "rep": 1, "pos": 1}
+{"t": 9887.09831, "type": "release", "id": 157}
+{"t": 9887.714152, "type": "press", "id": 158, "key": "z", "ch": "z", "item": "D083", "rep": 1, "pos": 2}
+{"t": 9887.842294, "type": "release", "id": 158}
+{"t": 9888.01273, "type": "press", "id": 159, "key": "m", "ch": "m", "item": "D083", "rep": 1, "pos": 3}
+{"t": 9888.10603, "type": "release", "id": 159}
+{"t": 9889.274142, "type": "press", "id": 160, "key": "7", "ch": "7", "item": "D083", "rep": 1, "pos": 4}
+{"t": 9889.370392, "type": "release", "id": 160}
+{"t": 9889.666265, "type": "press", "id": 161, "key": "t", "ch": "t", "item": "D083", "rep": 1, "pos": 5}
+{"t": 9889.730082, "type": "release", "id": 161}
+{"t": 9890.706114, "type": "press", "id": 162, "key": "d", "ch": "d", "item": "D083", "rep": 1, "pos": 6}
+{"t": 9890.80408, "type": "release", "id": 162}
+{"t": 9890.906181, "type": "press", "id": 163, "key": "2", "ch": "2", "item": "D083", "rep": 1, "pos": 7}
+{"t": 9891.002159, "type": "release", "id": 163}
+{"t": 9891.066731, "type": "other", "name": "enter", "item": "D083"}
+{"t": 9891.066731, "type": "item", "item": "D083", "rep": 1, "kind": "pw", "text": "efzm7td2", "chars": "efzm7td2", "kept": [156, 157, 158, 159, 160, 161, 162, 163], "pressed": [156, 157, 158, 159, 160, 161, 162, 163], "backs": 0, "first": 9886.738223}
+{"t": 9892.042265, "type": "press", "id": 164, "key": "n", "ch": "n", "item": "D097", "rep": 1, "pos": 0}
+{"t": 9892.138155, "type": "release", "id": 164}
+{"t": 9892.274099, "type": "press", "id": 165, "key": "i", "ch": "i", "item": "D097", "rep": 1, "pos": 1}
+{"t": 9892.402125, "type": "release", "id": 165}
+{"t": 9893.146212, "type": "press", "id": 166, "key": "g", "ch": "g", "item": "D097", "rep": 1, "pos": 2}
+{"t": 9893.242176, "type": "release", "id": 166}
+{"t": 9893.346068, "type": "press", "id": 167, "key": "a", "ch": "a", "item": "D097", "rep": 1, "pos": 3}
+{"t": 9893.442076, "type": "release", "id": 167}
+{"t": 9893.802383, "type": "press", "id": 168, "key": "4", "ch": "4", "item": "D097", "rep": 1, "pos": 4}
+{"t": 9893.868107, "type": "release", "id": 168}
+{"t": 9895.002189, "type": "press", "id": 169, "key": "j", "ch": "j", "item": "D097", "rep": 1, "pos": 5}
+{"t": 9895.098155, "type": "release", "id": 169}
+{"t": 9895.266438, "type": "press", "id": 170, "key": "i", "ch": "i", "item": "D097", "rep": 1, "pos": 6}
+{"t": 9895.362176, "type": "release", "id": 170}
+{"t": 9896.042203, "type": "press", "id": 171, "key": "9", "ch": "9", "item": "D097", "rep": 1, "pos": 7}
+{"t": 9896.106126, "type": "release", "id": 171}
+{"t": 9896.274241, "type": "other", "name": "enter", "item": "D097"}
+{"t": 9896.274241, "type": "item", "item": "D097", "rep": 1, "kind": "pw", "text": "niga4ji9", "chars": "niga4ji9", "kept": [164, 165, 166, 167, 168, 169, 170, 171], "pressed": [164, 165, 166, 167, 168, 169, 170, 171], "backs": 0, "first": 9892.042265}
+{"t": 9897.378215, "type": "press", "id": 172, "key": "b", "ch": "b", "item": "D067", "rep": 1, "pos": 0}
+{"t": 9897.474106, "type": "release", "id": 172}
+{"t": 9897.738172, "type": "press", "id": 173, "key": "h", "ch": "h", "item": "D067", "rep": 1, "pos": 1}
+{"t": 9897.834164, "type": "release", "id": 173}
+{"t": 9899.362201, "type": "press", "id": 174, "key": "b", "ch": "b", "item": "D067", "rep": 1, "pos": 2}
+{"t": 9899.458186, "type": "release", "id": 174}
+{"t": 9899.690145, "type": "press", "id": 175, "key": "w", "ch": "w", "item": "D067", "rep": 1, "pos": 3}
+{"t": 9899.786346, "type": "release", "id": 175}
+{"t": 9900.306107, "type": "other", "name": "backspace", "item": "D067"}
+{"t": 9900.530137, "type": "press", "id": 176, "key": "g", "ch": "g", "item": "D067", "rep": 1, "pos": 3}
+{"t": 9900.667099, "type": "release", "id": 176}
+{"t": 9900.668183, "type": "press", "id": 177, "key": "w", "ch": "w", "item": "D067", "rep": 1, "pos": 4}
+{"t": 9900.762177, "type": "release", "id": 177}
+{"t": 9901.610119, "type": "press", "id": 178, "key": "h", "ch": "h", "item": "D067", "rep": 1, "pos": 5}
+{"t": 9901.706087, "type": "release", "id": 178}
+{"t": 9902.02612, "type": "press", "id": 179, "key": "1", "ch": "1", "item": "D067", "rep": 1, "pos": 6}
+{"t": 9902.122111, "type": "release", "id": 179}
+{"t": 9902.906647, "type": "press", "id": 180, "key": "z", "ch": "z", "item": "D067", "rep": 1, "pos": 7}
+{"t": 9902.970125, "type": "release", "id": 180}
+{"t": 9903.074173, "type": "other", "name": "enter", "item": "D067"}
+{"t": 9903.074173, "type": "item", "item": "D067", "rep": 1, "kind": "pw", "text": "bhbgwh1z", "chars": "bhbgwh1z", "kept": [172, 173, 174, 176, 177, 178, 179, 180], "pressed": [172, 173, 174, 175, 176, 177, 178, 179, 180], "backs": 1, "first": 9897.378215}
+{"t": 9904.010385, "type": "press", "id": 181, "key": "z", "ch": "z", "item": "D031", "rep": 1, "pos": 0}
+{"t": 9904.146135, "type": "release", "id": 181}
+{"t": 9904.244917, "type": "press", "id": 182, "key": "a", "ch": "a", "item": "D031", "rep": 1, "pos": 1}
+{"t": 9904.338557, "type": "release", "id": 182}
+{"t": 9905.154082, "type": "press", "id": 183, "key": "t", "ch": "t", "item": "D031", "rep": 1, "pos": 2}
+{"t": 9905.21816, "type": "release", "id": 183}
+{"t": 9905.442187, "type": "press", "id": 184, "key": "1", "ch": "1", "item": "D031", "rep": 1, "pos": 3}
+{"t": 9905.506187, "type": "release", "id": 184}
+{"t": 9905.610106, "type": "press", "id": 185, "key": "1", "ch": "1", "item": "D031", "rep": 1, "pos": 4}
+{"t": 9905.674132, "type": "release", "id": 185}
+{"t": 9906.034097, "type": "press", "id": 186, "key": "f", "ch": "f", "item": "D031", "rep": 1, "pos": 5}
+{"t": 9906.098035, "type": "release", "id": 186}
+{"t": 9906.490497, "type": "press", "id": 187, "key": "l", "ch": "l", "item": "D031", "rep": 1, "pos": 6}
+{"t": 9906.586232, "type": "release", "id": 187}
+{"t": 9907.106119, "type": "press", "id": 188, "key": "9", "ch": "9", "item": "D031", "rep": 1, "pos": 7}
+{"t": 9907.170274, "type": "release", "id": 188}
+{"t": 9907.330248, "type": "other", "name": "enter", "item": "D031"}
+{"t": 9907.330248, "type": "item", "item": "D031", "rep": 1, "kind": "pw", "text": "zat11fl9", "chars": "zat11fl9", "kept": [181, 182, 183, 184, 185, 186, 187, 188], "pressed": [181, 182, 183, 184, 185, 186, 187, 188], "backs": 0, "first": 9904.010385}
+{"t": 9909.378216, "type": "press", "id": 189, "key": "0", "ch": "0", "item": "D019", "rep": 1, "pos": 0}
+{"t": 9909.47418, "type": "release", "id": 189}
+{"t": 9909.803309, "type": "press", "id": 190, "key": "y", "ch": "y", "item": "D019", "rep": 1, "pos": 1}
+{"t": 9909.898142, "type": "release", "id": 190}
+{"t": 9910.618119, "type": "press", "id": 191, "key": "y", "ch": "y", "item": "D019", "rep": 1, "pos": 2}
+{"t": 9910.714173, "type": "release", "id": 191}
+{"t": 9910.946162, "type": "press", "id": 192, "key": "w", "ch": "w", "item": "D019", "rep": 1, "pos": 3}
+{"t": 9911.010217, "type": "release", "id": 192}
+{"t": 9911.170199, "type": "press", "id": 193, "key": "q", "ch": "q", "item": "D019", "rep": 1, "pos": 4}
+{"t": 9911.26638, "type": "release", "id": 193}
+{"t": 9911.498215, "type": "press", "id": 194, "key": "c", "ch": "c", "item": "D019", "rep": 1, "pos": 5}
+{"t": 9911.594143, "type": "release", "id": 194}
+{"t": 9912.667299, "type": "press", "id": 195, "key": "x", "ch": "x", "item": "D019", "rep": 1, "pos": 6}
+{"t": 9912.730296, "type": "release", "id": 195}
+{"t": 9912.794373, "type": "press", "id": 196, "key": "j", "ch": "j", "item": "D019", "rep": 1, "pos": 7}
+{"t": 9912.890133, "type": "release", "id": 196}
+{"t": 9913.026378, "type": "other", "name": "enter", "item": "D019"}
+{"t": 9913.026378, "type": "item", "item": "D019", "rep": 1, "kind": "pw", "text": "0yywqcxj", "chars": "0yywqcxj", "kept": [189, 190, 191, 192, 193, 194, 195, 196], "pressed": [189, 190, 191, 192, 193, 194, 195, 196], "backs": 0, "first": 9909.378216}
+{"t": 9914.394126, "type": "press", "id": 197, "key": "b", "ch": "b", "item": "D050", "rep": 1, "pos": 0}
+{"t": 9914.458159, "type": "release", "id": 197}
+{"t": 9915.530093, "type": "press", "id": 198, "key": "x", "ch": "x", "item": "D050", "rep": 1, "pos": 1}
+{"t": 9915.626096, "type": "release", "id": 198}
+{"t": 9915.786082, "type": "press", "id": 199, "key": "l", "ch": "l", "item": "D050", "rep": 1, "pos": 2}
+{"t": 9915.882159, "type": "release", "id": 199}
+{"t": 9917.482654, "type": "press", "id": 200, "key": "v", "ch": "v", "item": "D050", "rep": 1, "pos": 3}
+{"t": 9917.578275, "type": "release", "id": 200}
+{"t": 9917.706194, "type": "press", "id": 201, "key": "n", "ch": "n", "item": "D050", "rep": 1, "pos": 4}
+{"t": 9917.802259, "type": "release", "id": 201}
+{"t": 9917.93817, "type": "press", "id": 202, "key": "w", "ch": "w", "item": "D050", "rep": 1, "pos": 5}
+{"t": 9918.066444, "type": "release", "id": 202}
+{"t": 9918.226417, "type": "press", "id": 203, "key": "c", "ch": "c", "item": "D050", "rep": 1, "pos": 6}
+{"t": 9918.322147, "type": "release", "id": 203}
+{"t": 9918.426094, "type": "press", "id": 204, "key": "o", "ch": "o", "item": "D050", "rep": 1, "pos": 7}
+{"t": 9918.522118, "type": "release", "id": 204}
+{"t": 9918.650744, "type": "other", "name": "enter", "item": "D050"}
+{"t": 9918.650744, "type": "item", "item": "D050", "rep": 1, "kind": "pw", "text": "bxlvnwco", "chars": "bxlvnwco", "kept": [197, 198, 199, 200, 201, 202, 203, 204], "pressed": [197, 198, 199, 200, 201, 202, 203, 204], "backs": 0, "first": 9914.394126}
+{"t": 9919.891027, "type": "press", "id": 205, "key": "5", "ch": "5", "item": "D006", "rep": 1, "pos": 0}
+{"t": 9919.954111, "type": "release", "id": 205}
+{"t": 9920.146295, "type": "press", "id": 206, "key": "9", "ch": "9", "item": "D006", "rep": 1, "pos": 1}
+{"t": 9920.242081, "type": "release", "id": 206}
+{"t": 9921.090166, "type": "press", "id": 207, "key": "v", "ch": "v", "item": "D006", "rep": 1, "pos": 2}
+{"t": 9921.186432, "type": "release", "id": 207}
+{"t": 9921.48223, "type": "press", "id": 208, "key": "y", "ch": "y", "item": "D006", "rep": 1, "pos": 3}
+{"t": 9921.578069, "type": "release", "id": 208}
+{"t": 9922.130305, "type": "press", "id": 209, "key": "2", "ch": "2", "item": "D006", "rep": 1, "pos": 4}
+{"t": 9922.194124, "type": "release", "id": 209}
+{"t": 9922.586447, "type": "press", "id": 210, "key": "7", "ch": "7", "item": "D006", "rep": 1, "pos": 5}
+{"t": 9922.65018, "type": "release", "id": 210}
+{"t": 9922.853831, "type": "press", "id": 211, "key": "m", "ch": "m", "item": "D006", "rep": 1, "pos": 6}
+{"t": 9922.946126, "type": "release", "id": 211}
+{"t": 9923.076463, "type": "press", "id": 212, "key": "s", "ch": "s", "item": "D006", "rep": 1, "pos": 7}
+{"t": 9923.138151, "type": "release", "id": 212}
+{"t": 9923.178492, "type": "other", "name": "enter", "item": "D006"}
+{"t": 9923.178492, "type": "item", "item": "D006", "rep": 1, "kind": "pw", "text": "59vy27ms", "chars": "59vy27ms", "kept": [205, 206, 207, 208, 209, 210, 211, 212], "pressed": [205, 206, 207, 208, 209, 210, 211, 212], "backs": 0, "first": 9919.891027}
+{"t": 9924.898425, "type": "press", "id": 213, "key": "1", "ch": "1", "item": "D049", "rep": 1, "pos": 0}
+{"t": 9925.026156, "type": "release", "id": 213}
+{"t": 9925.778158, "type": "press", "id": 214, "key": "j", "ch": "j", "item": "D049", "rep": 1, "pos": 1}
+{"t": 9925.874101, "type": "release", "id": 214}
+{"t": 9926.002322, "type": "press", "id": 215, "key": "u", "ch": "u", "item": "D049", "rep": 1, "pos": 2}
+{"t": 9926.13012, "type": "release", "id": 215}
+{"t": 9926.490315, "type": "press", "id": 216, "key": "c", "ch": "c", "item": "D049", "rep": 1, "pos": 3}
+{"t": 9926.586142, "type": "release", "id": 216}
+{"t": 9927.178315, "type": "press", "id": 217, "key": "b", "ch": "b", "item": "D049", "rep": 1, "pos": 4}
+{"t": 9927.242073, "type": "release", "id": 217}
+{"t": 9927.466737, "type": "press", "id": 218, "key": "r", "ch": "r", "item": "D049", "rep": 1, "pos": 5}
+{"t": 9927.530205, "type": "release", "id": 218}
+{"t": 9929.162431, "type": "press", "id": 219, "key": "v", "ch": "v", "item": "D049", "rep": 1, "pos": 6}
+{"t": 9929.258157, "type": "release", "id": 219}
+{"t": 9929.322505, "type": "press", "id": 220, "key": "u", "ch": "u", "item": "D049", "rep": 1, "pos": 7}
+{"t": 9929.420173, "type": "release", "id": 220}
+{"t": 9929.554417, "type": "other", "name": "enter", "item": "D049"}
+{"t": 9929.554417, "type": "item", "item": "D049", "rep": 1, "kind": "pw", "text": "1jucbrvu", "chars": "1jucbrvu", "kept": [213, 214, 215, 216, 217, 218, 219, 220], "pressed": [213, 214, 215, 216, 217, 218, 219, 220], "backs": 0, "first": 9924.898425}
+{"t": 9931.370251, "type": "press", "id": 221, "key": "u", "ch": "u", "item": "D080", "rep": 1, "pos": 0}
+{"t": 9931.466561, "type": "release", "id": 221}
+{"t": 9932.610178, "type": "press", "id": 222, "key": "5", "ch": "5", "item": "D080", "rep": 1, "pos": 1}
+{"t": 9932.706174, "type": "release", "id": 222}
+{"t": 9932.962114, "type": "press", "id": 223, "key": "y", "ch": "y", "item": "D080", "rep": 1, "pos": 2}
+{"t": 9933.071273, "type": "release", "id": 223}
+{"t": 9934.074298, "type": "press", "id": 224, "key": "8", "ch": "8", "item": "D080", "rep": 1, "pos": 3}
+{"t": 9934.170428, "type": "release", "id": 224}
+{"t": 9934.498131, "type": "press", "id": 225, "key": "i", "ch": "i", "item": "D080", "rep": 1, "pos": 4}
+{"t": 9934.59409, "type": "release", "id": 225}
+{"t": 9935.794214, "type": "press", "id": 226, "key": "4", "ch": "4", "item": "D080", "rep": 1, "pos": 5}
+{"t": 9935.890134, "type": "release", "id": 226}
+{"t": 9936.090434, "type": "press", "id": 227, "key": "w", "ch": "w", "item": "D080", "rep": 1, "pos": 6}
+{"t": 9936.154142, "type": "release", "id": 227}
+{"t": 9936.45023, "type": "press", "id": 228, "key": "y", "ch": "y", "item": "D080", "rep": 1, "pos": 7}
+{"t": 9936.546086, "type": "release", "id": 228}
+{"t": 9936.674267, "type": "other", "name": "enter", "item": "D080"}
+{"t": 9936.674267, "type": "item", "item": "D080", "rep": 1, "kind": "pw", "text": "u5y8i4wy", "chars": "u5y8i4wy", "kept": [221, 222, 223, 224, 225, 226, 227, 228], "pressed": [221, 222, 223, 224, 225, 226, 227, 228], "backs": 0, "first": 9931.370251}
+{"t": 9937.882328, "type": "other", "name": "vk186", "item": "D041"}
+{"t": 9938.562101, "type": "other", "name": "backspace", "item": "D041"}
+{"t": 9938.754148, "type": "press", "id": 229, "key": "l", "ch": "l", "item": "D041", "rep": 1, "pos": 0}
+{"t": 9938.850146, "type": "release", "id": 229}
+{"t": 9939.666578, "type": "press", "id": 230, "key": "9", "ch": "9", "item": "D041", "rep": 1, "pos": 1}
+{"t": 9939.764181, "type": "release", "id": 230}
+{"t": 9940.80238, "type": "press", "id": 231, "key": "o", "ch": "o", "item": "D041", "rep": 1, "pos": 2}
+{"t": 9940.898139, "type": "release", "id": 231}
+{"t": 9941.362147, "type": "press", "id": 232, "key": "q", "ch": "q", "item": "D041", "rep": 1, "pos": 3}
+{"t": 9941.426154, "type": "release", "id": 232}
+{"t": 9941.586316, "type": "press", "id": 233, "key": "m", "ch": "m", "item": "D041", "rep": 1, "pos": 4}
+{"t": 9941.68234, "type": "release", "id": 233}
+{"t": 9942.722173, "type": "press", "id": 234, "key": "7", "ch": "7", "item": "D041", "rep": 1, "pos": 5}
+{"t": 9942.786841, "type": "release", "id": 234}
+{"t": 9943.050141, "type": "press", "id": 235, "key": "a", "ch": "a", "item": "D041", "rep": 1, "pos": 6}
+{"t": 9943.114111, "type": "release", "id": 235}
+{"t": 9943.570499, "type": "press", "id": 236, "key": "q", "ch": "q", "item": "D041", "rep": 1, "pos": 7}
+{"t": 9943.666575, "type": "release", "id": 236}
+{"t": 9944.38617, "type": "other", "name": "enter", "item": "D041"}
+{"t": 9944.38617, "type": "item", "item": "D041", "rep": 1, "kind": "pw", "text": "l9oqm7aq", "chars": "l9oqm7aq", "kept": [229, 230, 231, 232, 233, 234, 235, 236], "pressed": [229, 230, 231, 232, 233, 234, 235, 236], "backs": 1, "first": 9938.754148}
+{"t": 9949.202235, "type": "press", "id": 237, "key": "5", "ch": "5", "item": "D072", "rep": 1, "pos": 0}
+{"t": 9949.266461, "type": "release", "id": 237}
+{"t": 9949.458358, "type": "press", "id": 238, "key": "f", "ch": "f", "item": "D072", "rep": 1, "pos": 1}
+{"t": 9949.554181, "type": "release", "id": 238}
+{"t": 9949.69019, "type": "press", "id": 239, "key": "e", "ch": "e", "item": "D072", "rep": 1, "pos": 2}
+{"t": 9949.754131, "type": "release", "id": 239}
+{"t": 9950.986195, "type": "press", "id": 240, "key": "6", "ch": "6", "item": "D072", "rep": 1, "pos": 3}
+{"t": 9951.082409, "type": "release", "id": 240}
+{"t": 9951.314202, "type": "press", "id": 241, "key": "z", "ch": "z", "item": "D072", "rep": 1, "pos": 4}
+{"t": 9951.410552, "type": "release", "id": 241}
+{"t": 9952.290224, "type": "press", "id": 242, "key": "6", "ch": "6", "item": "D072", "rep": 1, "pos": 5}
+{"t": 9952.386172, "type": "release", "id": 242}
+{"t": 9952.578172, "type": "press", "id": 243, "key": "x", "ch": "x", "item": "D072", "rep": 1, "pos": 6}
+{"t": 9952.674145, "type": "release", "id": 243}
+{"t": 9952.9381, "type": "press", "id": 244, "key": "9", "ch": "9", "item": "D072", "rep": 1, "pos": 7}
+{"t": 9953.034169, "type": "release", "id": 244}
+{"t": 9953.138324, "type": "other", "name": "enter", "item": "D072"}
+{"t": 9953.138324, "type": "item", "item": "D072", "rep": 1, "kind": "pw", "text": "5fe6z6x9", "chars": "5fe6z6x9", "kept": [237, 238, 239, 240, 241, 242, 243, 244], "pressed": [237, 238, 239, 240, 241, 242, 243, 244], "backs": 0, "first": 9949.202235}
+{"t": 9954.146224, "type": "press", "id": 245, "key": "2", "ch": "2", "item": "D035", "rep": 1, "pos": 0}
+{"t": 9954.210161, "type": "release", "id": 245}
+{"t": 9954.530178, "type": "press", "id": 246, "key": "6", "ch": "6", "item": "D035", "rep": 1, "pos": 1}
+{"t": 9954.626468, "type": "release", "id": 246}
+{"t": 9954.762464, "type": "press", "id": 247, "key": "0", "ch": "0", "item": "D035", "rep": 1, "pos": 2}
+{"t": 9954.858118, "type": "release", "id": 247}
+{"t": 9955.31422, "type": "press", "id": 248, "key": "q", "ch": "q", "item": "D035", "rep": 1, "pos": 3}
+{"t": 9955.410194, "type": "release", "id": 248}
+{"t": 9956.290228, "type": "press", "id": 249, "key": "t", "ch": "t", "item": "D035", "rep": 1, "pos": 4}
+{"t": 9956.386193, "type": "release", "id": 249}
+{"t": 9958.402306, "type": "press", "id": 250, "key": "3", "ch": "3", "item": "D035", "rep": 1, "pos": 5}
+{"t": 9958.498187, "type": "release", "id": 250}
+{"t": 9958.730258, "type": "press", "id": 251, "key": "b", "ch": "b", "item": "D035", "rep": 1, "pos": 6}
+{"t": 9958.859814, "type": "release", "id": 251}
+{"t": 9959.346574, "type": "press", "id": 252, "key": "2", "ch": "2", "item": "D035", "rep": 1, "pos": 7}
+{"t": 9959.410176, "type": "release", "id": 252}
+{"t": 9959.442219, "type": "other", "name": "enter", "item": "D035"}
+{"t": 9959.442219, "type": "item", "item": "D035", "rep": 1, "kind": "pw", "text": "260qt3b2", "chars": "260qt3b2", "kept": [245, 246, 247, 248, 249, 250, 251, 252], "pressed": [245, 246, 247, 248, 249, 250, 251, 252], "backs": 0, "first": 9954.146224}
+{"t": 9960.354319, "type": "press", "id": 253, "key": "i", "ch": "i", "item": "D047", "rep": 1, "pos": 0}
+{"t": 9960.450216, "type": "release", "id": 253}
+{"t": 9960.586203, "type": "press", "id": 254, "key": "m", "ch": "m", "item": "D047", "rep": 1, "pos": 1}
+{"t": 9960.682753, "type": "release", "id": 254}
+{"t": 9960.778947, "type": "press", "id": 255, "key": "e", "ch": "e", "item": "D047", "rep": 1, "pos": 2}
+{"t": 9960.874206, "type": "release", "id": 255}
+{"t": 9961.04209, "type": "press", "id": 256, "key": "1", "ch": "1", "item": "D047", "rep": 1, "pos": 3}
+{"t": 9961.138145, "type": "release", "id": 256}
+{"t": 9961.690302, "type": "press", "id": 257, "key": "5", "ch": "5", "item": "D047", "rep": 1, "pos": 4}
+{"t": 9961.786394, "type": "release", "id": 257}
+{"t": 9962.018275, "type": "press", "id": 258, "key": "v", "ch": "v", "item": "D047", "rep": 1, "pos": 5}
+{"t": 9962.114077, "type": "release", "id": 258}
+{"t": 9962.274161, "type": "press", "id": 259, "key": "q", "ch": "q", "item": "D047", "rep": 1, "pos": 6}
+{"t": 9962.402247, "type": "release", "id": 259}
+{"t": 9962.60237, "type": "press", "id": 260, "key": "w", "ch": "w", "item": "D047", "rep": 1, "pos": 7}
+{"t": 9962.666961, "type": "release", "id": 260}
+{"t": 9962.762334, "type": "other", "name": "enter", "item": "D047"}
+{"t": 9962.762334, "type": "item", "item": "D047", "rep": 1, "kind": "pw", "text": "ime15vqw", "chars": "ime15vqw", "kept": [253, 254, 255, 256, 257, 258, 259, 260], "pressed": [253, 254, 255, 256, 257, 258, 259, 260], "backs": 0, "first": 9960.354319}
+{"t": 9963.57823, "type": "press", "id": 261, "key": "k", "ch": "k", "item": "D027", "rep": 1, "pos": 0}
+{"t": 9963.678882, "type": "release", "id": 261}
+{"t": 9963.679706, "type": "press", "id": 262, "key": "r", "ch": "r", "item": "D027", "rep": 1, "pos": 1}
+{"t": 9963.770106, "type": "release", "id": 262}
+{"t": 9964.066304, "type": "press", "id": 263, "key": "t", "ch": "t", "item": "D027", "rep": 1, "pos": 2}
+{"t": 9964.162128, "type": "release", "id": 263}
+{"t": 9964.226179, "type": "press", "id": 264, "key": "t", "ch": "t", "item": "D027", "rep": 1, "pos": 3}
+{"t": 9964.322137, "type": "release", "id": 264}
+{"t": 9965.402451, "type": "press", "id": 265, "key": "6", "ch": "6", "item": "D027", "rep": 1, "pos": 4}
+{"t": 9965.466306, "type": "release", "id": 265}
+{"t": 9965.562449, "type": "press", "id": 266, "key": "0", "ch": "0", "item": "D027", "rep": 1, "pos": 5}
+{"t": 9965.658149, "type": "release", "id": 266}
+{"t": 9965.786144, "type": "press", "id": 267, "key": "4", "ch": "4", "item": "D027", "rep": 1, "pos": 6}
+{"t": 9965.882765, "type": "release", "id": 267}
+{"t": 9966.050269, "type": "press", "id": 268, "key": "k", "ch": "k", "item": "D027", "rep": 1, "pos": 7}
+{"t": 9966.148048, "type": "release", "id": 268}
+{"t": 9966.242199, "type": "other", "name": "enter", "item": "D027"}
+{"t": 9966.242199, "type": "item", "item": "D027", "rep": 1, "kind": "pw", "text": "krtt604k", "chars": "krtt604k", "kept": [261, 262, 263, 264, 265, 266, 267, 268], "pressed": [261, 262, 263, 264, 265, 266, 267, 268], "backs": 0, "first": 9963.57823}
+{"t": 9967.250243, "type": "press", "id": 269, "key": "u", "ch": "u", "item": "D014", "rep": 1, "pos": 0}
+{"t": 9967.31419, "type": "release", "id": 269}
+{"t": 9967.450274, "type": "press", "id": 270, "key": "i", "ch": "i", "item": "D014", "rep": 1, "pos": 1}
+{"t": 9967.546254, "type": "release", "id": 270}
+{"t": 9967.642226, "type": "press", "id": 271, "key": "a", "ch": "a", "item": "D014", "rep": 1, "pos": 2}
+{"t": 9967.770721, "type": "release", "id": 271}
+{"t": 9968.258281, "type": "press", "id": 272, "key": "s", "ch": "s", "item": "D014", "rep": 1, "pos": 3}
+{"t": 9968.394103, "type": "release", "id": 272}
+{"t": 9969.234351, "type": "press", "id": 273, "key": "6", "ch": "6", "item": "D014", "rep": 1, "pos": 4}
+{"t": 9969.298196, "type": "release", "id": 273}
+{"t": 9969.530206, "type": "press", "id": 274, "key": "t", "ch": "t", "item": "D014", "rep": 1, "pos": 5}
+{"t": 9969.626137, "type": "release", "id": 274}
+{"t": 9970.346188, "type": "press", "id": 275, "key": "g", "ch": "g", "item": "D014", "rep": 1, "pos": 6}
+{"t": 9970.442181, "type": "release", "id": 275}
+{"t": 9970.474429, "type": "press", "id": 276, "key": "a", "ch": "a", "item": "D014", "rep": 1, "pos": 7}
+{"t": 9970.53835, "type": "release", "id": 276}
+{"t": 9970.570437, "type": "other", "name": "enter", "item": "D014"}
+{"t": 9970.570437, "type": "item", "item": "D014", "rep": 1, "kind": "pw", "text": "uias6tga", "chars": "uias6tga", "kept": [269, 270, 271, 272, 273, 274, 275, 276], "pressed": [269, 270, 271, 272, 273, 274, 275, 276], "backs": 0, "first": 9967.250243}
+{"t": 9971.674185, "type": "press", "id": 277, "key": "e", "ch": "e", "item": "D077", "rep": 1, "pos": 0}
+{"t": 9971.770156, "type": "release", "id": 277}
+{"t": 9971.938189, "type": "press", "id": 278, "key": "r", "ch": "r", "item": "D077", "rep": 1, "pos": 1}
+{"t": 9972.002236, "type": "release", "id": 278}
+{"t": 9972.066246, "type": "press", "id": 279, "key": "r", "ch": "r", "item": "D077", "rep": 1, "pos": 2}
+{"t": 9972.194202, "type": "release", "id": 279}
+{"t": 9972.946222, "type": "press", "id": 280, "key": "0", "ch": "0", "item": "D077", "rep": 1, "pos": 3}
+{"t": 9973.042174, "type": "release", "id": 280}
+{"t": 9973.17022, "type": "press", "id": 281, "key": "o", "ch": "o", "item": "D077", "rep": 1, "pos": 4}
+{"t": 9973.266252, "type": "release", "id": 281}
+{"t": 9973.564514, "type": "press", "id": 282, "key": "m", "ch": "m", "item": "D077", "rep": 1, "pos": 5}
+{"t": 9973.658337, "type": "release", "id": 282}
+{"t": 9974.37821, "type": "press", "id": 283, "key": "6", "ch": "6", "item": "D077", "rep": 1, "pos": 6}
+{"t": 9974.442258, "type": "release", "id": 283}
+{"t": 9974.5383, "type": "press", "id": 284, "key": "a", "ch": "a", "item": "D077", "rep": 1, "pos": 7}
+{"t": 9974.63422, "type": "release", "id": 284}
+{"t": 9974.667477, "type": "other", "name": "enter", "item": "D077"}
+{"t": 9974.667477, "type": "item", "item": "D077", "rep": 1, "kind": "pw", "text": "err0om6a", "chars": "err0om6a", "kept": [277, 278, 279, 280, 281, 282, 283, 284], "pressed": [277, 278, 279, 280, 281, 282, 283, 284], "backs": 0, "first": 9971.674185}
+{"t": 9975.386888, "type": "press", "id": 285, "key": "c", "ch": "c", "item": "D061", "rep": 1, "pos": 0}
+{"t": 9975.48319, "type": "release", "id": 285}
+{"t": 9976.130273, "type": "press", "id": 286, "key": "8", "ch": "8", "item": "D061", "rep": 1, "pos": 1}
+{"t": 9976.226211, "type": "release", "id": 286}
+{"t": 9976.69031, "type": "press", "id": 287, "key": "4", "ch": "4", "item": "D061", "rep": 1, "pos": 2}
+{"t": 9976.786151, "type": "release", "id": 287}
+{"t": 9977.562235, "type": "press", "id": 288, "key": "a", "ch": "a", "item": "D061", "rep": 1, "pos": 3}
+{"t": 9977.62666, "type": "release", "id": 288}
+{"t": 9978.347675, "type": "press", "id": 289, "key": "m", "ch": "m", "item": "D061", "rep": 1, "pos": 4}
+{"t": 9978.410207, "type": "release", "id": 289}
+{"t": 9979.090216, "type": "press", "id": 290, "key": "4", "ch": "4", "item": "D061", "rep": 1, "pos": 5}
+{"t": 9979.186246, "type": "release", "id": 290}
+{"t": 9979.258525, "type": "press", "id": 291, "key": "p", "ch": "p", "item": "D061", "rep": 1, "pos": 6}
+{"t": 9979.354328, "type": "release", "id": 291}
+{"t": 9979.386256, "type": "press", "id": 292, "key": "4", "ch": "4", "item": "D061", "rep": 1, "pos": 7}
+{"t": 9979.483909, "type": "release", "id": 292}
+{"t": 9979.546182, "type": "other", "name": "enter", "item": "D061"}
+{"t": 9979.546182, "type": "item", "item": "D061", "rep": 1, "kind": "pw", "text": "c84am4p4", "chars": "c84am4p4", "kept": [285, 286, 287, 288, 289, 290, 291, 292], "pressed": [285, 286, 287, 288, 289, 290, 291, 292], "backs": 0, "first": 9975.386888}
+{"t": 9980.202839, "type": "press", "id": 293, "key": "a", "ch": "a", "item": "D084", "rep": 1, "pos": 0}
+{"t": 9980.298088, "type": "release", "id": 293}
+{"t": 9980.458516, "type": "press", "id": 294, "key": "v", "ch": "v", "item": "D084", "rep": 1, "pos": 1}
+{"t": 9980.554223, "type": "release", "id": 294}
+{"t": 9981.698339, "type": "press", "id": 295, "key": "6", "ch": "6", "item": "D084", "rep": 1, "pos": 2}
+{"t": 9981.794181, "type": "release", "id": 295}
+{"t": 9981.954307, "type": "press", "id": 296, "key": "9", "ch": "9", "item": "D084", "rep": 1, "pos": 3}
+{"t": 9982.082805, "type": "release", "id": 296}
+{"t": 9983.130327, "type": "press", "id": 297, "key": "5", "ch": "5", "item": "D084", "rep": 1, "pos": 4}
+{"t": 9983.226277, "type": "release", "id": 297}
+{"t": 9983.514555, "type": "press", "id": 298, "key": "x", "ch": "x", "item": "D084", "rep": 1, "pos": 5}
+{"t": 9983.650213, "type": "release", "id": 298}
+{"t": 9983.938129, "type": "press", "id": 299, "key": "d", "ch": "d", "item": "D084", "rep": 1, "pos": 6}
+{"t": 9984.002234, "type": "release", "id": 299}
+{"t": 9984.074207, "type": "press", "id": 300, "key": "d", "ch": "d", "item": "D084", "rep": 1, "pos": 7}
+{"t": 9984.170185, "type": "release", "id": 300}
+{"t": 9984.234165, "type": "other", "name": "enter", "item": "D084"}
+{"t": 9984.234165, "type": "item", "item": "D084", "rep": 1, "kind": "pw", "text": "av695xdd", "chars": "av695xdd", "kept": [293, 294, 295, 296, 297, 298, 299, 300], "pressed": [293, 294, 295, 296, 297, 298, 299, 300], "backs": 0, "first": 9980.202839}
+{"t": 9986.05821, "type": "press", "id": 301, "key": "9", "ch": "9", "item": "D029", "rep": 1, "pos": 0}
+{"t": 9986.154929, "type": "release", "id": 301}
+{"t": 9986.250283, "type": "press", "id": 302, "key": "8", "ch": "8", "item": "D029", "rep": 1, "pos": 1}
+{"t": 9986.346216, "type": "release", "id": 302}
+{"t": 9987.136208, "type": "press", "id": 303, "key": "k", "ch": "k", "item": "D029", "rep": 1, "pos": 2}
+{"t": 9987.22618, "type": "release", "id": 303}
+{"t": 9987.522297, "type": "press", "id": 304, "key": "8", "ch": "8", "item": "D029", "rep": 1, "pos": 3}
+{"t": 9987.618183, "type": "release", "id": 304}
+{"t": 9987.810173, "type": "press", "id": 305, "key": "u", "ch": "u", "item": "D029", "rep": 1, "pos": 4}
+{"t": 9987.874194, "type": "release", "id": 305}
+{"t": 9987.978354, "type": "press", "id": 306, "key": "u", "ch": "u", "item": "D029", "rep": 1, "pos": 5}
+{"t": 9988.075003, "type": "release", "id": 306}
+{"t": 9988.914387, "type": "press", "id": 307, "key": "v", "ch": "v", "item": "D029", "rep": 1, "pos": 6}
+{"t": 9989.010285, "type": "release", "id": 307}
+{"t": 9989.178476, "type": "press", "id": 308, "key": "h", "ch": "h", "item": "D029", "rep": 1, "pos": 7}
+{"t": 9989.274339, "type": "release", "id": 308}
+{"t": 9989.370248, "type": "other", "name": "enter", "item": "D029"}
+{"t": 9989.370248, "type": "item", "item": "D029", "rep": 1, "kind": "pw", "text": "98k8uuvh", "chars": "98k8uuvh", "kept": [301, 302, 303, 304, 305, 306, 307, 308], "pressed": [301, 302, 303, 304, 305, 306, 307, 308], "backs": 0, "first": 9986.05821}
+{"t": 9990.410418, "type": "press", "id": 309, "key": "p", "ch": "p", "item": "D018", "rep": 1, "pos": 0}
+{"t": 9990.506309, "type": "release", "id": 309}
+{"t": 9990.674231, "type": "press", "id": 310, "key": "c", "ch": "c", "item": "D018", "rep": 1, "pos": 1}
+{"t": 9990.770284, "type": "release", "id": 310}
+{"t": 9991.618177, "type": "press", "id": 311, "key": "2", "ch": "2", "item": "D018", "rep": 1, "pos": 2}
+{"t": 9991.714362, "type": "release", "id": 311}
+{"t": 9991.74622, "type": "press", "id": 312, "key": "9", "ch": "9", "item": "D018", "rep": 1, "pos": 3}
+{"t": 9991.874239, "type": "release", "id": 312}
+{"t": 9992.010196, "type": "press", "id": 313, "key": "d", "ch": "d", "item": "D018", "rep": 1, "pos": 4}
+{"t": 9992.074244, "type": "release", "id": 313}
+{"t": 9992.138162, "type": "press", "id": 314, "key": "o", "ch": "o", "item": "D018", "rep": 1, "pos": 5}
+{"t": 9992.266302, "type": "release", "id": 314}
+{"t": 9992.882604, "type": "press", "id": 315, "key": "9", "ch": "9", "item": "D018", "rep": 1, "pos": 6}
+{"t": 9992.9782, "type": "release", "id": 315}
+{"t": 9993.146484, "type": "press", "id": 316, "key": "b", "ch": "b", "item": "D018", "rep": 1, "pos": 7}
+{"t": 9993.210241, "type": "release", "id": 316}
+{"t": 9993.242261, "type": "other", "name": "enter", "item": "D018"}
+{"t": 9993.242261, "type": "item", "item": "D018", "rep": 1, "kind": "pw", "text": "pc29do9b", "chars": "pc29do9b", "kept": [309, 310, 311, 312, 313, 314, 315, 316], "pressed": [309, 310, 311, 312, 313, 314, 315, 316], "backs": 0, "first": 9990.410418}
+{"t": 9994.122334, "type": "press", "id": 317, "key": "w", "ch": "w", "item": "D003", "rep": 1, "pos": 0}
+{"t": 9994.218257, "type": "release", "id": 317}
+{"t": 9994.386208, "type": "press", "id": 318, "key": "z", "ch": "z", "item": "D003", "rep": 1, "pos": 1}
+{"t": 9994.482472, "type": "release", "id": 318}
+{"t": 9994.642223, "type": "press", "id": 319, "key": "q", "ch": "q", "item": "D003", "rep": 1, "pos": 2}
+{"t": 9994.738337, "type": "release", "id": 319}
+{"t": 9995.034304, "type": "press", "id": 320, "key": "k", "ch": "k", "item": "D003", "rep": 1, "pos": 3}
+{"t": 9995.13022, "type": "release", "id": 320}
+{"t": 9995.258249, "type": "press", "id": 321, "key": "s", "ch": "s", "item": "D003", "rep": 1, "pos": 4}
+{"t": 9995.354516, "type": "release", "id": 321}
+{"t": 9995.946476, "type": "press", "id": 322, "key": "5", "ch": "5", "item": "D003", "rep": 1, "pos": 5}
+{"t": 9996.010249, "type": "release", "id": 322}
+{"t": 9996.074375, "type": "press", "id": 323, "key": "5", "ch": "5", "item": "D003", "rep": 1, "pos": 6}
+{"t": 9996.138337, "type": "release", "id": 323}
+{"t": 9996.266216, "type": "press", "id": 324, "key": "f", "ch": "f", "item": "D003", "rep": 1, "pos": 7}
+{"t": 9996.362272, "type": "release", "id": 324}
+{"t": 9996.498472, "type": "other", "name": "enter", "item": "D003"}
+{"t": 9996.498472, "type": "item", "item": "D003", "rep": 1, "kind": "pw", "text": "wzqks55f", "chars": "wzqks55f", "kept": [317, 318, 319, 320, 321, 322, 323, 324], "pressed": [317, 318, 319, 320, 321, 322, 323, 324], "backs": 0, "first": 9994.122334}
+{"t": 9997.410222, "type": "press", "id": 325, "key": "c", "ch": "c", "item": "D107", "rep": 1, "pos": 0}
+{"t": 9997.506285, "type": "release", "id": 325}
+{"t": 9997.602214, "type": "press", "id": 326, "key": "o", "ch": "o", "item": "D107", "rep": 1, "pos": 1}
+{"t": 9997.674922, "type": "release", "id": 326}
+{"t": 9997.76217, "type": "press", "id": 327, "key": "o", "ch": "o", "item": "D107", "rep": 1, "pos": 2}
+{"t": 9997.858168, "type": "release", "id": 327}
+{"t": 9998.874316, "type": "press", "id": 328, "key": "u", "ch": "u", "item": "D107", "rep": 1, "pos": 3}
+{"t": 9999.002587, "type": "release", "id": 328}
+{"t": 9999.09867, "type": "press", "id": 329, "key": "p", "ch": "p", "item": "D107", "rep": 1, "pos": 4}
+{"t": 9999.227061, "type": "release", "id": 329}
+{"t": 9999.652891, "type": "press", "id": 330, "key": "x", "ch": "x", "item": "D107", "rep": 1, "pos": 5}
+{"t": 9999.746215, "type": "release", "id": 330}
+{"t": 9999.810239, "type": "press", "id": 331, "key": "a", "ch": "a", "item": "D107", "rep": 1, "pos": 6}
+{"t": 9999.946301, "type": "release", "id": 331}
+{"t": 10000.498577, "type": "press", "id": 332, "key": "b", "ch": "b", "item": "D107", "rep": 1, "pos": 7}
+{"t": 10000.56217, "type": "release", "id": 332}
+{"t": 10000.626802, "type": "other", "name": "enter", "item": "D107"}
+{"t": 10000.626802, "type": "item", "item": "D107", "rep": 1, "kind": "pw", "text": "cooupxab", "chars": "cooupxab", "kept": [325, 326, 327, 328, 329, 330, 331, 332], "pressed": [325, 326, 327, 328, 329, 330, 331, 332], "backs": 0, "first": 9997.410222}
+{"t": 10001.506334, "type": "press", "id": 333, "key": "1", "ch": "1", "item": "D093", "rep": 1, "pos": 0}
+{"t": 10001.634181, "type": "release", "id": 333}
+{"t": 10001.762214, "type": "press", "id": 334, "key": "n", "ch": "n", "item": "D093", "rep": 1, "pos": 1}
+{"t": 10001.858192, "type": "release", "id": 334}
+{"t": 10002.026206, "type": "press", "id": 335, "key": "t", "ch": "t", "item": "D093", "rep": 1, "pos": 2}
+{"t": 10002.122134, "type": "release", "id": 335}
+{"t": 10002.738272, "type": "other", "name": "backspace", "item": "D093"}
+{"t": 10002.906251, "type": "other", "name": "backspace", "item": "D093"}
+{"t": 10003.06626, "type": "other", "name": "backspace", "item": "D093"}
+{"t": 10003.22626, "type": "other", "name": "backspace", "item": "D093"}
+{"t": 10003.362337, "type": "other", "name": "backspace", "item": "D093"}
+{"t": 10003.522323, "type": "other", "name": "backspace", "item": "D093"}
+{"t": 10003.882455, "type": "press", "id": 336, "key": "l", "ch": "l", "item": "D093", "rep": 1, "pos": 0}
+{"t": 10003.978209, "type": "release", "id": 336}
+{"t": 10004.274257, "type": "press", "id": 337, "key": "n", "ch": "n", "item": "D093", "rep": 1, "pos": 1}
+{"t": 10004.37013, "type": "release", "id": 337}
+{"t": 10004.466242, "type": "press", "id": 338, "key": "t", "ch": "t", "item": "D093", "rep": 1, "pos": 2}
+{"t": 10004.562296, "type": "release", "id": 338}
+{"t": 10005.37816, "type": "press", "id": 339, "key": "5", "ch": "5", "item": "D093", "rep": 1, "pos": 3}
+{"t": 10005.47426, "type": "release", "id": 339}
+{"t": 10005.770504, "type": "press", "id": 340, "key": "c", "ch": "c", "item": "D093", "rep": 1, "pos": 4}
+{"t": 10005.898702, "type": "release", "id": 340}
+{"t": 10006.026188, "type": "press", "id": 341, "key": "u", "ch": "u", "item": "D093", "rep": 1, "pos": 5}
+{"t": 10006.154543, "type": "release", "id": 341}
+{"t": 10006.450404, "type": "press", "id": 342, "key": "d", "ch": "d", "item": "D093", "rep": 1, "pos": 6}
+{"t": 10006.546237, "type": "release", "id": 342}
+{"t": 10006.674322, "type": "press", "id": 343, "key": "s", "ch": "s", "item": "D093", "rep": 1, "pos": 7}
+{"t": 10006.738186, "type": "release", "id": 343}
+{"t": 10006.842243, "type": "other", "name": "enter", "item": "D093"}
+{"t": 10006.842243, "type": "item", "item": "D093", "rep": 1, "kind": "pw", "text": "lnt5cuds", "chars": "lnt5cuds", "kept": [336, 337, 338, 339, 340, 341, 342, 343], "pressed": [333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343], "backs": 6, "first": 10001.506334}
+{"t": 10007.917103, "type": "press", "id": 344, "key": "9", "ch": "9", "item": "D069", "rep": 1, "pos": 0}
+{"t": 10008.04223, "type": "release", "id": 344}
+{"t": 10008.170219, "type": "press", "id": 345, "key": "3", "ch": "3", "item": "D069", "rep": 1, "pos": 1}
+{"t": 10008.266396, "type": "release", "id": 345}
+{"t": 10009.186275, "type": "press", "id": 346, "key": "n", "ch": "n", "item": "D069", "rep": 1, "pos": 2}
+{"t": 10009.282355, "type": "release", "id": 346}
+{"t": 10009.570374, "type": "press", "id": 347, "key": "5", "ch": "5", "item": "D069", "rep": 1, "pos": 3}
+{"t": 10009.666233, "type": "release", "id": 347}
+{"t": 10010.842249, "type": "press", "id": 348, "key": "h", "ch": "h", "item": "D069", "rep": 1, "pos": 4}
+{"t": 10010.970225, "type": "release", "id": 348}
+{"t": 10011.49048, "type": "press", "id": 349, "key": "5", "ch": "5", "item": "D069", "rep": 1, "pos": 5}
+{"t": 10011.586701, "type": "release", "id": 349}
+{"t": 10011.818249, "type": "press", "id": 350, "key": "f", "ch": "f", "item": "D069", "rep": 1, "pos": 6}
+{"t": 10011.88234, "type": "release", "id": 350}
+{"t": 10012.242369, "type": "press", "id": 351, "key": "z", "ch": "z", "item": "D069", "rep": 1, "pos": 7}
+{"t": 10012.33821, "type": "release", "id": 351}
+{"t": 10012.434381, "type": "other", "name": "enter", "item": "D069"}
+{"t": 10012.434381, "type": "item", "item": "D069", "rep": 1, "kind": "pw", "text": "93n5h5fz", "chars": "93n5h5fz", "kept": [344, 345, 346, 347, 348, 349, 350, 351], "pressed": [344, 345, 346, 347, 348, 349, 350, 351], "backs": 0, "first": 10007.917103}
+{"t": 10013.570439, "type": "press", "id": 352, "key": "8", "ch": "8", "item": "D005", "rep": 1, "pos": 0}
+{"t": 10013.666266, "type": "release", "id": 352}
+{"t": 10013.770282, "type": "press", "id": 353, "key": "2", "ch": "2", "item": "D005", "rep": 1, "pos": 1}
+{"t": 10013.802315, "type": "release", "id": 353}
+{"t": 10014.618497, "type": "press", "id": 354, "key": "f", "ch": "f", "item": "D005", "rep": 1, "pos": 2}
+{"t": 10014.71416, "type": "release", "id": 354}
+{"t": 10014.938209, "type": "press", "id": 355, "key": "r", "ch": "r", "item": "D005", "rep": 1, "pos": 3}
+{"t": 10015.034233, "type": "release", "id": 355}
+{"t": 10015.138265, "type": "press", "id": 356, "key": "r", "ch": "r", "item": "D005", "rep": 1, "pos": 4}
+{"t": 10015.202307, "type": "release", "id": 356}
+{"t": 10015.362306, "type": "press", "id": 357, "key": "s", "ch": "s", "item": "D005", "rep": 1, "pos": 5}
+{"t": 10015.45828, "type": "release", "id": 357}
+{"t": 10015.882336, "type": "press", "id": 358, "key": "i", "ch": "i", "item": "D005", "rep": 1, "pos": 6}
+{"t": 10015.978424, "type": "release", "id": 358}
+{"t": 10016.178503, "type": "press", "id": 359, "key": "l", "ch": "l", "item": "D005", "rep": 1, "pos": 7}
+{"t": 10016.274236, "type": "release", "id": 359}
+{"t": 10016.466258, "type": "other", "name": "backspace", "item": "D005"}
+{"t": 10016.602274, "type": "press", "id": 360, "key": "1", "ch": "1", "item": "D005", "rep": 1, "pos": 7}
+{"t": 10016.698701, "type": "release", "id": 360}
+{"t": 10016.762644, "type": "other", "name": "enter", "item": "D005"}
+{"t": 10016.762644, "type": "item", "item": "D005", "rep": 1, "kind": "pw", "text": "82frrsi1", "chars": "82frrsi1", "kept": [352, 353, 354, 355, 356, 357, 358, 360], "pressed": [352, 353, 354, 355, 356, 357, 358, 359, 360], "backs": 1, "first": 10013.570439}
+{"t": 10017.610563, "type": "press", "id": 361, "key": "c", "ch": "c", "item": "D010", "rep": 1, "pos": 0}
+{"t": 10017.706322, "type": "release", "id": 361}
+{"t": 10017.7704, "type": "press", "id": 362, "key": "m", "ch": "m", "item": "D010", "rep": 1, "pos": 1}
+{"t": 10017.89857, "type": "release", "id": 362}
+{"t": 10017.994339, "type": "press", "id": 363, "key": "v", "ch": "v", "item": "D010", "rep": 1, "pos": 2}
+{"t": 10018.098507, "type": "release", "id": 363}
+{"t": 10018.422531, "type": "press", "id": 364, "key": "h", "ch": "h", "item": "D010", "rep": 1, "pos": 3}
+{"t": 10018.514164, "type": "release", "id": 364}
+{"t": 10019.530238, "type": "press", "id": 365, "key": "4", "ch": "4", "item": "D010", "rep": 1, "pos": 4}
+{"t": 10019.626159, "type": "release", "id": 365}
+{"t": 10019.786382, "type": "press", "id": 366, "key": "d", "ch": "d", "item": "D010", "rep": 1, "pos": 5}
+{"t": 10019.886399, "type": "release", "id": 366}
+{"t": 10020.338522, "type": "press", "id": 367, "key": "2", "ch": "2", "item": "D010", "rep": 1, "pos": 6}
+{"t": 10020.404442, "type": "release", "id": 367}
+{"t": 10021.026261, "type": "press", "id": 368, "key": "u", "ch": "u", "item": "D010", "rep": 1, "pos": 7}
+{"t": 10021.090273, "type": "release", "id": 368}
+{"t": 10021.18623, "type": "other", "name": "enter", "item": "D010"}
+{"t": 10021.18623, "type": "item", "item": "D010", "rep": 1, "kind": "pw", "text": "cmvh4d2u", "chars": "cmvh4d2u", "kept": [361, 362, 363, 364, 365, 366, 367, 368], "pressed": [361, 362, 363, 364, 365, 366, 367, 368], "backs": 0, "first": 10017.610563}
+{"t": 10022.258321, "type": "press", "id": 369, "key": "b", "ch": "b", "item": "D099", "rep": 1, "pos": 0}
+{"t": 10022.354608, "type": "release", "id": 369}
+{"t": 10022.450321, "type": "press", "id": 370, "key": "j", "ch": "j", "item": "D099", "rep": 1, "pos": 1}
+{"t": 10022.546202, "type": "release", "id": 370}
+{"t": 10022.682448, "type": "press", "id": 371, "key": "k", "ch": "k", "item": "D099", "rep": 1, "pos": 2}
+{"t": 10022.778197, "type": "release", "id": 371}
+{"t": 10023.106315, "type": "press", "id": 372, "key": "l", "ch": "l", "item": "D099", "rep": 1, "pos": 3}
+{"t": 10023.234166, "type": "release", "id": 372}
+{"t": 10023.722447, "type": "press", "id": 373, "key": "m", "ch": "m", "item": "D099", "rep": 1, "pos": 4}
+{"t": 10023.818352, "type": "release", "id": 373}
+{"t": 10023.986253, "type": "press", "id": 374, "key": "d", "ch": "d", "item": "D099", "rep": 1, "pos": 5}
+{"t": 10024.114785, "type": "release", "id": 374}
+{"t": 10024.115074, "type": "press", "id": 375, "key": "e", "ch": "e", "item": "D099", "rep": 1, "pos": 6}
+{"t": 10024.242206, "type": "release", "id": 375}
+{"t": 10024.402224, "type": "press", "id": 376, "key": "p", "ch": "p", "item": "D099", "rep": 1, "pos": 7}
+{"t": 10024.498391, "type": "release", "id": 376}
+{"t": 10024.634226, "type": "other", "name": "enter", "item": "D099"}
+{"t": 10024.634226, "type": "item", "item": "D099", "rep": 1, "kind": "pw", "text": "bjklmdep", "chars": "bjklmdep", "kept": [369, 370, 371, 372, 373, 374, 375, 376], "pressed": [369, 370, 371, 372, 373, 374, 375, 376], "backs": 0, "first": 10022.258321}
+{"t": 10025.482281, "type": "press", "id": 377, "key": "k", "ch": "k", "item": "D017", "rep": 1, "pos": 0}
+{"t": 10025.578726, "type": "release", "id": 377}
+{"t": 10025.674287, "type": "press", "id": 378, "key": "s", "ch": "s", "item": "D017", "rep": 1, "pos": 1}
+{"t": 10025.770286, "type": "release", "id": 378}
+{"t": 10026.034256, "type": "press", "id": 379, "key": "2", "ch": "2", "item": "D017", "rep": 1, "pos": 2}
+{"t": 10026.130338, "type": "release", "id": 379}
+{"t": 10026.490483, "type": "press", "id": 380, "key": "x", "ch": "x", "item": "D017", "rep": 1, "pos": 3}
+{"t": 10026.58898, "type": "release", "id": 380}
+{"t": 10026.810379, "type": "press", "id": 381, "key": "t", "ch": "t", "item": "D017", "rep": 1, "pos": 4}
+{"t": 10026.939855, "type": "release", "id": 381}
+{"t": 10026.97843, "type": "press", "id": 382, "key": "e", "ch": "e", "item": "D017", "rep": 1, "pos": 5}
+{"t": 10027.106215, "type": "release", "id": 382}
+{"t": 10027.65831, "type": "press", "id": 383, "key": "j", "ch": "j", "item": "D017", "rep": 1, "pos": 6}
+{"t": 10027.722289, "type": "release", "id": 383}
+{"t": 10027.786261, "type": "press", "id": 384, "key": "j", "ch": "j", "item": "D017", "rep": 1, "pos": 7}
+{"t": 10027.850245, "type": "release", "id": 384}
+{"t": 10027.890879, "type": "other", "name": "enter", "item": "D017"}
+{"t": 10027.890879, "type": "item", "item": "D017", "rep": 1, "kind": "pw", "text": "ks2xtejj", "chars": "ks2xtejj", "kept": [377, 378, 379, 380, 381, 382, 383, 384], "pressed": [377, 378, 379, 380, 381, 382, 383, 384], "backs": 0, "first": 10025.482281}
+{"t": 10028.699417, "type": "press", "id": 385, "key": "2", "ch": "2", "item": "D095", "rep": 1, "pos": 0}
+{"t": 10028.763374, "type": "release", "id": 385}
+{"t": 10028.994239, "type": "press", "id": 386, "key": "y", "ch": "y", "item": "D095", "rep": 1, "pos": 1}
+{"t": 10029.090258, "type": "release", "id": 386}
+{"t": 10029.770312, "type": "press", "id": 387, "key": "g", "ch": "g", "item": "D095", "rep": 1, "pos": 2}
+{"t": 10029.869821, "type": "release", "id": 387}
+{"t": 10029.938504, "type": "press", "id": 388, "key": "y", "ch": "y", "item": "D095", "rep": 1, "pos": 3}
+{"t": 10030.066225, "type": "release", "id": 388}
+{"t": 10031.43421, "type": "press", "id": 389, "key": "k", "ch": "k", "item": "D095", "rep": 1, "pos": 4}
+{"t": 10031.530241, "type": "release", "id": 389}
+{"t": 10031.722226, "type": "press", "id": 390, "key": "1", "ch": "1", "item": "D095", "rep": 1, "pos": 5}
+{"t": 10031.818204, "type": "release", "id": 390}
+{"t": 10031.922297, "type": "press", "id": 391, "key": "u", "ch": "u", "item": "D095", "rep": 1, "pos": 6}
+{"t": 10032.018193, "type": "release", "id": 391}
+{"t": 10032.210453, "type": "press", "id": 392, "key": "z", "ch": "z", "item": "D095", "rep": 1, "pos": 7}
+{"t": 10032.285624, "type": "release", "id": 392}
+{"t": 10032.410333, "type": "other", "name": "enter", "item": "D095"}
+{"t": 10032.410333, "type": "item", "item": "D095", "rep": 1, "kind": "pw", "text": "2ygyk1uz", "chars": "2ygyk1uz", "kept": [385, 386, 387, 388, 389, 390, 391, 392], "pressed": [385, 386, 387, 388, 389, 390, 391, 392], "backs": 0, "first": 10028.699417}
+{"t": 10032.994277, "type": "press", "id": 393, "key": "w", "ch": "w", "item": "D074", "rep": 1, "pos": 0}
+{"t": 10033.122189, "type": "release", "id": 393}
+{"t": 10033.186264, "type": "press", "id": 394, "key": "e", "ch": "e", "item": "D074", "rep": 1, "pos": 1}
+{"t": 10033.282379, "type": "release", "id": 394}
+{"t": 10033.482382, "type": "press", "id": 395, "key": "1", "ch": "1", "item": "D074", "rep": 1, "pos": 2}
+{"t": 10033.610193, "type": "release", "id": 395}
+{"t": 10034.037, "type": "press", "id": 396, "key": "c", "ch": "c", "item": "D074", "rep": 1, "pos": 3}
+{"t": 10034.130236, "type": "release", "id": 396}
+{"t": 10034.715487, "type": "press", "id": 397, "key": "b", "ch": "b", "item": "D074", "rep": 1, "pos": 4}
+{"t": 10034.810208, "type": "release", "id": 397}
+{"t": 10035.690274, "type": "press", "id": 398, "key": "l", "ch": "l", "item": "D074", "rep": 1, "pos": 5}
+{"t": 10035.786293, "type": "release", "id": 398}
+{"t": 10036.541857, "type": "press", "id": 399, "key": "5", "ch": "5", "item": "D074", "rep": 1, "pos": 6}
+{"t": 10036.602518, "type": "release", "id": 399}
+{"t": 10036.802401, "type": "press", "id": 400, "key": "s", "ch": "s", "item": "D074", "rep": 1, "pos": 7}
+{"t": 10036.866245, "type": "release", "id": 400}
+{"t": 10036.994232, "type": "other", "name": "enter", "item": "D074"}
+{"t": 10036.994232, "type": "item", "item": "D074", "rep": 1, "kind": "pw", "text": "we1cbl5s", "chars": "we1cbl5s", "kept": [393, 394, 395, 396, 397, 398, 399, 400], "pressed": [393, 394, 395, 396, 397, 398, 399, 400], "backs": 0, "first": 10032.994277}
+{"t": 10037.906675, "type": "press", "id": 401, "key": "d", "ch": "d", "item": "D068", "rep": 1, "pos": 0}
+{"t": 10038.002303, "type": "release", "id": 401}
+{"t": 10038.131412, "type": "press", "id": 402, "key": "s", "ch": "s", "item": "D068", "rep": 1, "pos": 1}
+{"t": 10038.194199, "type": "release", "id": 402}
+{"t": 10038.330656, "type": "press", "id": 403, "key": "k", "ch": "k", "item": "D068", "rep": 1, "pos": 2}
+{"t": 10038.426424, "type": "release", "id": 403}
+{"t": 10038.882253, "type": "press", "id": 404, "key": "x", "ch": "x", "item": "D068", "rep": 1, "pos": 3}
+{"t": 10038.978423, "type": "release", "id": 404}
+{"t": 10039.140645, "type": "press", "id": 405, "key": "w", "ch": "w", "item": "D068", "rep": 1, "pos": 4}
+{"t": 10039.235497, "type": "release", "id": 405}
+{"t": 10039.370437, "type": "press", "id": 406, "key": "k", "ch": "k", "item": "D068", "rep": 1, "pos": 5}
+{"t": 10039.498493, "type": "release", "id": 406}
+{"t": 10040.570299, "type": "press", "id": 407, "key": "j", "ch": "j", "item": "D068", "rep": 1, "pos": 6}
+{"t": 10040.666301, "type": "release", "id": 407}
+{"t": 10040.738363, "type": "press", "id": 408, "key": "f", "ch": "f", "item": "D068", "rep": 1, "pos": 7}
+{"t": 10040.835087, "type": "release", "id": 408}
+{"t": 10040.83532, "type": "other", "name": "enter", "item": "D068"}
+{"t": 10040.83532, "type": "item", "item": "D068", "rep": 1, "kind": "pw", "text": "dskxwkjf", "chars": "dskxwkjf", "kept": [401, 402, 403, 404, 405, 406, 407, 408], "pressed": [401, 402, 403, 404, 405, 406, 407, 408], "backs": 0, "first": 10037.906675}
+{"t": 10042.002241, "type": "press", "id": 409, "key": "8", "ch": "8", "item": "D065", "rep": 1, "pos": 0}
+{"t": 10042.098639, "type": "release", "id": 409}
+{"t": 10042.946337, "type": "press", "id": 410, "key": "7", "ch": "7", "item": "D065", "rep": 1, "pos": 1}
+{"t": 10043.010201, "type": "release", "id": 410}
+{"t": 10043.178362, "type": "press", "id": 411, "key": "1", "ch": "1", "item": "D065", "rep": 1, "pos": 2}
+{"t": 10043.274226, "type": "release", "id": 411}
+{"t": 10043.634232, "type": "press", "id": 412, "key": "m", "ch": "m", "item": "D065", "rep": 1, "pos": 3}
+{"t": 10043.73509, "type": "release", "id": 412}
+{"t": 10043.858224, "type": "press", "id": 413, "key": "3", "ch": "3", "item": "D065", "rep": 1, "pos": 4}
+{"t": 10043.986372, "type": "release", "id": 413}
+{"t": 10044.642286, "type": "press", "id": 414, "key": "t", "ch": "t", "item": "D065", "rep": 1, "pos": 5}
+{"t": 10044.738347, "type": "release", "id": 414}
+{"t": 10044.834549, "type": "press", "id": 415, "key": "u", "ch": "u", "item": "D065", "rep": 1, "pos": 6}
+{"t": 10044.96219, "type": "release", "id": 415}
+{"t": 10045.026257, "type": "press", "id": 416, "key": "c", "ch": "c", "item": "D065", "rep": 1, "pos": 7}
+{"t": 10045.12228, "type": "release", "id": 416}
+{"t": 10045.162388, "type": "other", "name": "enter", "item": "D065"}
+{"t": 10045.162388, "type": "item", "item": "D065", "rep": 1, "kind": "pw", "text": "871m3tuc", "chars": "871m3tuc", "kept": [409, 410, 411, 412, 413, 414, 415, 416], "pressed": [409, 410, 411, 412, 413, 414, 415, 416], "backs": 0, "first": 10042.002241}
+{"t": 10045.906335, "type": "press", "id": 417, "key": "q", "ch": "q", "item": "D060", "rep": 1, "pos": 0}
+{"t": 10045.970237, "type": "release", "id": 417}
+{"t": 10046.066314, "type": "press", "id": 418, "key": "q", "ch": "q", "item": "D060", "rep": 1, "pos": 1}
+{"t": 10046.130352, "type": "release", "id": 418}
+{"t": 10046.266263, "type": "press", "id": 419, "key": "x", "ch": "x", "item": "D060", "rep": 1, "pos": 2}
+{"t": 10046.394261, "type": "release", "id": 419}
+{"t": 10046.490357, "type": "press", "id": 420, "key": "m", "ch": "m", "item": "D060", "rep": 1, "pos": 3}
+{"t": 10046.618326, "type": "release", "id": 420}
+{"t": 10047.010281, "type": "press", "id": 421, "key": "z", "ch": "z", "item": "D060", "rep": 1, "pos": 4}
+{"t": 10047.106293, "type": "release", "id": 421}
+{"t": 10047.466381, "type": "press", "id": 422, "key": "2", "ch": "2", "item": "D060", "rep": 1, "pos": 5}
+{"t": 10047.530172, "type": "release", "id": 422}
+{"t": 10047.826229, "type": "press", "id": 423, "key": "m", "ch": "m", "item": "D060", "rep": 1, "pos": 6}
+{"t": 10047.9544, "type": "release", "id": 423}
+{"t": 10048.474458, "type": "press", "id": 424, "key": "4", "ch": "4", "item": "D060", "rep": 1, "pos": 7}
+{"t": 10048.570601, "type": "release", "id": 424}
+{"t": 10048.610308, "type": "other", "name": "enter", "item": "D060"}
+{"t": 10048.610308, "type": "item", "item": "D060", "rep": 1, "kind": "pw", "text": "qqxmz2m4", "chars": "qqxmz2m4", "kept": [417, 418, 419, 420, 421, 422, 423, 424], "pressed": [417, 418, 419, 420, 421, 422, 423, 424], "backs": 0, "first": 10045.906335}
+{"t": 10049.970287, "type": "press", "id": 425, "key": "j", "ch": "j", "item": "D063", "rep": 1, "pos": 0}
+{"t": 10050.066385, "type": "release", "id": 425}
+{"t": 10050.330394, "type": "press", "id": 426, "key": "6", "ch": "6", "item": "D063", "rep": 1, "pos": 1}
+{"t": 10050.394288, "type": "release", "id": 426}
+{"t": 10050.850406, "type": "press", "id": 427, "key": "j", "ch": "j", "item": "D063", "rep": 1, "pos": 2}
+{"t": 10050.94618, "type": "release", "id": 427}
+{"t": 10052.15444, "type": "press", "id": 428, "key": "7", "ch": "7", "item": "D063", "rep": 1, "pos": 3}
+{"t": 10052.282318, "type": "release", "id": 428}
+{"t": 10052.41026, "type": "press", "id": 429, "key": "9", "ch": "9", "item": "D063", "rep": 1, "pos": 4}
+{"t": 10052.514883, "type": "release", "id": 429}
+{"t": 10052.515581, "type": "press", "id": 430, "key": "7", "ch": "7", "item": "D063", "rep": 1, "pos": 5}
+{"t": 10052.610221, "type": "release", "id": 430}
+{"t": 10053.354238, "type": "press", "id": 431, "key": "h", "ch": "h", "item": "D063", "rep": 1, "pos": 6}
+{"t": 10053.450314, "type": "release", "id": 431}
+{"t": 10053.52258, "type": "press", "id": 432, "key": "4", "ch": "4", "item": "D063", "rep": 1, "pos": 7}
+{"t": 10053.586221, "type": "release", "id": 432}
+{"t": 10053.650351, "type": "other", "name": "enter", "item": "D063"}
+{"t": 10053.650351, "type": "item", "item": "D063", "rep": 1, "kind": "pw", "text": "j6j797h4", "chars": "j6j797h4", "kept": [425, 426, 427, 428, 429, 430, 431, 432], "pressed": [425, 426, 427, 428, 429, 430, 431, 432], "backs": 0, "first": 10049.970287}
+{"t": 10054.530241, "type": "press", "id": 433, "key": "v", "ch": "v", "item": "D048", "rep": 1, "pos": 0}
+{"t": 10054.626263, "type": "release", "id": 433}
+{"t": 10054.91521, "type": "press", "id": 434, "key": "4", "ch": "4", "item": "D048", "rep": 1, "pos": 1}
+{"t": 10054.918262, "type": "press", "id": 435, "key": "3", "ch": "3", "item": "D048", "rep": 1, "pos": 2}
+{"t": 10054.946612, "type": "release", "id": 434}
+{"t": 10054.946782, "type": "release", "id": 435}
+{"t": 10055.27458, "type": "other", "name": "backspace", "item": "D048"}
+{"t": 10055.474405, "type": "other", "name": "backspace", "item": "D048"}
+{"t": 10055.93063, "type": "press", "id": 436, "key": "3", "ch": "3", "item": "D048", "rep": 1, "pos": 1}
+{"t": 10055.986279, "type": "release", "id": 436}
+{"t": 10056.090346, "type": "press", "id": 437, "key": "3", "ch": "3", "item": "D048", "rep": 1, "pos": 2}
+{"t": 10056.186402, "type": "release", "id": 437}
+{"t": 10056.578372, "type": "press", "id": 438, "key": "x", "ch": "x", "item": "D048", "rep": 1, "pos": 3}
+{"t": 10056.706348, "type": "release", "id": 438}
+{"t": 10056.770323, "type": "press", "id": 439, "key": "l", "ch": "l", "item": "D048", "rep": 1, "pos": 4}
+{"t": 10056.898462, "type": "release", "id": 439}
+{"t": 10056.938283, "type": "press", "id": 440, "key": "e", "ch": "e", "item": "D048", "rep": 1, "pos": 5}
+{"t": 10057.034227, "type": "release", "id": 440}
+{"t": 10057.8423, "type": "press", "id": 441, "key": "4", "ch": "4", "item": "D048", "rep": 1, "pos": 6}
+{"t": 10057.938331, "type": "release", "id": 441}
+{"t": 10058.106386, "type": "press", "id": 442, "key": "l", "ch": "l", "item": "D048", "rep": 1, "pos": 7}
+{"t": 10058.170341, "type": "release", "id": 442}
+{"t": 10058.266319, "type": "other", "name": "enter", "item": "D048"}
+{"t": 10058.266319, "type": "item", "item": "D048", "rep": 1, "kind": "pw", "text": "v33xle4l", "chars": "v33xle4l", "kept": [433, 436, 437, 438, 439, 440, 441, 442], "pressed": [433, 434, 435, 436, 437, 438, 439, 440, 441, 442], "backs": 2, "first": 10054.530241}
+{"t": 10059.210409, "type": "press", "id": 443, "key": "q", "ch": "q", "item": "D071", "rep": 1, "pos": 0}
+{"t": 10059.274202, "type": "release", "id": 443}
+{"t": 10059.41025, "type": "press", "id": 444, "key": "i", "ch": "i", "item": "D071", "rep": 1, "pos": 1}
+{"t": 10059.506428, "type": "press", "id": 445, "key": "o", "ch": "o", "item": "D071", "rep": 1, "pos": 2}
+{"t": 10059.538283, "type": "release", "id": 444}
+{"t": 10059.634199, "type": "release", "id": 445}
+{"t": 10059.994351, "type": "press", "id": 446, "key": "2", "ch": "2", "item": "D071", "rep": 1, "pos": 3}
+{"t": 10060.058725, "type": "release", "id": 446}
+{"t": 10060.251011, "type": "press", "id": 447, "key": "r", "ch": "r", "item": "D071", "rep": 1, "pos": 4}
+{"t": 10060.346246, "type": "release", "id": 447}
+{"t": 10061.322596, "type": "press", "id": 448, "key": "y", "ch": "y", "item": "D071", "rep": 1, "pos": 5}
+{"t": 10061.418312, "type": "release", "id": 448}
+{"t": 10061.586259, "type": "press", "id": 449, "key": "p", "ch": "p", "item": "D071", "rep": 1, "pos": 6}
+{"t": 10061.714397, "type": "release", "id": 449}
+{"t": 10062.298365, "type": "press", "id": 450, "key": "0", "ch": "0", "item": "D071", "rep": 1, "pos": 7}
+{"t": 10062.362199, "type": "release", "id": 450}
+{"t": 10062.498333, "type": "other", "name": "enter", "item": "D071"}
+{"t": 10062.498333, "type": "item", "item": "D071", "rep": 1, "kind": "pw", "text": "qio2ryp0", "chars": "qio2ryp0", "kept": [443, 444, 445, 446, 447, 448, 449, 450], "pressed": [443, 444, 445, 446, 447, 448, 449, 450], "backs": 0, "first": 10059.210409}
+{"t": 10063.274341, "type": "press", "id": 451, "key": "c", "ch": "c", "item": "D008", "rep": 1, "pos": 0}
+{"t": 10063.378755, "type": "release", "id": 451}
+{"t": 10063.378946, "type": "press", "id": 452, "key": "o", "ch": "o", "item": "D008", "rep": 1, "pos": 1}
+{"t": 10063.475153, "type": "release", "id": 452}
+{"t": 10063.475412, "type": "press", "id": 453, "key": "e", "ch": "e", "item": "D008", "rep": 1, "pos": 2}
+{"t": 10063.570326, "type": "release", "id": 453}
+{"t": 10064.282382, "type": "press", "id": 454, "key": "y", "ch": "y", "item": "D008", "rep": 1, "pos": 3}
+{"t": 10064.378336, "type": "release", "id": 454}
+{"t": 10064.450279, "type": "press", "id": 455, "key": "e", "ch": "e", "item": "D008", "rep": 1, "pos": 4}
+{"t": 10064.549771, "type": "release", "id": 455}
+{"t": 10065.290547, "type": "press", "id": 456, "key": "6", "ch": "6", "item": "D008", "rep": 1, "pos": 5}
+{"t": 10065.354612, "type": "release", "id": 456}
+{"t": 10065.778226, "type": "press", "id": 457, "key": "z", "ch": "z", "item": "D008", "rep": 1, "pos": 6}
+{"t": 10065.874218, "type": "release", "id": 457}
+{"t": 10066.075657, "type": "press", "id": 458, "key": "8", "ch": "8", "item": "D008", "rep": 1, "pos": 7}
+{"t": 10066.170232, "type": "release", "id": 458}
+{"t": 10066.338299, "type": "other", "name": "enter", "item": "D008"}
+{"t": 10066.338299, "type": "item", "item": "D008", "rep": 1, "kind": "pw", "text": "coeye6z8", "chars": "coeye6z8", "kept": [451, 452, 453, 454, 455, 456, 457, 458], "pressed": [451, 452, 453, 454, 455, 456, 457, 458], "backs": 0, "first": 10063.274341}
+{"t": 10067.474502, "type": "press", "id": 459, "key": "l", "ch": "l", "item": "D052", "rep": 1, "pos": 0}
+{"t": 10067.570214, "type": "release", "id": 459}
+{"t": 10068.386222, "type": "press", "id": 460, "key": "8", "ch": "8", "item": "D052", "rep": 1, "pos": 1}
+{"t": 10068.482257, "type": "release", "id": 460}
+{"t": 10069.682299, "type": "press", "id": 461, "key": "t", "ch": "t", "item": "D052", "rep": 1, "pos": 2}
+{"t": 10069.77828, "type": "release", "id": 461}
+{"t": 10070.338295, "type": "press", "id": 462, "key": "p", "ch": "p", "item": "D052", "rep": 1, "pos": 3}
+{"t": 10070.434207, "type": "release", "id": 462}
+{"t": 10070.986323, "type": "press", "id": 463, "key": "b", "ch": "b", "item": "D052", "rep": 1, "pos": 4}
+{"t": 10071.082397, "type": "release", "id": 463}
+{"t": 10071.538433, "type": "press", "id": 464, "key": "3", "ch": "3", "item": "D052", "rep": 1, "pos": 5}
+{"t": 10071.63438, "type": "release", "id": 464}
+{"t": 10071.962359, "type": "press", "id": 465, "key": "l", "ch": "l", "item": "D052", "rep": 1, "pos": 6}
+{"t": 10072.058324, "type": "release", "id": 465}
+{"t": 10072.322349, "type": "press", "id": 466, "key": "n", "ch": "n", "item": "D052", "rep": 1, "pos": 7}
+{"t": 10072.386211, "type": "release", "id": 466}
+{"t": 10072.578317, "type": "other", "name": "enter", "item": "D052"}
+{"t": 10072.578317, "type": "item", "item": "D052", "rep": 1, "kind": "pw", "text": "l8tpb3ln", "chars": "l8tpb3ln", "kept": [459, 460, 461, 462, 463, 464, 465, 466], "pressed": [459, 460, 461, 462, 463, 464, 465, 466], "backs": 0, "first": 10067.474502}
+{"t": 10073.522372, "type": "press", "id": 467, "key": "c", "ch": "c", "item": "D105", "rep": 1, "pos": 0}
+{"t": 10073.618198, "type": "release", "id": 467}
+{"t": 10073.754305, "type": "press", "id": 468, "key": "z", "ch": "z", "item": "D105", "rep": 1, "pos": 1}
+{"t": 10073.850458, "type": "release", "id": 468}
+{"t": 10074.074243, "type": "press", "id": 469, "key": "h", "ch": "h", "item": "D105", "rep": 1, "pos": 2}
+{"t": 10074.138288, "type": "release", "id": 469}
+{"t": 10076.642278, "type": "press", "id": 470, "key": "j", "ch": "j", "item": "D105", "rep": 1, "pos": 3}
+{"t": 10076.738393, "type": "release", "id": 470}
+{"t": 10077.586382, "type": "press", "id": 471, "key": "t", "ch": "t", "item": "D105", "rep": 1, "pos": 4}
+{"t": 10077.650281, "type": "release", "id": 471}
+{"t": 10077.754302, "type": "press", "id": 472, "key": "t", "ch": "t", "item": "D105", "rep": 1, "pos": 5}
+{"t": 10077.850347, "type": "release", "id": 472}
+{"t": 10077.978568, "type": "press", "id": 473, "key": "7", "ch": "7", "item": "D105", "rep": 1, "pos": 6}
+{"t": 10078.07453, "type": "release", "id": 473}
+{"t": 10078.370324, "type": "press", "id": 474, "key": "a", "ch": "a", "item": "D105", "rep": 1, "pos": 7}
+{"t": 10078.466359, "type": "release", "id": 474}
+{"t": 10078.594461, "type": "other", "name": "enter", "item": "D105"}
+{"t": 10078.594461, "type": "item", "item": "D105", "rep": 1, "kind": "pw", "text": "czhjtt7a", "chars": "czhjtt7a", "kept": [467, 468, 469, 470, 471, 472, 473, 474], "pressed": [467, 468, 469, 470, 471, 472, 473, 474], "backs": 0, "first": 10073.522372}
+{"t": 10079.602297, "type": "press", "id": 475, "key": "v", "ch": "v", "item": "D015", "rep": 1, "pos": 0}
+{"t": 10079.698319, "type": "release", "id": 475}
+{"t": 10079.898652, "type": "press", "id": 476, "key": "9", "ch": "9", "item": "D015", "rep": 1, "pos": 1}
+{"t": 10079.962293, "type": "release", "id": 476}
+{"t": 10081.034256, "type": "press", "id": 477, "key": "l", "ch": "l", "item": "D015", "rep": 1, "pos": 2}
+{"t": 10081.130268, "type": "release", "id": 477}
+{"t": 10081.394405, "type": "press", "id": 478, "key": "h", "ch": "h", "item": "D015", "rep": 1, "pos": 3}
+{"t": 10081.458269, "type": "release", "id": 478}
+{"t": 10081.586617, "type": "press", "id": 479, "key": "e", "ch": "e", "item": "D015", "rep": 1, "pos": 4}
+{"t": 10081.682315, "type": "release", "id": 479}
+{"t": 10082.73081, "type": "press", "id": 480, "key": "6", "ch": "6", "item": "D015", "rep": 1, "pos": 5}
+{"t": 10082.826356, "type": "release", "id": 480}
+{"t": 10083.018298, "type": "press", "id": 481, "key": "p", "ch": "p", "item": "D015", "rep": 1, "pos": 6}
+{"t": 10083.115126, "type": "release", "id": 481}
+{"t": 10083.282329, "type": "press", "id": 482, "key": "x", "ch": "x", "item": "D015", "rep": 1, "pos": 7}
+{"t": 10083.37828, "type": "release", "id": 482}
+{"t": 10083.442362, "type": "other", "name": "enter", "item": "D015"}
+{"t": 10083.442362, "type": "item", "item": "D015", "rep": 1, "kind": "pw", "text": "v9lhe6px", "chars": "v9lhe6px", "kept": [475, 476, 477, 478, 479, 480, 481, 482], "pressed": [475, 476, 477, 478, 479, 480, 481, 482], "backs": 0, "first": 10079.602297}
+{"t": 10084.779396, "type": "press", "id": 483, "key": "d", "ch": "d", "item": "D020", "rep": 1, "pos": 0}
+{"t": 10084.875031, "type": "release", "id": 483}
+{"t": 10085.002395, "type": "press", "id": 484, "key": "r", "ch": "r", "item": "D020", "rep": 1, "pos": 1}
+{"t": 10085.098464, "type": "release", "id": 484}
+{"t": 10085.426462, "type": "press", "id": 485, "key": "p", "ch": "p", "item": "D020", "rep": 1, "pos": 2}
+{"t": 10085.554323, "type": "release", "id": 485}
+{"t": 10085.818443, "type": "press", "id": 486, "key": "l", "ch": "l", "item": "D020", "rep": 1, "pos": 3}
+{"t": 10085.914464, "type": "release", "id": 486}
+{"t": 10086.370277, "type": "press", "id": 487, "key": "1", "ch": "1", "item": "D020", "rep": 1, "pos": 4}
+{"t": 10086.498285, "type": "release", "id": 487}
+{"t": 10086.801718, "type": "press", "id": 488, "key": "v", "ch": "v", "item": "D020", "rep": 1, "pos": 5}
+{"t": 10086.891181, "type": "release", "id": 488}
+{"t": 10087.08248, "type": "press", "id": 489, "key": "2", "ch": "2", "item": "D020", "rep": 1, "pos": 6}
+{"t": 10087.146282, "type": "release", "id": 489}
+{"t": 10087.506349, "type": "press", "id": 490, "key": "o", "ch": "o", "item": "D020", "rep": 1, "pos": 7}
+{"t": 10087.634279, "type": "release", "id": 490}
+{"t": 10087.866575, "type": "other", "name": "enter", "item": "D020"}
+{"t": 10087.866575, "type": "item", "item": "D020", "rep": 1, "kind": "pw", "text": "drpl1v2o", "chars": "drpl1v2o", "kept": [483, 484, 485, 486, 487, 488, 489, 490], "pressed": [483, 484, 485, 486, 487, 488, 489, 490], "backs": 0, "first": 10084.779396}
+{"t": 10090.012698, "type": "press", "id": 491, "key": "q", "ch": "q", "item": "D073", "rep": 1, "pos": 0}
+{"t": 10090.106408, "type": "release", "id": 491}
+{"t": 10090.530713, "type": "press", "id": 492, "key": "d", "ch": "d", "item": "D073", "rep": 1, "pos": 1}
+{"t": 10090.626257, "type": "release", "id": 492}
+{"t": 10091.506509, "type": "press", "id": 493, "key": "v", "ch": "v", "item": "D073", "rep": 1, "pos": 2}
+{"t": 10091.602335, "type": "release", "id": 493}
+{"t": 10091.738375, "type": "press", "id": 494, "key": "h", "ch": "h", "item": "D073", "rep": 1, "pos": 3}
+{"t": 10091.834246, "type": "release", "id": 494}
+{"t": 10092.258379, "type": "press", "id": 495, "key": "3", "ch": "3", "item": "D073", "rep": 1, "pos": 4}
+{"t": 10092.322222, "type": "release", "id": 495}
+{"t": 10092.418341, "type": "press", "id": 496, "key": "3", "ch": "3", "item": "D073", "rep": 1, "pos": 5}
+{"t": 10092.514637, "type": "release", "id": 496}
+{"t": 10092.842394, "type": "press", "id": 497, "key": "7", "ch": "7", "item": "D073", "rep": 1, "pos": 6}
+{"t": 10092.938213, "type": "release", "id": 497}
+{"t": 10093.234314, "type": "press", "id": 498, "key": "5", "ch": "5", "item": "D073", "rep": 1, "pos": 7}
+{"t": 10093.298364, "type": "release", "id": 498}
+{"t": 10093.330549, "type": "other", "name": "enter", "item": "D073"}
+{"t": 10093.330549, "type": "item", "item": "D073", "rep": 1, "kind": "pw", "text": "qdvh3375", "chars": "qdvh3375", "kept": [491, 492, 493, 494, 495, 496, 497, 498], "pressed": [491, 492, 493, 494, 495, 496, 497, 498], "backs": 0, "first": 10090.012698}
+{"t": 10094.530715, "type": "press", "id": 499, "key": "v", "ch": "v", "item": "D101", "rep": 1, "pos": 0}
+{"t": 10094.634222, "type": "release", "id": 499}
+{"t": 10094.766194, "type": "press", "id": 500, "key": "h", "ch": "h", "item": "D101", "rep": 1, "pos": 1}
+{"t": 10094.858286, "type": "release", "id": 500}
+{"t": 10094.98635, "type": "press", "id": 501, "key": "w", "ch": "w", "item": "D101", "rep": 1, "pos": 2}
+{"t": 10095.082367, "type": "release", "id": 501}
+{"t": 10095.410369, "type": "press", "id": 502, "key": "3", "ch": "3", "item": "D101", "rep": 1, "pos": 3}
+{"t": 10095.50629, "type": "release", "id": 502}
+{"t": 10095.674283, "type": "press", "id": 503, "key": "d", "ch": "d", "item": "D101", "rep": 1, "pos": 4}
+{"t": 10095.802333, "type": "release", "id": 503}
+{"t": 10096.450475, "type": "press", "id": 504, "key": "j", "ch": "j", "item": "D101", "rep": 1, "pos": 5}
+{"t": 10096.546261, "type": "release", "id": 504}
+{"t": 10096.747386, "type": "press", "id": 505, "key": "v", "ch": "v", "item": "D101", "rep": 1, "pos": 6}
+{"t": 10096.843187, "type": "release", "id": 505}
+{"t": 10096.843551, "type": "press", "id": 506, "key": "a", "ch": "a", "item": "D101", "rep": 1, "pos": 7}
+{"t": 10096.93832, "type": "other", "name": "enter", "item": "D101"}
+{"t": 10096.93832, "type": "item", "item": "D101", "rep": 1, "kind": "pw", "text": "vhw3djva", "chars": "vhw3djva", "kept": [499, 500, 501, 502, 503, 504, 505, 506], "pressed": [499, 500, 501, 502, 503, 504, 505, 506], "backs": 0, "first": 10094.530715}
+{"t": 10096.970273, "type": "release", "id": 506}
+{"t": 10098.340644, "type": "press", "id": 507, "key": "7", "ch": "7", "item": "D046", "rep": 1, "pos": 0}
+{"t": 10098.402321, "type": "release", "id": 507}
+{"t": 10098.570399, "type": "press", "id": 508, "key": "4", "ch": "4", "item": "D046", "rep": 1, "pos": 1}
+{"t": 10098.634339, "type": "release", "id": 508}
+{"t": 10099.314339, "type": "press", "id": 509, "key": "r", "ch": "r", "item": "D046", "rep": 1, "pos": 2}
+{"t": 10099.410376, "type": "release", "id": 509}
+{"t": 10099.546324, "type": "press", "id": 510, "key": "c", "ch": "c", "item": "D046", "rep": 1, "pos": 3}
+{"t": 10099.642358, "type": "release", "id": 510}
+{"t": 10100.41832, "type": "press", "id": 511, "key": "s", "ch": "s", "item": "D046", "rep": 1, "pos": 4}
+{"t": 10100.514354, "type": "release", "id": 511}
+{"t": 10101.170463, "type": "press", "id": 512, "key": "n", "ch": "n", "item": "D046", "rep": 1, "pos": 5}
+{"t": 10101.234369, "type": "release", "id": 512}
+{"t": 10101.394295, "type": "press", "id": 513, "key": "y", "ch": "y", "item": "D046", "rep": 1, "pos": 6}
+{"t": 10101.426374, "type": "release", "id": 513}
+{"t": 10101.530559, "type": "press", "id": 514, "key": "y", "ch": "y", "item": "D046", "rep": 1, "pos": 7}
+{"t": 10101.59482, "type": "release", "id": 514}
+{"t": 10101.595091, "type": "other", "name": "enter", "item": "D046"}
+{"t": 10101.595091, "type": "item", "item": "D046", "rep": 1, "kind": "pw", "text": "74rcsnyy", "chars": "74rcsnyy", "kept": [507, 508, 509, 510, 511, 512, 513, 514], "pressed": [507, 508, 509, 510, 511, 512, 513, 514], "backs": 0, "first": 10098.340644}
+{"t": 10102.570349, "type": "press", "id": 515, "key": "i", "ch": "i", "item": "D007", "rep": 1, "pos": 0}
+{"t": 10102.666227, "type": "release", "id": 515}
+{"t": 10102.826313, "type": "press", "id": 516, "key": "y", "ch": "y", "item": "D007", "rep": 1, "pos": 1}
+{"t": 10102.922336, "type": "release", "id": 516}
+{"t": 10103.546277, "type": "press", "id": 517, "key": "f", "ch": "f", "item": "D007", "rep": 1, "pos": 2}
+{"t": 10103.677482, "type": "release", "id": 517}
+{"t": 10103.938296, "type": "press", "id": 518, "key": "v", "ch": "v", "item": "D007", "rep": 1, "pos": 3}
+{"t": 10104.034498, "type": "release", "id": 518}
+{"t": 10105.010265, "type": "press", "id": 519, "key": "7", "ch": "7", "item": "D007", "rep": 1, "pos": 4}
+{"t": 10105.10626, "type": "release", "id": 519}
+{"t": 10105.362326, "type": "press", "id": 520, "key": "h", "ch": "h", "item": "D007", "rep": 1, "pos": 5}
+{"t": 10105.498419, "type": "release", "id": 520}
+{"t": 10106.082331, "type": "press", "id": 521, "key": "r", "ch": "r", "item": "D007", "rep": 1, "pos": 6}
+{"t": 10106.178232, "type": "release", "id": 521}
+{"t": 10106.442515, "type": "press", "id": 522, "key": "j", "ch": "j", "item": "D007", "rep": 1, "pos": 7}
+{"t": 10106.538357, "type": "release", "id": 522}
+{"t": 10106.602492, "type": "other", "name": "enter", "item": "D007"}
+{"t": 10106.602492, "type": "item", "item": "D007", "rep": 1, "kind": "pw", "text": "iyfv7hrj", "chars": "iyfv7hrj", "kept": [515, 516, 517, 518, 519, 520, 521, 522], "pressed": [515, 516, 517, 518, 519, 520, 521, 522], "backs": 0, "first": 10102.570349}
+{"t": 10107.28427, "type": "press", "id": 523, "key": "e", "ch": "e", "item": "D009", "rep": 1, "pos": 0}
+{"t": 10107.410295, "type": "release", "id": 523}
+{"t": 10107.642386, "type": "press", "id": 524, "key": "3", "ch": "3", "item": "D009", "rep": 1, "pos": 1}
+{"t": 10107.738281, "type": "release", "id": 524}
+{"t": 10108.618483, "type": "press", "id": 525, "key": "f", "ch": "f", "item": "D009", "rep": 1, "pos": 2}
+{"t": 10108.746296, "type": "release", "id": 525}
+{"t": 10109.042309, "type": "press", "id": 526, "key": "v", "ch": "v", "item": "D009", "rep": 1, "pos": 3}
+{"t": 10109.138494, "type": "release", "id": 526}
+{"t": 10109.266444, "type": "press", "id": 527, "key": "z", "ch": "z", "item": "D009", "rep": 1, "pos": 4}
+{"t": 10109.362212, "type": "release", "id": 527}
+{"t": 10109.92239, "type": "press", "id": 528, "key": "f", "ch": "f", "item": "D009", "rep": 1, "pos": 5}
+{"t": 10110.018333, "type": "release", "id": 528}
+{"t": 10110.210281, "type": "press", "id": 529, "key": "0", "ch": "0", "item": "D009", "rep": 1, "pos": 6}
+{"t": 10110.274281, "type": "release", "id": 529}
+{"t": 10110.346854, "type": "press", "id": 530, "key": "3", "ch": "3", "item": "D009", "rep": 1, "pos": 7}
+{"t": 10110.442269, "type": "release", "id": 530}
+{"t": 10110.474489, "type": "other", "name": "enter", "item": "D009"}
+{"t": 10110.474489, "type": "item", "item": "D009", "rep": 1, "kind": "pw", "text": "e3fvzf03", "chars": "e3fvzf03", "kept": [523, 524, 525, 526, 527, 528, 529, 530], "pressed": [523, 524, 525, 526, 527, 528, 529, 530], "backs": 0, "first": 10107.28427}
+{"t": 10111.546383, "type": "press", "id": 531, "key": "8", "ch": "8", "item": "D062", "rep": 1, "pos": 0}
+{"t": 10111.642372, "type": "release", "id": 531}
+{"t": 10111.842348, "type": "press", "id": 532, "key": "w", "ch": "w", "item": "D062", "rep": 1, "pos": 1}
+{"t": 10111.938301, "type": "release", "id": 532}
+{"t": 10112.13104, "type": "press", "id": 533, "key": "r", "ch": "r", "item": "D062", "rep": 1, "pos": 2}
+{"t": 10112.226345, "type": "release", "id": 533}
+{"t": 10113.138351, "type": "press", "id": 534, "key": "l", "ch": "l", "item": "D062", "rep": 1, "pos": 3}
+{"t": 10113.234291, "type": "release", "id": 534}
+{"t": 10113.30626, "type": "press", "id": 535, "key": "l", "ch": "l", "item": "D062", "rep": 1, "pos": 4}
+{"t": 10113.370344, "type": "release", "id": 535}
+{"t": 10113.466436, "type": "press", "id": 536, "key": "o", "ch": "o", "item": "D062", "rep": 1, "pos": 5}
+{"t": 10113.594268, "type": "release", "id": 536}
+{"t": 10114.378259, "type": "press", "id": 537, "key": "4", "ch": "4", "item": "D062", "rep": 1, "pos": 6}
+{"t": 10114.442798, "type": "release", "id": 537}
+{"t": 10114.69899, "type": "press", "id": 538, "key": "c", "ch": "c", "item": "D062", "rep": 1, "pos": 7}
+{"t": 10114.762267, "type": "release", "id": 538}
+{"t": 10114.834439, "type": "other", "name": "enter", "item": "D062"}
+{"t": 10114.834439, "type": "item", "item": "D062", "rep": 1, "kind": "pw", "text": "8wrllo4c", "chars": "8wrllo4c", "kept": [531, 532, 533, 534, 535, 536, 537, 538], "pressed": [531, 532, 533, 534, 535, 536, 537, 538], "backs": 0, "first": 10111.546383}
+{"t": 10115.418406, "type": "press", "id": 539, "key": "w", "ch": "w", "item": "D094", "rep": 1, "pos": 0}
+{"t": 10115.483129, "type": "release", "id": 539}
+{"t": 10115.578303, "type": "press", "id": 540, "key": "w", "ch": "w", "item": "D094", "rep": 1, "pos": 1}
+{"t": 10115.675183, "type": "release", "id": 540}
+{"t": 10116.162492, "type": "press", "id": 541, "key": "8", "ch": "8", "item": "D094", "rep": 1, "pos": 2}
+{"t": 10116.258292, "type": "release", "id": 541}
+{"t": 10116.426392, "type": "press", "id": 542, "key": "v", "ch": "v", "item": "D094", "rep": 1, "pos": 3}
+{"t": 10116.522316, "type": "release", "id": 542}
+{"t": 10117.17121, "type": "press", "id": 543, "key": "r", "ch": "r", "item": "D094", "rep": 1, "pos": 4}
+{"t": 10117.266326, "type": "release", "id": 543}
+{"t": 10117.434451, "type": "press", "id": 544, "key": "a", "ch": "a", "item": "D094", "rep": 1, "pos": 5}
+{"t": 10117.530723, "type": "release", "id": 544}
+{"t": 10117.762326, "type": "press", "id": 545, "key": "t", "ch": "t", "item": "D094", "rep": 1, "pos": 6}
+{"t": 10117.826301, "type": "release", "id": 545}
+{"t": 10118.442385, "type": "press", "id": 546, "key": "k", "ch": "k", "item": "D094", "rep": 1, "pos": 7}
+{"t": 10118.538445, "type": "release", "id": 546}
+{"t": 10118.570397, "type": "other", "name": "enter", "item": "D094"}
+{"t": 10118.570397, "type": "item", "item": "D094", "rep": 1, "kind": "pw", "text": "ww8vratk", "chars": "ww8vratk", "kept": [539, 540, 541, 542, 543, 544, 545, 546], "pressed": [539, 540, 541, 542, 543, 544, 545, 546], "backs": 0, "first": 10115.418406}
+{"t": 10119.418385, "type": "press", "id": 547, "key": "m", "ch": "m", "item": "D023", "rep": 1, "pos": 0}
+{"t": 10119.514354, "type": "release", "id": 547}
+{"t": 10119.57844, "type": "press", "id": 548, "key": "r", "ch": "r", "item": "D023", "rep": 1, "pos": 1}
+{"t": 10119.675593, "type": "release", "id": 548}
+{"t": 10120.268524, "type": "press", "id": 549, "key": "p", "ch": "p", "item": "D023", "rep": 1, "pos": 2}
+{"t": 10120.394373, "type": "release", "id": 549}
+{"t": 10120.458747, "type": "press", "id": 550, "key": "d", "ch": "d", "item": "D023", "rep": 1, "pos": 3}
+{"t": 10120.554322, "type": "release", "id": 550}
+{"t": 10121.338608, "type": "press", "id": 551, "key": "b", "ch": "b", "item": "D023", "rep": 1, "pos": 4}
+{"t": 10121.434654, "type": "release", "id": 551}
+{"t": 10121.498351, "type": "press", "id": 552, "key": "s", "ch": "s", "item": "D023", "rep": 1, "pos": 5}
+{"t": 10121.594366, "type": "release", "id": 552}
+{"t": 10122.154297, "type": "press", "id": 553, "key": "5", "ch": "5", "item": "D023", "rep": 1, "pos": 6}
+{"t": 10122.250344, "type": "release", "id": 553}
+{"t": 10122.346379, "type": "press", "id": 554, "key": "m", "ch": "m", "item": "D023", "rep": 1, "pos": 7}
+{"t": 10122.474259, "type": "release", "id": 554}
+{"t": 10122.610409, "type": "other", "name": "enter", "item": "D023"}
+{"t": 10122.610409, "type": "item", "item": "D023", "rep": 1, "kind": "pw", "text": "mrpdbs5m", "chars": "mrpdbs5m", "kept": [547, 548, 549, 550, 551, 552, 553, 554], "pressed": [547, 548, 549, 550, 551, 552, 553, 554], "backs": 0, "first": 10119.418385}
+{"t": 10123.514371, "type": "press", "id": 555, "key": "o", "ch": "o", "item": "D038", "rep": 1, "pos": 0}
+{"t": 10123.610294, "type": "release", "id": 555}
+{"t": 10123.6823, "type": "press", "id": 556, "key": "q", "ch": "q", "item": "D038", "rep": 1, "pos": 1}
+{"t": 10123.778276, "type": "release", "id": 556}
+{"t": 10123.970361, "type": "press", "id": 557, "key": "1", "ch": "1", "item": "D038", "rep": 1, "pos": 2}
+{"t": 10124.066308, "type": "release", "id": 557}
+{"t": 10124.554442, "type": "press", "id": 558, "key": "3", "ch": "3", "item": "D038", "rep": 1, "pos": 3}
+{"t": 10124.658448, "type": "release", "id": 558}
+{"t": 10125.466387, "type": "press", "id": 559, "key": "b", "ch": "b", "item": "D038", "rep": 1, "pos": 4}
+{"t": 10125.562256, "type": "release", "id": 559}
+{"t": 10125.634387, "type": "press", "id": 560, "key": "j", "ch": "j", "item": "D038", "rep": 1, "pos": 5}
+{"t": 10125.730737, "type": "release", "id": 560}
+{"t": 10126.674269, "type": "press", "id": 561, "key": "7", "ch": "7", "item": "D038", "rep": 1, "pos": 6}
+{"t": 10126.8026, "type": "press", "id": 562, "key": "8", "ch": "8", "item": "D038", "rep": 1, "pos": 7}
+{"t": 10126.834394, "type": "release", "id": 561}
+{"t": 10126.898431, "type": "release", "id": 562}
+{"t": 10127.066424, "type": "other", "name": "enter", "item": "D038"}
+{"t": 10127.066424, "type": "item", "item": "D038", "rep": 1, "kind": "pw", "text": "oq13bj78", "chars": "oq13bj78", "kept": [555, 556, 557, 558, 559, 560, 561, 562], "pressed": [555, 556, 557, 558, 559, 560, 561, 562], "backs": 0, "first": 10123.514371}
+{"t": 10127.938311, "type": "press", "id": 563, "key": "a", "ch": "a", "item": "D066", "rep": 1, "pos": 0}
+{"t": 10128.106396, "type": "release", "id": 563}
+{"t": 10128.426387, "type": "press", "id": 564, "key": "4", "ch": "4", "item": "D066", "rep": 1, "pos": 1}
+{"t": 10128.522465, "type": "release", "id": 564}
+{"t": 10128.882442, "type": "press", "id": 565, "key": "1", "ch": "1", "item": "D066", "rep": 1, "pos": 2}
+{"t": 10128.986641, "type": "release", "id": 565}
+{"t": 10129.114455, "type": "press", "id": 566, "key": "r", "ch": "r", "item": "D066", "rep": 1, "pos": 3}
+{"t": 10129.242348, "type": "release", "id": 566}
+{"t": 10129.538664, "type": "press", "id": 567, "key": "b", "ch": "b", "item": "D066", "rep": 1, "pos": 4}
+{"t": 10129.666403, "type": "release", "id": 567}
+{"t": 10130.282507, "type": "press", "id": 568, "key": "5", "ch": "5", "item": "D066", "rep": 1, "pos": 5}
+{"t": 10130.346613, "type": "release", "id": 568}
+{"t": 10130.642315, "type": "other", "name": "backspace", "item": "D066"}
+{"t": 10130.770429, "type": "press", "id": 569, "key": "4", "ch": "4", "item": "D066", "rep": 1, "pos": 5}
+{"t": 10130.866441, "type": "release", "id": 569}
+{"t": 10130.97032, "type": "press", "id": 570, "key": "q", "ch": "q", "item": "D066", "rep": 1, "pos": 6}
+{"t": 10131.098516, "type": "release", "id": 570}
+{"t": 10131.874328, "type": "press", "id": 571, "key": "v", "ch": "v", "item": "D066", "rep": 1, "pos": 7}
+{"t": 10131.970317, "type": "release", "id": 571}
+{"t": 10132.434453, "type": "other", "name": "enter", "item": "D066"}
+{"t": 10132.434453, "type": "item", "item": "D066", "rep": 1, "kind": "pw", "text": "a41rb4qv", "chars": "a41rb4qv", "kept": [563, 564, 565, 566, 567, 569, 570, 571], "pressed": [563, 564, 565, 566, 567, 568, 569, 570, 571], "backs": 1, "first": 10127.938311}
+{"t": 10133.570901, "type": "press", "id": 572, "key": "h", "ch": "h", "item": "D070", "rep": 1, "pos": 0}
+{"t": 10133.666308, "type": "release", "id": 572}
+{"t": 10134.154435, "type": "press", "id": 573, "key": "k", "ch": "k", "item": "D070", "rep": 1, "pos": 1}
+{"t": 10134.250273, "type": "release", "id": 573}
+{"t": 10134.315276, "type": "press", "id": 574, "key": "a", "ch": "a", "item": "D070", "rep": 1, "pos": 2}
+{"t": 10134.44227, "type": "release", "id": 574}
+{"t": 10134.906351, "type": "press", "id": 575, "key": "j", "ch": "j", "item": "D070", "rep": 1, "pos": 3}
+{"t": 10135.034452, "type": "release", "id": 575}
+{"t": 10135.197549, "type": "press", "id": 576, "key": "w", "ch": "w", "item": "D070", "rep": 1, "pos": 4}
+{"t": 10135.290322, "type": "release", "id": 576}
+{"t": 10135.746706, "type": "press", "id": 577, "key": "2", "ch": "2", "item": "D070", "rep": 1, "pos": 5}
+{"t": 10135.874316, "type": "release", "id": 577}
+{"t": 10136.074328, "type": "press", "id": 578, "key": "9", "ch": "9", "item": "D070", "rep": 1, "pos": 6}
+{"t": 10136.202338, "type": "release", "id": 578}
+{"t": 10136.298327, "type": "press", "id": 579, "key": "x", "ch": "x", "item": "D070", "rep": 1, "pos": 7}
+{"t": 10136.36234, "type": "release", "id": 579}
+{"t": 10136.40237, "type": "other", "name": "enter", "item": "D070"}
+{"t": 10136.40237, "type": "item", "item": "D070", "rep": 1, "kind": "pw", "text": "hkajw29x", "chars": "hkajw29x", "kept": [572, 573, 574, 575, 576, 577, 578, 579], "pressed": [572, 573, 574, 575, 576, 577, 578, 579], "backs": 0, "first": 10133.570901}
+{"t": 10137.37827, "type": "press", "id": 580, "key": "s", "ch": "s", "item": "D064", "rep": 1, "pos": 0}
+{"t": 10137.442283, "type": "release", "id": 580}
+{"t": 10137.666304, "type": "press", "id": 581, "key": "2", "ch": "2", "item": "D064", "rep": 1, "pos": 1}
+{"t": 10137.730558, "type": "release", "id": 581}
+{"t": 10138.738302, "type": "press", "id": 582, "key": "j", "ch": "j", "item": "D064", "rep": 1, "pos": 2}
+{"t": 10138.834345, "type": "release", "id": 582}
+{"t": 10138.970336, "type": "press", "id": 583, "key": "i", "ch": "i", "item": "D064", "rep": 1, "pos": 3}
+{"t": 10139.098371, "type": "release", "id": 583}
+{"t": 10140.042661, "type": "press", "id": 584, "key": "y", "ch": "y", "item": "D064", "rep": 1, "pos": 4}
+{"t": 10140.138421, "type": "release", "id": 584}
+{"t": 10140.307197, "type": "press", "id": 585, "key": "b", "ch": "b", "item": "D064", "rep": 1, "pos": 5}
+{"t": 10140.370251, "type": "release", "id": 585}
+{"t": 10140.498421, "type": "press", "id": 586, "key": "o", "ch": "o", "item": "D064", "rep": 1, "pos": 6}
+{"t": 10140.562372, "type": "release", "id": 586}
+{"t": 10140.658322, "type": "press", "id": 587, "key": "1", "ch": "1", "item": "D064", "rep": 1, "pos": 7}
+{"t": 10140.72232, "type": "release", "id": 587}
+{"t": 10140.754327, "type": "other", "name": "enter", "item": "D064"}
+{"t": 10140.754327, "type": "item", "item": "D064", "rep": 1, "kind": "pw", "text": "s2jiybo1", "chars": "s2jiybo1", "kept": [580, 581, 582, 583, 584, 585, 586, 587], "pressed": [580, 581, 582, 583, 584, 585, 586, 587], "backs": 0, "first": 10137.37827}
+{"t": 10141.866309, "type": "press", "id": 588, "key": "0", "ch": "0", "item": "D037", "rep": 1, "pos": 0}
+{"t": 10141.930588, "type": "release", "id": 588}
+{"t": 10142.122701, "type": "press", "id": 589, "key": "d", "ch": "d", "item": "D037", "rep": 1, "pos": 1}
+{"t": 10142.218321, "type": "release", "id": 589}
+{"t": 10142.290357, "type": "press", "id": 590, "key": "d", "ch": "d", "item": "D037", "rep": 1, "pos": 2}
+{"t": 10142.386327, "type": "release", "id": 590}
+{"t": 10142.546975, "type": "press", "id": 591, "key": "v", "ch": "v", "item": "D037", "rep": 1, "pos": 3}
+{"t": 10142.674953, "type": "release", "id": 591}
+{"t": 10143.226287, "type": "press", "id": 592, "key": "b", "ch": "b", "item": "D037", "rep": 1, "pos": 4}
+{"t": 10143.330492, "type": "release", "id": 592}
+{"t": 10143.394294, "type": "press", "id": 593, "key": "p", "ch": "p", "item": "D037", "rep": 1, "pos": 5}
+{"t": 10143.522408, "type": "release", "id": 593}
+{"t": 10143.754319, "type": "press", "id": 594, "key": "1", "ch": "1", "item": "D037", "rep": 1, "pos": 6}
+{"t": 10143.818508, "type": "press", "id": 595, "key": "3", "ch": "3", "item": "D037", "rep": 1, "pos": 7}
+{"t": 10143.882602, "type": "release", "id": 594}
+{"t": 10143.947484, "type": "release", "id": 595}
+{"t": 10143.947909, "type": "other", "name": "enter", "item": "D037"}
+{"t": 10144.498319, "type": "other", "name": "backspace", "item": "D037"}
+{"t": 10144.658443, "type": "other", "name": "backspace", "item": "D037"}
+{"t": 10145.282678, "type": "press", "id": 596, "key": "l", "ch": "l", "item": "D037", "rep": 1, "pos": 6}
+{"t": 10145.37835, "type": "release", "id": 596}
+{"t": 10145.410384, "type": "press", "id": 597, "key": "3", "ch": "3", "item": "D037", "rep": 1, "pos": 7}
+{"t": 10145.474342, "type": "release", "id": 597}
+{"t": 10145.506723, "type": "other", "name": "enter", "item": "D037"}
+{"t": 10145.506723, "type": "item", "item": "D037", "rep": 1, "kind": "pw", "text": "0ddvbpl3", "chars": "0ddvbpl3", "kept": [588, 589, 590, 591, 592, 593, 596, 597], "pressed": [588, 589, 590, 591, 592, 593, 594, 595, 596, 597], "backs": 2, "first": 10141.866309}
+{"t": 10146.546878, "type": "press", "id": 598, "key": "n", "ch": "n", "item": "D089", "rep": 1, "pos": 0}
+{"t": 10146.642389, "type": "release", "id": 598}
+{"t": 10146.842375, "type": "press", "id": 599, "key": "8", "ch": "8", "item": "D089", "rep": 1, "pos": 1}
+{"t": 10146.906319, "type": "release", "id": 599}
+{"t": 10147.098431, "type": "press", "id": 600, "key": "0", "ch": "0", "item": "D089", "rep": 1, "pos": 2}
+{"t": 10147.166871, "type": "release", "id": 600}
+{"t": 10147.266384, "type": "press", "id": 601, "key": "0", "ch": "0", "item": "D089", "rep": 1, "pos": 3}
+{"t": 10147.362361, "type": "release", "id": 601}
+{"t": 10147.554389, "type": "press", "id": 602, "key": "d", "ch": "d", "item": "D089", "rep": 1, "pos": 4}
+{"t": 10147.682297, "type": "release", "id": 602}
+{"t": 10148.370368, "type": "press", "id": 603, "key": "6", "ch": "6", "item": "D089", "rep": 1, "pos": 5}
+{"t": 10148.434352, "type": "release", "id": 603}
+{"t": 10148.626288, "type": "press", "id": 604, "key": "u", "ch": "u", "item": "D089", "rep": 1, "pos": 6}
+{"t": 10148.734149, "type": "release", "id": 604}
+{"t": 10148.890441, "type": "press", "id": 605, "key": "l", "ch": "l", "item": "D089", "rep": 1, "pos": 7}
+{"t": 10148.98632, "type": "release", "id": 605}
+{"t": 10149.018445, "type": "other", "name": "enter", "item": "D089"}
+{"t": 10149.018445, "type": "item", "item": "D089", "rep": 1, "kind": "pw", "text": "n800d6ul", "chars": "n800d6ul", "kept": [598, 599, 600, 601, 602, 603, 604, 605], "pressed": [598, 599, 600, 601, 602, 603, 604, 605], "backs": 0, "first": 10146.546878}
+{"t": 10149.898466, "type": "press", "id": 606, "key": "f", "ch": "f", "item": "D092", "rep": 1, "pos": 0}
+{"t": 10149.994301, "type": "release", "id": 606}
+{"t": 10150.026565, "type": "press", "id": 607, "key": "l", "ch": "l", "item": "D092", "rep": 1, "pos": 1}
+{"t": 10150.122307, "type": "release", "id": 607}
+{"t": 10150.322369, "type": "press", "id": 608, "key": "n", "ch": "n", "item": "D092", "rep": 1, "pos": 2}
+{"t": 10150.418358, "type": "release", "id": 608}
+{"t": 10151.034379, "type": "press", "id": 609, "key": "k", "ch": "k", "item": "D092", "rep": 1, "pos": 3}
+{"t": 10151.162317, "type": "release", "id": 609}
+{"t": 10151.59463, "type": "press", "id": 610, "key": "2", "ch": "2", "item": "D092", "rep": 1, "pos": 4}
+{"t": 10151.690434, "type": "release", "id": 610}
+{"t": 10151.946777, "type": "press", "id": 611, "key": "h", "ch": "h", "item": "D092", "rep": 1, "pos": 5}
+{"t": 10152.042443, "type": "release", "id": 611}
+{"t": 10152.082526, "type": "press", "id": 612, "key": "i", "ch": "i", "item": "D092", "rep": 1, "pos": 6}
+{"t": 10152.210639, "type": "release", "id": 612}
+{"t": 10152.762459, "type": "press", "id": 613, "key": "5", "ch": "5", "item": "D092", "rep": 1, "pos": 7}
+{"t": 10152.828005, "type": "release", "id": 613}
+{"t": 10152.858704, "type": "other", "name": "enter", "item": "D092"}
+{"t": 10152.858704, "type": "item", "item": "D092", "rep": 1, "kind": "pw", "text": "flnk2hi5", "chars": "flnk2hi5", "kept": [606, 607, 608, 609, 610, 611, 612, 613], "pressed": [606, 607, 608, 609, 610, 611, 612, 613], "backs": 0, "first": 10149.898466}
+{"t": 10153.962473, "type": "press", "id": 614, "key": "4", "ch": "4", "item": "D024", "rep": 1, "pos": 0}
+{"t": 10154.058305, "type": "release", "id": 614}
+{"t": 10154.290419, "type": "press", "id": 615, "key": "6", "ch": "6", "item": "D024", "rep": 1, "pos": 1}
+{"t": 10154.386243, "type": "release", "id": 615}
+{"t": 10155.394339, "type": "press", "id": 616, "key": "p", "ch": "p", "item": "D024", "rep": 1, "pos": 2}
+{"t": 10155.490656, "type": "release", "id": 616}
+{"t": 10156.538531, "type": "press", "id": 617, "key": "6", "ch": "6", "item": "D024", "rep": 1, "pos": 3}
+{"t": 10156.634506, "type": "release", "id": 617}
+{"t": 10156.762507, "type": "press", "id": 618, "key": "m", "ch": "m", "item": "D024", "rep": 1, "pos": 4}
+{"t": 10156.890369, "type": "release", "id": 618}
+{"t": 10157.612939, "type": "press", "id": 619, "key": "w", "ch": "w", "item": "D024", "rep": 1, "pos": 5}
+{"t": 10157.706367, "type": "release", "id": 619}
+{"t": 10157.73841, "type": "press", "id": 620, "key": "m", "ch": "m", "item": "D024", "rep": 1, "pos": 6}
+{"t": 10157.83436, "type": "release", "id": 620}
+{"t": 10158.29076, "type": "press", "id": 621, "key": "5", "ch": "5", "item": "D024", "rep": 1, "pos": 7}
+{"t": 10158.354331, "type": "release", "id": 621}
+{"t": 10158.386408, "type": "other", "name": "enter", "item": "D024"}
+{"t": 10158.386408, "type": "item", "item": "D024", "rep": 1, "kind": "pw", "text": "46p6mwm5", "chars": "46p6mwm5", "kept": [614, 615, 616, 617, 618, 619, 620, 621], "pressed": [614, 615, 616, 617, 618, 619, 620, 621], "backs": 0, "first": 10153.962473}
+{"t": 10159.692597, "type": "press", "id": 622, "key": "y", "ch": "y", "item": "D088", "rep": 1, "pos": 0}
+{"t": 10159.788486, "type": "release", "id": 622}
+{"t": 10160.21034, "type": "press", "id": 623, "key": "v", "ch": "v", "item": "D088", "rep": 1, "pos": 1}
+{"t": 10160.306334, "type": "release", "id": 623}
+{"t": 10160.762408, "type": "press", "id": 624, "key": "s", "ch": "s", "item": "D088", "rep": 1, "pos": 2}
+{"t": 10160.858325, "type": "release", "id": 624}
+{"t": 10161.122329, "type": "press", "id": 625, "key": "w", "ch": "w", "item": "D088", "rep": 1, "pos": 3}
+{"t": 10161.21833, "type": "release", "id": 625}
+{"t": 10161.482643, "type": "press", "id": 626, "key": "c", "ch": "c", "item": "D088", "rep": 1, "pos": 4}
+{"t": 10161.578363, "type": "release", "id": 626}
+{"t": 10162.06633, "type": "press", "id": 627, "key": "5", "ch": "5", "item": "D088", "rep": 1, "pos": 5}
+{"t": 10162.162429, "type": "release", "id": 627}
+{"t": 10162.586964, "type": "other", "name": "backspace", "item": "D088"}
+{"t": 10162.810444, "type": "press", "id": 628, "key": "6", "ch": "6", "item": "D088", "rep": 1, "pos": 5}
+{"t": 10162.87456, "type": "release", "id": 628}
+{"t": 10162.9144, "type": "press", "id": 629, "key": "0", "ch": "0", "item": "D088", "rep": 1, "pos": 6}
+{"t": 10163.010329, "type": "release", "id": 629}
+{"t": 10163.202406, "type": "press", "id": 630, "key": "z", "ch": "z", "item": "D088", "rep": 1, "pos": 7}
+{"t": 10163.298409, "type": "release", "id": 630}
+{"t": 10163.402511, "type": "other", "name": "enter", "item": "D088"}
+{"t": 10163.402511, "type": "item", "item": "D088", "rep": 1, "kind": "pw", "text": "yvswc60z", "chars": "yvswc60z", "kept": [622, 623, 624, 625, 626, 628, 629, 630], "pressed": [622, 623, 624, 625, 626, 627, 628, 629, 630], "backs": 1, "first": 10159.692597}
+{"t": 10164.346763, "type": "press", "id": 631, "key": "9", "ch": "9", "item": "D002", "rep": 1, "pos": 0}
+{"t": 10164.378301, "type": "release", "id": 631}
+{"t": 10164.474588, "type": "press", "id": 632, "key": "9", "ch": "9", "item": "D002", "rep": 1, "pos": 1}
+{"t": 10164.538293, "type": "release", "id": 632}
+{"t": 10164.634376, "type": "press", "id": 633, "key": "h", "ch": "h", "item": "D002", "rep": 1, "pos": 2}
+{"t": 10164.730389, "type": "release", "id": 633}
+{"t": 10165.842448, "type": "press", "id": 634, "key": "8", "ch": "8", "item": "D002", "rep": 1, "pos": 3}
+{"t": 10165.938403, "type": "release", "id": 634}
+{"t": 10166.298468, "type": "press", "id": 635, "key": "g", "ch": "g", "item": "D002", "rep": 1, "pos": 4}
+{"t": 10166.426338, "type": "release", "id": 635}
+{"t": 10167.170394, "type": "press", "id": 636, "key": "x", "ch": "x", "item": "D002", "rep": 1, "pos": 5}
+{"t": 10167.266415, "type": "release", "id": 636}
+{"t": 10167.402334, "type": "press", "id": 637, "key": "d", "ch": "d", "item": "D002", "rep": 1, "pos": 6}
+{"t": 10167.466548, "type": "release", "id": 637}
+{"t": 10167.626381, "type": "press", "id": 638, "key": "g", "ch": "g", "item": "D002", "rep": 1, "pos": 7}
+{"t": 10167.690578, "type": "release", "id": 638}
+{"t": 10167.794485, "type": "other", "name": "enter", "item": "D002"}
+{"t": 10167.794485, "type": "item", "item": "D002", "rep": 1, "kind": "pw", "text": "99h8gxdg", "chars": "99h8gxdg", "kept": [631, 632, 633, 634, 635, 636, 637, 638], "pressed": [631, 632, 633, 634, 635, 636, 637, 638], "backs": 0, "first": 10164.346763}
+{"t": 10168.867129, "type": "press", "id": 639, "key": "g", "ch": "g", "item": "D059", "rep": 1, "pos": 0}
+{"t": 10168.9304, "type": "release", "id": 639}
+{"t": 10169.682564, "type": "press", "id": 640, "key": "l", "ch": "l", "item": "D059", "rep": 1, "pos": 1}
+{"t": 10169.778302, "type": "release", "id": 640}
+{"t": 10169.938367, "type": "other", "name": "backspace", "item": "D059"}
+{"t": 10170.066306, "type": "press", "id": 641, "key": "1", "ch": "1", "item": "D059", "rep": 1, "pos": 1}
+{"t": 10170.162346, "type": "release", "id": 641}
+{"t": 10170.362363, "type": "press", "id": 642, "key": "m", "ch": "m", "item": "D059", "rep": 1, "pos": 2}
+{"t": 10170.458427, "type": "release", "id": 642}
+{"t": 10171.338317, "type": "press", "id": 643, "key": "7", "ch": "7", "item": "D059", "rep": 1, "pos": 3}
+{"t": 10171.402323, "type": "release", "id": 643}
+{"t": 10171.594362, "type": "press", "id": 644, "key": "t", "ch": "t", "item": "D059", "rep": 1, "pos": 4}
+{"t": 10171.690436, "type": "release", "id": 644}
+{"t": 10172.50647, "type": "press", "id": 645, "key": "g", "ch": "g", "item": "D059", "rep": 1, "pos": 5}
+{"t": 10172.570652, "type": "release", "id": 645}
+{"t": 10172.930376, "type": "press", "id": 646, "key": "z", "ch": "z", "item": "D059", "rep": 1, "pos": 6}
+{"t": 10172.994377, "type": "release", "id": 646}
+{"t": 10173.194534, "type": "press", "id": 647, "key": "0", "ch": "0", "item": "D059", "rep": 1, "pos": 7}
+{"t": 10173.290441, "type": "release", "id": 647}
+{"t": 10173.386454, "type": "other", "name": "enter", "item": "D059"}
+{"t": 10173.386454, "type": "item", "item": "D059", "rep": 1, "kind": "pw", "text": "g1m7tgz0", "chars": "g1m7tgz0", "kept": [639, 641, 642, 643, 644, 645, 646, 647], "pressed": [639, 640, 641, 642, 643, 644, 645, 646, 647], "backs": 1, "first": 10168.867129}
+{"t": 10174.202348, "type": "press", "id": 648, "key": "z", "ch": "z", "item": "D025", "rep": 1, "pos": 0}
+{"t": 10174.298629, "type": "release", "id": 648}
+{"t": 10174.490695, "type": "press", "id": 649, "key": "y", "ch": "y", "item": "D025", "rep": 1, "pos": 1}
+{"t": 10174.554356, "type": "release", "id": 649}
+{"t": 10175.274981, "type": "press", "id": 650, "key": "b", "ch": "b", "item": "D025", "rep": 1, "pos": 2}
+{"t": 10175.370493, "type": "release", "id": 650}
+{"t": 10175.530461, "type": "press", "id": 651, "key": "g", "ch": "g", "item": "D025", "rep": 1, "pos": 3}
+{"t": 10175.594478, "type": "release", "id": 651}
+{"t": 10176.506465, "type": "press", "id": 652, "key": "0", "ch": "0", "item": "D025", "rep": 1, "pos": 4}
+{"t": 10176.602346, "type": "release", "id": 652}
+{"t": 10177.290615, "type": "press", "id": 653, "key": "b", "ch": "b", "item": "D025", "rep": 1, "pos": 5}
+{"t": 10177.354372, "type": "release", "id": 653}
+{"t": 10177.554625, "type": "press", "id": 654, "key": "r", "ch": "r", "item": "D025", "rep": 1, "pos": 6}
+{"t": 10177.618291, "type": "release", "id": 654}
+{"t": 10177.751128, "type": "press", "id": 655, "key": "y", "ch": "y", "item": "D025", "rep": 1, "pos": 7}
+{"t": 10177.842392, "type": "release", "id": 655}
+{"t": 10177.970795, "type": "other", "name": "enter", "item": "D025"}
+{"t": 10177.970795, "type": "item", "item": "D025", "rep": 1, "kind": "pw", "text": "zybg0bry", "chars": "zybg0bry", "kept": [648, 649, 650, 651, 652, 653, 654, 655], "pressed": [648, 649, 650, 651, 652, 653, 654, 655], "backs": 0, "first": 10174.202348}
+{"t": 10179.178485, "type": "press", "id": 656, "key": "6", "ch": "6", "item": "D057", "rep": 1, "pos": 0}
+{"t": 10179.27431, "type": "release", "id": 656}
+{"t": 10179.370342, "type": "press", "id": 657, "key": "m", "ch": "m", "item": "D057", "rep": 1, "pos": 1}
+{"t": 10179.530458, "type": "release", "id": 657}
+{"t": 10179.698434, "type": "press", "id": 658, "key": "x", "ch": "x", "item": "D057", "rep": 1, "pos": 2}
+{"t": 10179.794381, "type": "release", "id": 658}
+{"t": 10179.858407, "type": "press", "id": 659, "key": "x", "ch": "x", "item": "D057", "rep": 1, "pos": 3}
+{"t": 10179.986705, "type": "release", "id": 659}
+{"t": 10180.44244, "type": "press", "id": 660, "key": "2", "ch": "2", "item": "D057", "rep": 1, "pos": 4}
+{"t": 10180.509612, "type": "release", "id": 660}
+{"t": 10180.642315, "type": "press", "id": 661, "key": "8", "ch": "8", "item": "D057", "rep": 1, "pos": 5}
+{"t": 10180.706447, "type": "release", "id": 661}
+{"t": 10180.770424, "type": "press", "id": 662, "key": "1", "ch": "1", "item": "D057", "rep": 1, "pos": 6}
+{"t": 10180.866818, "type": "release", "id": 662}
+{"t": 10180.866997, "type": "press", "id": 663, "key": "9", "ch": "9", "item": "D057", "rep": 1, "pos": 7}
+{"t": 10180.930496, "type": "release", "id": 663}
+{"t": 10181.099116, "type": "other", "name": "enter", "item": "D057"}
+{"t": 10181.099116, "type": "item", "item": "D057", "rep": 1, "kind": "pw", "text": "6mxx2819", "chars": "6mxx2819", "kept": [656, 657, 658, 659, 660, 661, 662, 663], "pressed": [656, 657, 658, 659, 660, 661, 662, 663], "backs": 0, "first": 10179.178485}
+{"t": 10182.042778, "type": "press", "id": 664, "key": "2", "ch": "2", "item": "D104", "rep": 1, "pos": 0}
+{"t": 10182.106334, "type": "release", "id": 664}
+{"t": 10182.202385, "type": "press", "id": 665, "key": "9", "ch": "9", "item": "D104", "rep": 1, "pos": 1}
+{"t": 10182.330379, "type": "release", "id": 665}
+{"t": 10183.082616, "type": "press", "id": 666, "key": "j", "ch": "j", "item": "D104", "rep": 1, "pos": 2}
+{"t": 10183.210405, "type": "release", "id": 666}
+{"t": 10183.538761, "type": "press", "id": 667, "key": "f", "ch": "f", "item": "D104", "rep": 1, "pos": 3}
+{"t": 10183.634354, "type": "release", "id": 667}
+{"t": 10184.546613, "type": "press", "id": 668, "key": "g", "ch": "g", "item": "D104", "rep": 1, "pos": 4}
+{"t": 10184.642335, "type": "release", "id": 668}
+{"t": 10184.706349, "type": "press", "id": 669, "key": "n", "ch": "n", "item": "D104", "rep": 1, "pos": 5}
+{"t": 10184.802468, "type": "release", "id": 669}
+{"t": 10185.199517, "type": "press", "id": 670, "key": "g", "ch": "g", "item": "D104", "rep": 1, "pos": 6}
+{"t": 10185.290417, "type": "release", "id": 670}
+{"t": 10185.354526, "type": "press", "id": 671, "key": "u", "ch": "u", "item": "D104", "rep": 1, "pos": 7}
+{"t": 10185.450511, "type": "release", "id": 671}
+{"t": 10185.554547, "type": "other", "name": "enter", "item": "D104"}
+{"t": 10185.554547, "type": "item", "item": "D104", "rep": 1, "kind": "pw", "text": "29jfgngu", "chars": "29jfgngu", "kept": [664, 665, 666, 667, 668, 669, 670, 671], "pressed": [664, 665, 666, 667, 668, 669, 670, 671], "backs": 0, "first": 10182.042778}
+{"t": 10186.467201, "type": "press", "id": 672, "key": "i", "ch": "i", "item": "D108", "rep": 1, "pos": 0}
+{"t": 10186.562378, "type": "release", "id": 672}
+{"t": 10186.598546, "type": "press", "id": 673, "key": "s", "ch": "s", "item": "D108", "rep": 1, "pos": 1}
+{"t": 10186.658412, "type": "release", "id": 673}
+{"t": 10186.986485, "type": "press", "id": 674, "key": "k", "ch": "k", "item": "D108", "rep": 1, "pos": 2}
+{"t": 10187.082426, "type": "release", "id": 674}
+{"t": 10187.963086, "type": "press", "id": 675, "key": "4", "ch": "4", "item": "D108", "rep": 1, "pos": 3}
+{"t": 10188.058352, "type": "release", "id": 675}
+{"t": 10188.186403, "type": "press", "id": 676, "key": "p", "ch": "p", "item": "D108", "rep": 1, "pos": 4}
+{"t": 10188.282458, "type": "release", "id": 676}
+{"t": 10188.546777, "type": "press", "id": 677, "key": "l", "ch": "l", "item": "D108", "rep": 1, "pos": 5}
+{"t": 10188.644599, "type": "release", "id": 677}
+{"t": 10188.707051, "type": "press", "id": 678, "key": "e", "ch": "e", "item": "D108", "rep": 1, "pos": 6}
+{"t": 10188.804986, "type": "release", "id": 678}
+{"t": 10189.066601, "type": "press", "id": 679, "key": "1", "ch": "1", "item": "D108", "rep": 1, "pos": 7}
+{"t": 10189.163357, "type": "release", "id": 679}
+{"t": 10189.163746, "type": "other", "name": "enter", "item": "D108"}
+{"t": 10189.163746, "type": "item", "item": "D108", "rep": 1, "kind": "pw", "text": "isk4ple1", "chars": "isk4ple1", "kept": [672, 673, 674, 675, 676, 677, 678, 679], "pressed": [672, 673, 674, 675, 676, 677, 678, 679], "backs": 0, "first": 10186.467201}
+{"t": 10190.07458, "type": "press", "id": 680, "key": "d", "ch": "d", "item": "D036", "rep": 1, "pos": 0}
+{"t": 10190.170561, "type": "release", "id": 680}
+{"t": 10190.594414, "type": "press", "id": 681, "key": "6", "ch": "6", "item": "D036", "rep": 1, "pos": 1}
+{"t": 10190.690486, "type": "release", "id": 681}
+{"t": 10190.922354, "type": "press", "id": 682, "key": "3", "ch": "3", "item": "D036", "rep": 1, "pos": 2}
+{"t": 10190.98809, "type": "release", "id": 682}
+{"t": 10191.274375, "type": "press", "id": 683, "key": "e", "ch": "e", "item": "D036", "rep": 1, "pos": 3}
+{"t": 10191.410359, "type": "release", "id": 683}
+{"t": 10191.93323, "type": "press", "id": 684, "key": "o", "ch": "o", "item": "D036", "rep": 1, "pos": 4}
+{"t": 10192.026388, "type": "release", "id": 684}
+{"t": 10192.154402, "type": "press", "id": 685, "key": "u", "ch": "u", "item": "D036", "rep": 1, "pos": 5}
+{"t": 10192.250779, "type": "release", "id": 685}
+{"t": 10192.842488, "type": "press", "id": 686, "key": "s", "ch": "s", "item": "D036", "rep": 1, "pos": 6}
+{"t": 10192.938412, "type": "release", "id": 686}
+{"t": 10193.426401, "type": "press", "id": 687, "key": "6", "ch": "6", "item": "D036", "rep": 1, "pos": 7}
+{"t": 10193.49072, "type": "release", "id": 687}
+{"t": 10193.522774, "type": "other", "name": "enter", "item": "D036"}
+{"t": 10193.522774, "type": "item", "item": "D036", "rep": 1, "kind": "pw", "text": "d63eous6", "chars": "d63eous6", "kept": [680, 681, 682, 683, 684, 685, 686, 687], "pressed": [680, 681, 682, 683, 684, 685, 686, 687], "backs": 0, "first": 10190.07458}
+{"t": 10194.402623, "type": "press", "id": 688, "key": "z", "ch": "z", "item": "D087", "rep": 1, "pos": 0}
+{"t": 10194.498445, "type": "release", "id": 688}
+{"t": 10194.65852, "type": "press", "id": 689, "key": "d", "ch": "d", "item": "D087", "rep": 1, "pos": 1}
+{"t": 10194.754348, "type": "release", "id": 689}
+{"t": 10195.378389, "type": "press", "id": 690, "key": "c", "ch": "c", "item": "D087", "rep": 1, "pos": 2}
+{"t": 10195.474714, "type": "release", "id": 690}
+{"t": 10196.674476, "type": "press", "id": 691, "key": "5", "ch": "5", "item": "D087", "rep": 1, "pos": 3}
+{"t": 10196.738311, "type": "release", "id": 691}
+{"t": 10196.906425, "type": "press", "id": 692, "key": "8", "ch": "8", "item": "D087", "rep": 1, "pos": 4}
+{"t": 10197.002373, "type": "release", "id": 692}
+{"t": 10197.754353, "type": "press", "id": 693, "key": "m", "ch": "m", "item": "D087", "rep": 1, "pos": 5}
+{"t": 10197.850419, "type": "release", "id": 693}
+{"t": 10198.138518, "type": "press", "id": 694, "key": "s", "ch": "s", "item": "D087", "rep": 1, "pos": 6}
+{"t": 10198.202309, "type": "release", "id": 694}
+{"t": 10198.466714, "type": "other", "name": "backspace", "item": "D087"}
+{"t": 10198.594353, "type": "other", "name": "backspace", "item": "D087"}
+{"t": 10198.922355, "type": "press", "id": 695, "key": "f", "ch": "f", "item": "D087", "rep": 1, "pos": 5}
+{"t": 10198.986358, "type": "release", "id": 695}
+{"t": 10199.084528, "type": "press", "id": 696, "key": "s", "ch": "s", "item": "D087", "rep": 1, "pos": 6}
+{"t": 10199.146525, "type": "release", "id": 696}
+{"t": 10199.346521, "type": "other", "name": "backspace", "item": "D087"}
+{"t": 10199.506583, "type": "press", "id": 697, "key": "m", "ch": "m", "item": "D087", "rep": 1, "pos": 6}
+{"t": 10199.602461, "type": "release", "id": 697}
+{"t": 10199.634331, "type": "press", "id": 698, "key": "s", "ch": "s", "item": "D087", "rep": 1, "pos": 7}
+{"t": 10199.706417, "type": "other", "name": "enter", "item": "D087"}
+{"t": 10199.706417, "type": "item", "item": "D087", "rep": 1, "kind": "pw", "text": "zdc58fms", "chars": "zdc58fms", "kept": [688, 689, 690, 691, 692, 695, 697, 698], "pressed": [688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698], "backs": 3, "first": 10194.402623}
+{"t": 10199.738422, "type": "release", "id": 698}
+{"t": 10200.482531, "type": "press", "id": 699, "key": "s", "ch": "s", "item": "D078", "rep": 1, "pos": 0}
+{"t": 10200.546398, "type": "release", "id": 699}
+{"t": 10200.843134, "type": "press", "id": 700, "key": "3", "ch": "3", "item": "D078", "rep": 1, "pos": 1}
+{"t": 10200.938631, "type": "release", "id": 700}
+{"t": 10201.234891, "type": "press", "id": 701, "key": "7", "ch": "7", "item": "D078", "rep": 1, "pos": 2}
+{"t": 10201.237557, "type": "press", "id": 702, "key": "6", "ch": "6", "item": "D078", "rep": 1, "pos": 3}
+{"t": 10201.26634, "type": "release", "id": 702}
+{"t": 10201.298495, "type": "release", "id": 701}
+{"t": 10201.658415, "type": "other", "name": "backspace", "item": "D078"}
+{"t": 10202.698354, "type": "press", "id": 703, "key": "4", "ch": "4", "item": "D078", "rep": 1, "pos": 3}
+{"t": 10202.762689, "type": "release", "id": 703}
+{"t": 10203.346477, "type": "press", "id": 704, "key": "u", "ch": "u", "item": "D078", "rep": 1, "pos": 4}
+{"t": 10203.474784, "type": "release", "id": 704}
+{"t": 10204.450427, "type": "press", "id": 705, "key": "w", "ch": "w", "item": "D078", "rep": 1, "pos": 5}
+{"t": 10204.546392, "type": "release", "id": 705}
+{"t": 10204.682427, "type": "press", "id": 706, "key": "n", "ch": "n", "item": "D078", "rep": 1, "pos": 6}
+{"t": 10204.778373, "type": "release", "id": 706}
+{"t": 10204.938432, "type": "press", "id": 707, "key": "s", "ch": "s", "item": "D078", "rep": 1, "pos": 7}
+{"t": 10205.034406, "type": "release", "id": 707}
+{"t": 10205.138524, "type": "other", "name": "enter", "item": "D078"}
+{"t": 10205.138524, "type": "item", "item": "D078", "rep": 1, "kind": "pw", "text": "s374uwns", "chars": "s374uwns", "kept": [699, 700, 701, 703, 704, 705, 706, 707], "pressed": [699, 700, 701, 702, 703, 704, 705, 706, 707], "backs": 1, "first": 10200.482531}
+{"t": 10205.946435, "type": "press", "id": 708, "key": "r", "ch": "r", "item": "D026", "rep": 1, "pos": 0}
+{"t": 10206.010366, "type": "release", "id": 708}
+{"t": 10206.1787, "type": "press", "id": 709, "key": "f", "ch": "f", "item": "D026", "rep": 1, "pos": 1}
+{"t": 10206.274499, "type": "release", "id": 709}
+{"t": 10207.154437, "type": "press", "id": 710, "key": "0", "ch": "0", "item": "D026", "rep": 1, "pos": 2}
+{"t": 10207.250382, "type": "release", "id": 710}
+{"t": 10207.410489, "type": "press", "id": 711, "key": "o", "ch": "o", "item": "D026", "rep": 1, "pos": 3}
+{"t": 10207.50657, "type": "release", "id": 711}
+{"t": 10207.898456, "type": "press", "id": 712, "key": "q", "ch": "q", "item": "D026", "rep": 1, "pos": 4}
+{"t": 10207.962957, "type": "release", "id": 712}
+{"t": 10208.682386, "type": "press", "id": 713, "key": "7", "ch": "7", "item": "D026", "rep": 1, "pos": 5}
+{"t": 10208.746414, "type": "release", "id": 713}
+{"t": 10208.810463, "type": "press", "id": 714, "key": "7", "ch": "7", "item": "D026", "rep": 1, "pos": 6}
+{"t": 10208.90638, "type": "release", "id": 714}
+{"t": 10209.07436, "type": "press", "id": 715, "key": "x", "ch": "x", "item": "D026", "rep": 1, "pos": 7}
+{"t": 10209.138393, "type": "release", "id": 715}
+{"t": 10209.202432, "type": "other", "name": "enter", "item": "D026"}
+{"t": 10209.202432, "type": "item", "item": "D026", "rep": 1, "kind": "pw", "text": "rf0oq77x", "chars": "rf0oq77x", "kept": [708, 709, 710, 711, 712, 713, 714, 715], "pressed": [708, 709, 710, 711, 712, 713, 714, 715], "backs": 0, "first": 10205.946435}
+{"t": 10209.946436, "type": "press", "id": 716, "key": "e", "ch": "e", "item": "D076", "rep": 1, "pos": 0}
+{"t": 10210.042752, "type": "release", "id": 716}
+{"t": 10210.2426, "type": "press", "id": 717, "key": "g", "ch": "g", "item": "D076", "rep": 1, "pos": 1}
+{"t": 10210.370333, "type": "release", "id": 717}
+{"t": 10210.826495, "type": "press", "id": 718, "key": "k", "ch": "k", "item": "D076", "rep": 1, "pos": 2}
+{"t": 10210.890424, "type": "release", "id": 718}
+{"t": 10210.994385, "type": "press", "id": 719, "key": "r", "ch": "r", "item": "D076", "rep": 1, "pos": 3}
+{"t": 10211.090444, "type": "release", "id": 719}
+{"t": 10211.770489, "type": "press", "id": 720, "key": "j", "ch": "j", "item": "D076", "rep": 1, "pos": 4}
+{"t": 10211.835254, "type": "release", "id": 720}
+{"t": 10212.098433, "type": "press", "id": 721, "key": "1", "ch": "1", "item": "D076", "rep": 1, "pos": 5}
+{"t": 10212.194478, "type": "release", "id": 721}
+{"t": 10213.298468, "type": "press", "id": 722, "key": "i", "ch": "i", "item": "D076", "rep": 1, "pos": 6}
+{"t": 10213.363336, "type": "release", "id": 722}
+{"t": 10213.498475, "type": "press", "id": 723, "key": "c", "ch": "c", "item": "D076", "rep": 1, "pos": 7}
+{"t": 10213.562779, "type": "release", "id": 723}
+{"t": 10213.594418, "type": "other", "name": "enter", "item": "D076"}
+{"t": 10213.594418, "type": "item", "item": "D076", "rep": 1, "kind": "pw", "text": "egkrj1ic", "chars": "egkrj1ic", "kept": [716, 717, 718, 719, 720, 721, 722, 723], "pressed": [716, 717, 718, 719, 720, 721, 722, 723], "backs": 0, "first": 10209.946436}
+{"t": 10214.538697, "type": "press", "id": 724, "key": "q", "ch": "q", "item": "D032", "rep": 1, "pos": 0}
+{"t": 10214.634426, "type": "release", "id": 724}
+{"t": 10214.794452, "type": "press", "id": 725, "key": "z", "ch": "z", "item": "D032", "rep": 1, "pos": 1}
+{"t": 10214.890468, "type": "release", "id": 725}
+{"t": 10215.122406, "type": "press", "id": 726, "key": "3", "ch": "3", "item": "D032", "rep": 1, "pos": 2}
+{"t": 10215.250366, "type": "release", "id": 726}
+{"t": 10216.101061, "type": "press", "id": 727, "key": "i", "ch": "i", "item": "D032", "rep": 1, "pos": 3}
+{"t": 10216.194403, "type": "release", "id": 727}
+{"t": 10216.362957, "type": "press", "id": 728, "key": "e", "ch": "e", "item": "D032", "rep": 1, "pos": 4}
+{"t": 10216.458453, "type": "release", "id": 728}
+{"t": 10217.338574, "type": "press", "id": 729, "key": "h", "ch": "h", "item": "D032", "rep": 1, "pos": 5}
+{"t": 10217.434493, "type": "release", "id": 729}
+{"t": 10217.62649, "type": "press", "id": 730, "key": "x", "ch": "x", "item": "D032", "rep": 1, "pos": 6}
+{"t": 10217.690592, "type": "release", "id": 730}
+{"t": 10218.01846, "type": "press", "id": 731, "key": "k", "ch": "k", "item": "D032", "rep": 1, "pos": 7}
+{"t": 10218.11444, "type": "release", "id": 731}
+{"t": 10218.274438, "type": "other", "name": "enter", "item": "D032"}
+{"t": 10218.274438, "type": "item", "item": "D032", "rep": 1, "kind": "pw", "text": "qz3iehxk", "chars": "qz3iehxk", "kept": [724, 725, 726, 727, 728, 729, 730, 731], "pressed": [724, 725, 726, 727, 728, 729, 730, 731], "backs": 0, "first": 10214.538697}
+{"t": 10219.250446, "type": "press", "id": 732, "key": "n", "ch": "n", "item": "D106", "rep": 1, "pos": 0}
+{"t": 10219.346473, "type": "release", "id": 732}
+{"t": 10219.610457, "type": "press", "id": 733, "key": "v", "ch": "v", "item": "D106", "rep": 1, "pos": 1}
+{"t": 10219.70645, "type": "release", "id": 733}
+{"t": 10220.130613, "type": "press", "id": 734, "key": "k", "ch": "k", "item": "D106", "rep": 1, "pos": 2}
+{"t": 10220.258479, "type": "release", "id": 734}
+{"t": 10220.586511, "type": "press", "id": 735, "key": "n", "ch": "n", "item": "D106", "rep": 1, "pos": 3}
+{"t": 10220.682621, "type": "release", "id": 735}
+{"t": 10220.850651, "type": "press", "id": 736, "key": "m", "ch": "m", "item": "D106", "rep": 1, "pos": 4}
+{"t": 10220.946435, "type": "release", "id": 736}
+{"t": 10221.370417, "type": "other", "name": "backspace", "item": "D106"}
+{"t": 10221.562867, "type": "press", "id": 737, "key": "p", "ch": "p", "item": "D106", "rep": 1, "pos": 4}
+{"t": 10221.626333, "type": "release", "id": 737}
+{"t": 10221.858491, "type": "press", "id": 738, "key": "m", "ch": "m", "item": "D106", "rep": 1, "pos": 5}
+{"t": 10221.954416, "type": "release", "id": 738}
+{"t": 10222.410382, "type": "press", "id": 739, "key": "0", "ch": "0", "item": "D106", "rep": 1, "pos": 6}
+{"t": 10222.506399, "type": "release", "id": 739}
+{"t": 10222.866465, "type": "press", "id": 740, "key": "8", "ch": "8", "item": "D106", "rep": 1, "pos": 7}
+{"t": 10222.962788, "type": "release", "id": 740}
+{"t": 10223.058504, "type": "other", "name": "enter", "item": "D106"}
+{"t": 10223.058504, "type": "item", "item": "D106", "rep": 1, "kind": "pw", "text": "nvknpm08", "chars": "nvknpm08", "kept": [732, 733, 734, 735, 737, 738, 739, 740], "pressed": [732, 733, 734, 735, 736, 737, 738, 739, 740], "backs": 1, "first": 10219.250446}
+{"t": 10223.970509, "type": "press", "id": 741, "key": "o", "ch": "o", "item": "D053", "rep": 1, "pos": 0}
+{"t": 10224.066464, "type": "release", "id": 741}
+{"t": 10224.298551, "type": "press", "id": 742, "key": "g", "ch": "g", "item": "D053", "rep": 1, "pos": 1}
+{"t": 10224.394481, "type": "release", "id": 742}
+{"t": 10225.210557, "type": "press", "id": 743, "key": "6", "ch": "6", "item": "D053", "rep": 1, "pos": 2}
+{"t": 10225.306697, "type": "release", "id": 743}
+{"t": 10225.498513, "type": "press", "id": 744, "key": "i", "ch": "i", "item": "D053", "rep": 1, "pos": 3}
+{"t": 10225.626427, "type": "release", "id": 744}
+{"t": 10225.762907, "type": "press", "id": 745, "key": "i", "ch": "i", "item": "D053", "rep": 1, "pos": 4}
+{"t": 10225.858468, "type": "release", "id": 745}
+{"t": 10226.082538, "type": "press", "id": 746, "key": "o", "ch": "o", "item": "D053", "rep": 1, "pos": 5}
+{"t": 10226.210456, "type": "release", "id": 746}
+{"t": 10226.738393, "type": "press", "id": 747, "key": "6", "ch": "6", "item": "D053", "rep": 1, "pos": 6}
+{"t": 10226.834391, "type": "release", "id": 747}
+{"t": 10226.898668, "type": "press", "id": 748, "key": "p", "ch": "p", "item": "D053", "rep": 1, "pos": 7}
+{"t": 10226.994413, "type": "release", "id": 748}
+{"t": 10227.058446, "type": "other", "name": "enter", "item": "D053"}
+{"t": 10227.058446, "type": "item", "item": "D053", "rep": 1, "kind": "pw", "text": "og6iio6p", "chars": "og6iio6p", "kept": [741, 742, 743, 744, 745, 746, 747, 748], "pressed": [741, 742, 743, 744, 745, 746, 747, 748], "backs": 0, "first": 10223.970509}
+{"t": 10227.874818, "type": "press", "id": 749, "key": "w", "ch": "w", "item": "D058", "rep": 1, "pos": 0}
+{"t": 10228.002469, "type": "release", "id": 749}
+{"t": 10228.266469, "type": "press", "id": 750, "key": "t", "ch": "t", "item": "D058", "rep": 1, "pos": 1}
+{"t": 10228.330449, "type": "release", "id": 750}
+{"t": 10229.074455, "type": "press", "id": 751, "key": "1", "ch": "1", "item": "D058", "rep": 1, "pos": 2}
+{"t": 10229.170482, "type": "release", "id": 751}
+{"t": 10229.498557, "type": "press", "id": 752, "key": "b", "ch": "b", "item": "D058", "rep": 1, "pos": 3}
+{"t": 10229.562722, "type": "release", "id": 752}
+{"t": 10229.63464, "type": "press", "id": 753, "key": "o", "ch": "o", "item": "D058", "rep": 1, "pos": 4}
+{"t": 10229.762603, "type": "release", "id": 753}
+{"t": 10229.922372, "type": "press", "id": 754, "key": "c", "ch": "c", "item": "D058", "rep": 1, "pos": 5}
+{"t": 10230.018407, "type": "release", "id": 754}
+{"t": 10230.538433, "type": "press", "id": 755, "key": "1", "ch": "1", "item": "D058", "rep": 1, "pos": 6}
+{"t": 10230.674898, "type": "release", "id": 755}
+{"t": 10230.675087, "type": "press", "id": 756, "key": "5", "ch": "5", "item": "D058", "rep": 1, "pos": 7}
+{"t": 10230.738428, "type": "release", "id": 756}
+{"t": 10230.8025, "type": "other", "name": "enter", "item": "D058"}
+{"t": 10230.8025, "type": "item", "item": "D058", "rep": 1, "kind": "pw", "text": "wt1boc15", "chars": "wt1boc15", "kept": [749, 750, 751, 752, 753, 754, 755, 756], "pressed": [749, 750, 751, 752, 753, 754, 755, 756], "backs": 0, "first": 10227.874818}
+{"t": 10231.515086, "type": "press", "id": 757, "key": "y", "ch": "y", "item": "D054", "rep": 1, "pos": 0}
+{"t": 10231.518561, "type": "press", "id": 758, "key": "t", "ch": "t", "item": "D054", "rep": 1, "pos": 1}
+{"t": 10231.57931, "type": "release", "id": 757}
+{"t": 10231.579612, "type": "release", "id": 758}
+{"t": 10231.906435, "type": "other", "name": "backspace", "item": "D054"}
+{"t": 10232.076192, "type": "other", "name": "backspace", "item": "D054"}
+{"t": 10232.26641, "type": "other", "name": "backspace", "item": "D054"}
+{"t": 10232.426478, "type": "other", "name": "backspace", "item": "D054"}
+{"t": 10232.626378, "type": "press", "id": 759, "key": "t", "ch": "t", "item": "D054", "rep": 1, "pos": 0}
+{"t": 10232.722893, "type": "release", "id": 759}
+{"t": 10232.723259, "type": "press", "id": 760, "key": "m", "ch": "m", "item": "D054", "rep": 1, "pos": 1}
+{"t": 10232.818548, "type": "release", "id": 760}
+{"t": 10233.506698, "type": "press", "id": 761, "key": "0", "ch": "0", "item": "D054", "rep": 1, "pos": 2}
+{"t": 10233.602428, "type": "release", "id": 761}
+{"t": 10233.954488, "type": "press", "id": 762, "key": "v", "ch": "v", "item": "D054", "rep": 1, "pos": 3}
+{"t": 10234.026545, "type": "release", "id": 762}
+{"t": 10234.44247, "type": "press", "id": 763, "key": "c", "ch": "c", "item": "D054", "rep": 1, "pos": 4}
+{"t": 10234.578641, "type": "release", "id": 763}
+{"t": 10234.706418, "type": "press", "id": 764, "key": "e", "ch": "e", "item": "D054", "rep": 1, "pos": 5}
+{"t": 10234.802437, "type": "release", "id": 764}
+{"t": 10234.930398, "type": "press", "id": 765, "key": "n", "ch": "n", "item": "D054", "rep": 1, "pos": 6}
+{"t": 10235.026348, "type": "release", "id": 765}
+{"t": 10235.5544, "type": "press", "id": 766, "key": "y", "ch": "y", "item": "D054", "rep": 1, "pos": 7}
+{"t": 10235.618375, "type": "release", "id": 766}
+{"t": 10235.65051, "type": "other", "name": "enter", "item": "D054"}
+{"t": 10235.65051, "type": "item", "item": "D054", "rep": 1, "kind": "pw", "text": "tm0vceny", "chars": "tm0vceny", "kept": [759, 760, 761, 762, 763, 764, 765, 766], "pressed": [757, 758, 759, 760, 761, 762, 763, 764, 765, 766], "backs": 4, "first": 10231.515086}
+{"t": 10237.082598, "type": "press", "id": 767, "key": "x", "ch": "x", "item": "D001", "rep": 1, "pos": 0}
+{"t": 10237.210967, "type": "release", "id": 767}
+{"t": 10237.211159, "type": "press", "id": 768, "key": "o", "ch": "o", "item": "D001", "rep": 1, "pos": 1}
+{"t": 10237.306512, "type": "release", "id": 768}
+{"t": 10237.442428, "type": "press", "id": 769, "key": "l", "ch": "l", "item": "D001", "rep": 1, "pos": 2}
+{"t": 10237.570386, "type": "release", "id": 769}
+{"t": 10238.482577, "type": "press", "id": 770, "key": "p", "ch": "p", "item": "D001", "rep": 1, "pos": 3}
+{"t": 10238.546666, "type": "release", "id": 770}
+{"t": 10239.066654, "type": "press", "id": 771, "key": "h", "ch": "h", "item": "D001", "rep": 1, "pos": 4}
+{"t": 10239.100551, "type": "release", "id": 771}
+{"t": 10240.722486, "type": "press", "id": 772, "key": "y", "ch": "y", "item": "D001", "rep": 1, "pos": 5}
+{"t": 10240.818522, "type": "release", "id": 772}
+{"t": 10240.986398, "type": "press", "id": 773, "key": "f", "ch": "f", "item": "D001", "rep": 1, "pos": 6}
+{"t": 10241.052805, "type": "release", "id": 773}
+{"t": 10241.274453, "type": "press", "id": 774, "key": "z", "ch": "z", "item": "D001", "rep": 1, "pos": 7}
+{"t": 10241.346466, "type": "release", "id": 774}
+{"t": 10241.474625, "type": "other", "name": "enter", "item": "D001"}
+{"t": 10241.474625, "type": "item", "item": "D001", "rep": 1, "kind": "pw", "text": "xolphyfz", "chars": "xolphyfz", "kept": [767, 768, 769, 770, 771, 772, 773, 774], "pressed": [767, 768, 769, 770, 771, 772, 773, 774], "backs": 0, "first": 10237.082598}
+{"t": 10242.322444, "type": "press", "id": 775, "key": "3", "ch": "3", "item": "D081", "rep": 1, "pos": 0}
+{"t": 10242.45067, "type": "release", "id": 775}
+{"t": 10242.482485, "type": "press", "id": 776, "key": "0", "ch": "0", "item": "D081", "rep": 1, "pos": 1}
+{"t": 10242.578735, "type": "release", "id": 776}
+{"t": 10242.77897, "type": "press", "id": 777, "key": "q", "ch": "q", "item": "D081", "rep": 1, "pos": 2}
+{"t": 10242.874886, "type": "release", "id": 777}
+{"t": 10243.362644, "type": "other", "name": "backspace", "item": "D081"}
+{"t": 10243.714413, "type": "other", "name": "backspace", "item": "D081"}
+{"t": 10244.274704, "type": "press", "id": 778, "key": "o", "ch": "o", "item": "D081", "rep": 1, "pos": 1}
+{"t": 10244.372376, "type": "release", "id": 778}
+{"t": 10244.690544, "type": "press", "id": 779, "key": "q", "ch": "q", "item": "D081", "rep": 1, "pos": 2}
+{"t": 10244.786438, "type": "release", "id": 779}
+{"t": 10245.602583, "type": "press", "id": 780, "key": "9", "ch": "9", "item": "D081", "rep": 1, "pos": 3}
+{"t": 10245.698428, "type": "release", "id": 780}
+{"t": 10245.898633, "type": "press", "id": 781, "key": "x", "ch": "x", "item": "D081", "rep": 1, "pos": 4}
+{"t": 10245.962642, "type": "release", "id": 781}
+{"t": 10247.034463, "type": "press", "id": 782, "key": "b", "ch": "b", "item": "D081", "rep": 1, "pos": 5}
+{"t": 10247.130453, "type": "release", "id": 782}
+{"t": 10247.490791, "type": "press", "id": 783, "key": "6", "ch": "6", "item": "D081", "rep": 1, "pos": 6}
+{"t": 10247.586523, "type": "release", "id": 783}
+{"t": 10247.650449, "type": "press", "id": 784, "key": "6", "ch": "6", "item": "D081", "rep": 1, "pos": 7}
+{"t": 10247.714735, "type": "release", "id": 784}
+{"t": 10247.78645, "type": "other", "name": "enter", "item": "D081"}
+{"t": 10247.78645, "type": "item", "item": "D081", "rep": 1, "kind": "pw", "text": "3oq9xb66", "chars": "3oq9xb66", "kept": [775, 778, 779, 780, 781, 782, 783, 784], "pressed": [775, 776, 777, 778, 779, 780, 781, 782, 783, 784], "backs": 2, "first": 10242.322444}
+{"t": 10248.762815, "type": "press", "id": 785, "key": "n", "ch": "n", "item": "D033", "rep": 1, "pos": 0}
+{"t": 10248.858576, "type": "release", "id": 785}
+{"t": 10248.890719, "type": "press", "id": 786, "key": "3", "ch": "3", "item": "D033", "rep": 1, "pos": 1}
+{"t": 10248.954457, "type": "release", "id": 786}
+{"t": 10249.082429, "type": "press", "id": 787, "key": "w", "ch": "w", "item": "D033", "rep": 1, "pos": 2}
+{"t": 10249.178978, "type": "release", "id": 787}
+{"t": 10249.250468, "type": "press", "id": 788, "key": "w", "ch": "w", "item": "D033", "rep": 1, "pos": 3}
+{"t": 10249.346572, "type": "release", "id": 788}
+{"t": 10249.474745, "type": "press", "id": 789, "key": "f", "ch": "f", "item": "D033", "rep": 1, "pos": 4}
+{"t": 10249.570395, "type": "release", "id": 789}
+{"t": 10249.802552, "type": "press", "id": 790, "key": "d", "ch": "d", "item": "D033", "rep": 1, "pos": 5}
+{"t": 10249.898363, "type": "release", "id": 790}
+{"t": 10250.450955, "type": "press", "id": 791, "key": "j", "ch": "j", "item": "D033", "rep": 1, "pos": 6}
+{"t": 10250.546503, "type": "release", "id": 791}
+{"t": 10250.650396, "type": "press", "id": 792, "key": "i", "ch": "i", "item": "D033", "rep": 1, "pos": 7}
+{"t": 10250.706383, "type": "release", "id": 792}
+{"t": 10250.810452, "type": "other", "name": "enter", "item": "D033"}
+{"t": 10250.810452, "type": "item", "item": "D033", "rep": 1, "kind": "pw", "text": "n3wwfdji", "chars": "n3wwfdji", "kept": [785, 786, 787, 788, 789, 790, 791, 792], "pressed": [785, 786, 787, 788, 789, 790, 791, 792], "backs": 0, "first": 10248.762815}
+{"t": 10251.658758, "type": "press", "id": 793, "key": "p", "ch": "p", "item": "D075", "rep": 1, "pos": 0}
+{"t": 10251.754912, "type": "release", "id": 793}
+{"t": 10251.755132, "type": "press", "id": 794, "key": "a", "ch": "a", "item": "D075", "rep": 1, "pos": 1}
+{"t": 10251.882437, "type": "release", "id": 794}
+{"t": 10252.530426, "type": "press", "id": 795, "key": "4", "ch": "4", "item": "D075", "rep": 1, "pos": 2}
+{"t": 10252.626441, "type": "release", "id": 795}
+{"t": 10252.794422, "type": "press", "id": 796, "key": "e", "ch": "e", "item": "D075", "rep": 1, "pos": 3}
+{"t": 10252.890432, "type": "release", "id": 796}
+{"t": 10253.314684, "type": "press", "id": 797, "key": "g", "ch": "g", "item": "D075", "rep": 1, "pos": 4}
+{"t": 10253.378696, "type": "release", "id": 797}
+{"t": 10254.29064, "type": "press", "id": 798, "key": "0", "ch": "0", "item": "D075", "rep": 1, "pos": 5}
+{"t": 10254.35443, "type": "release", "id": 798}
+{"t": 10254.450553, "type": "press", "id": 799, "key": "w", "ch": "w", "item": "D075", "rep": 1, "pos": 6}
+{"t": 10254.546586, "type": "release", "id": 799}
+{"t": 10254.682382, "type": "press", "id": 800, "key": "t", "ch": "t", "item": "D075", "rep": 1, "pos": 7}
+{"t": 10254.746453, "type": "release", "id": 800}
+{"t": 10254.842465, "type": "other", "name": "enter", "item": "D075"}
+{"t": 10254.842465, "type": "item", "item": "D075", "rep": 1, "kind": "pw", "text": "pa4eg0wt", "chars": "pa4eg0wt", "kept": [793, 794, 795, 796, 797, 798, 799, 800], "pressed": [793, 794, 795, 796, 797, 798, 799, 800], "backs": 0, "first": 10251.658758}
+{"t": 10255.690521, "type": "press", "id": 801, "key": "d", "ch": "d", "item": "D045", "rep": 1, "pos": 0}
+{"t": 10255.818508, "type": "release", "id": 801}
+{"t": 10256.082463, "type": "press", "id": 802, "key": "5", "ch": "5", "item": "D045", "rep": 1, "pos": 1}
+{"t": 10256.146594, "type": "release", "id": 802}
+{"t": 10256.698436, "type": "press", "id": 803, "key": "s", "ch": "s", "item": "D045", "rep": 1, "pos": 2}
+{"t": 10256.79436, "type": "release", "id": 803}
+{"t": 10256.986505, "type": "press", "id": 804, "key": "o", "ch": "o", "item": "D045", "rep": 1, "pos": 3}
+{"t": 10257.1224, "type": "release", "id": 804}
+{"t": 10257.219059, "type": "press", "id": 805, "key": "b", "ch": "b", "item": "D045", "rep": 1, "pos": 4}
+{"t": 10257.22157, "type": "press", "id": 806, "key": "v", "ch": "v", "item": "D045", "rep": 1, "pos": 5}
+{"t": 10257.252337, "type": "release", "id": 806}
+{"t": 10257.314453, "type": "release", "id": 805}
+{"t": 10257.642499, "type": "other", "name": "backspace", "item": "D045"}
+{"t": 10258.490782, "type": "press", "id": 807, "key": "8", "ch": "8", "item": "D045", "rep": 1, "pos": 5}
+{"t": 10258.620611, "type": "release", "id": 807}
+{"t": 10258.652882, "type": "press", "id": 808, "key": "0", "ch": "0", "item": "D045", "rep": 1, "pos": 6}
+{"t": 10258.746537, "type": "release", "id": 808}
+{"t": 10258.87592, "type": "press", "id": 809, "key": "4", "ch": "4", "item": "D045", "rep": 1, "pos": 7}
+{"t": 10258.970458, "type": "release", "id": 809}
+{"t": 10259.042441, "type": "other", "name": "enter", "item": "D045"}
+{"t": 10259.042441, "type": "item", "item": "D045", "rep": 1, "kind": "pw", "text": "d5sob804", "chars": "d5sob804", "kept": [801, 802, 803, 804, 805, 807, 808, 809], "pressed": [801, 802, 803, 804, 805, 806, 807, 808, 809], "backs": 1, "first": 10255.690521}
+{"t": 10260.050453, "type": "press", "id": 810, "key": "n", "ch": "n", "item": "D011", "rep": 1, "pos": 0}
+{"t": 10260.114447, "type": "release", "id": 810}
+{"t": 10260.244439, "type": "press", "id": 811, "key": "j", "ch": "j", "item": "D011", "rep": 1, "pos": 1}
+{"t": 10260.33836, "type": "release", "id": 811}
+{"t": 10261.346466, "type": "press", "id": 812, "key": "t", "ch": "t", "item": "D011", "rep": 1, "pos": 2}
+{"t": 10261.450994, "type": "release", "id": 812}
+{"t": 10261.451185, "type": "press", "id": 813, "key": "o", "ch": "o", "item": "D011", "rep": 1, "pos": 3}
+{"t": 10261.547025, "type": "release", "id": 813}
+{"t": 10261.54722, "type": "press", "id": 814, "key": "t", "ch": "t", "item": "D011", "rep": 1, "pos": 4}
+{"t": 10261.642409, "type": "release", "id": 814}
+{"t": 10262.162519, "type": "press", "id": 815, "key": "q", "ch": "q", "item": "D011", "rep": 1, "pos": 5}
+{"t": 10262.258563, "type": "release", "id": 815}
+{"t": 10262.386494, "type": "press", "id": 816, "key": "a", "ch": "a", "item": "D011", "rep": 1, "pos": 6}
+{"t": 10262.482444, "type": "release", "id": 816}
+{"t": 10262.618456, "type": "press", "id": 817, "key": "u", "ch": "u", "item": "D011", "rep": 1, "pos": 7}
+{"t": 10262.714412, "type": "release", "id": 817}
+{"t": 10262.778983, "type": "other", "name": "enter", "item": "D011"}
+{"t": 10262.778983, "type": "item", "item": "D011", "rep": 1, "kind": "pw", "text": "njtotqau", "chars": "njtotqau", "kept": [810, 811, 812, 813, 814, 815, 816, 817], "pressed": [810, 811, 812, 813, 814, 815, 816, 817], "backs": 0, "first": 10260.050453}
+{"t": 10263.466552, "type": "press", "id": 818, "key": "s", "ch": "s", "item": "D082", "rep": 1, "pos": 0}
+{"t": 10263.562536, "type": "release", "id": 818}
+{"t": 10263.595869, "type": "press", "id": 819, "key": "a", "ch": "a", "item": "D082", "rep": 1, "pos": 1}
+{"t": 10263.722538, "type": "release", "id": 819}
+{"t": 10263.954396, "type": "press", "id": 820, "key": "2", "ch": "2", "item": "D082", "rep": 1, "pos": 2}
+{"t": 10264.01845, "type": "release", "id": 820}
+{"t": 10264.306496, "type": "press", "id": 821, "key": "h", "ch": "h", "item": "D082", "rep": 1, "pos": 3}
+{"t": 10264.402425, "type": "release", "id": 821}
+{"t": 10264.442507, "type": "press", "id": 822, "key": "a", "ch": "a", "item": "D082", "rep": 1, "pos": 4}
+{"t": 10264.538475, "type": "release", "id": 822}
+{"t": 10264.930555, "type": "press", "id": 823, "key": "f", "ch": "f", "item": "D082", "rep": 1, "pos": 5}
+{"t": 10265.026475, "type": "release", "id": 823}
+{"t": 10265.314525, "type": "press", "id": 824, "key": "h", "ch": "h", "item": "D082", "rep": 1, "pos": 6}
+{"t": 10265.410445, "type": "release", "id": 824}
+{"t": 10265.938819, "type": "press", "id": 825, "key": "0", "ch": "0", "item": "D082", "rep": 1, "pos": 7}
+{"t": 10266.034492, "type": "release", "id": 825}
+{"t": 10266.130715, "type": "other", "name": "enter", "item": "D082"}
+{"t": 10266.130715, "type": "item", "item": "D082", "rep": 1, "kind": "pw", "text": "sa2hafh0", "chars": "sa2hafh0", "kept": [818, 819, 820, 821, 822, 823, 824, 825], "pressed": [818, 819, 820, 821, 822, 823, 824, 825], "backs": 0, "first": 10263.466552}
+{"t": 10267.530452, "type": "press", "id": 826, "key": "u", "ch": "u", "item": "D103", "rep": 1, "pos": 0}
+{"t": 10267.626373, "type": "release", "id": 826}
+{"t": 10268.210651, "type": "press", "id": 827, "key": "3", "ch": "3", "item": "D103", "rep": 1, "pos": 1}
+{"t": 10268.306449, "type": "release", "id": 827}
+{"t": 10268.378849, "type": "press", "id": 828, "key": "u", "ch": "u", "item": "D103", "rep": 1, "pos": 2}
+{"t": 10268.47442, "type": "release", "id": 828}
+{"t": 10268.866506, "type": "press", "id": 829, "key": "x", "ch": "x", "item": "D103", "rep": 1, "pos": 3}
+{"t": 10268.962498, "type": "release", "id": 829}
+{"t": 10269.218487, "type": "press", "id": 830, "key": "3", "ch": "3", "item": "D103", "rep": 1, "pos": 4}
+{"t": 10269.346526, "type": "release", "id": 830}
+{"t": 10269.547119, "type": "press", "id": 831, "key": "z", "ch": "z", "item": "D103", "rep": 1, "pos": 5}
+{"t": 10269.642424, "type": "release", "id": 831}
+{"t": 10269.938442, "type": "press", "id": 832, "key": "5", "ch": "5", "item": "D103", "rep": 1, "pos": 6}
+{"t": 10270.034453, "type": "release", "id": 832}
+{"t": 10270.162692, "type": "press", "id": 833, "key": "m", "ch": "m", "item": "D103", "rep": 1, "pos": 7}
+{"t": 10270.229432, "type": "release", "id": 833}
+{"t": 10270.362988, "type": "other", "name": "enter", "item": "D103"}
+{"t": 10270.362988, "type": "item", "item": "D103", "rep": 1, "kind": "pw", "text": "u3ux3z5m", "chars": "u3ux3z5m", "kept": [826, 827, 828, 829, 830, 831, 832, 833], "pressed": [826, 827, 828, 829, 830, 831, 832, 833], "backs": 0, "first": 10267.530452}
+{"t": 10271.274572, "type": "press", "id": 834, "key": "v", "ch": "v", "item": "D040", "rep": 1, "pos": 0}
+{"t": 10271.338371, "type": "release", "id": 834}
+{"t": 10271.498518, "type": "press", "id": 835, "key": "d", "ch": "d", "item": "D040", "rep": 1, "pos": 1}
+{"t": 10271.594875, "type": "release", "id": 835}
+{"t": 10271.730514, "type": "press", "id": 836, "key": "i", "ch": "i", "item": "D040", "rep": 1, "pos": 2}
+{"t": 10271.826455, "type": "release", "id": 836}
+{"t": 10272.634564, "type": "press", "id": 837, "key": "c", "ch": "c", "item": "D040", "rep": 1, "pos": 3}
+{"t": 10272.730491, "type": "release", "id": 837}
+{"t": 10272.962478, "type": "press", "id": 838, "key": "g", "ch": "g", "item": "D040", "rep": 1, "pos": 4}
+{"t": 10273.058449, "type": "release", "id": 838}
+{"t": 10273.386465, "type": "press", "id": 839, "key": "2", "ch": "2", "item": "D040", "rep": 1, "pos": 5}
+{"t": 10273.482581, "type": "release", "id": 839}
+{"t": 10273.578872, "type": "press", "id": 840, "key": "e", "ch": "e", "item": "D040", "rep": 1, "pos": 6}
+{"t": 10273.674667, "type": "release", "id": 840}
+{"t": 10274.426498, "type": "press", "id": 841, "key": "7", "ch": "7", "item": "D040", "rep": 1, "pos": 7}
+{"t": 10274.490549, "type": "release", "id": 841}
+{"t": 10274.650576, "type": "other", "name": "enter", "item": "D040"}
+{"t": 10274.650576, "type": "item", "item": "D040", "rep": 1, "kind": "pw", "text": "vdicg2e7", "chars": "vdicg2e7", "kept": [834, 835, 836, 837, 838, 839, 840, 841], "pressed": [834, 835, 836, 837, 838, 839, 840, 841], "backs": 0, "first": 10271.274572}
+{"t": 10276.051221, "type": "press", "id": 842, "key": "7", "ch": "7", "item": "D022", "rep": 1, "pos": 0}
+{"t": 10276.154469, "type": "press", "id": 843, "key": "8", "ch": "8", "item": "D022", "rep": 1, "pos": 1}
+{"t": 10276.186466, "type": "release", "id": 842}
+{"t": 10276.250433, "type": "release", "id": 843}
+{"t": 10277.195052, "type": "press", "id": 844, "key": "q", "ch": "q", "item": "D022", "rep": 1, "pos": 2}
+{"t": 10277.290488, "type": "release", "id": 844}
+{"t": 10277.32251, "type": "press", "id": 845, "key": "p", "ch": "p", "item": "D022", "rep": 1, "pos": 3}
+{"t": 10277.418503, "type": "release", "id": 845}
+{"t": 10278.098467, "type": "press", "id": 846, "key": "f", "ch": "f", "item": "D022", "rep": 1, "pos": 4}
+{"t": 10278.234462, "type": "release", "id": 846}
+{"t": 10278.362451, "type": "press", "id": 847, "key": "g", "ch": "g", "item": "D022", "rep": 1, "pos": 5}
+{"t": 10278.458502, "type": "release", "id": 847}
+{"t": 10278.626432, "type": "press", "id": 848, "key": "k", "ch": "k", "item": "D022", "rep": 1, "pos": 6}
+{"t": 10278.722434, "type": "release", "id": 848}
+{"t": 10279.434532, "type": "press", "id": 849, "key": "7", "ch": "7", "item": "D022", "rep": 1, "pos": 7}
+{"t": 10279.530524, "type": "release", "id": 849}
+{"t": 10279.666523, "type": "other", "name": "enter", "item": "D022"}
+{"t": 10279.666523, "type": "item", "item": "D022", "rep": 1, "kind": "pw", "text": "78qpfgk7", "chars": "78qpfgk7", "kept": [842, 843, 844, 845, 846, 847, 848, 849], "pressed": [842, 843, 844, 845, 846, 847, 848, 849], "backs": 0, "first": 10276.051221}
+{"t": 10280.962483, "type": "press", "id": 850, "key": "8", "ch": "8", "item": "D098", "rep": 1, "pos": 0}
+{"t": 10281.034685, "type": "release", "id": 850}
+{"t": 10281.258527, "type": "press", "id": 851, "key": "n", "ch": "n", "item": "D098", "rep": 1, "pos": 1}
+{"t": 10281.322549, "type": "release", "id": 851}
+{"t": 10282.266455, "type": "press", "id": 852, "key": "0", "ch": "0", "item": "D098", "rep": 1, "pos": 2}
+{"t": 10282.362991, "type": "release", "id": 852}
+{"t": 10282.363177, "type": "press", "id": 853, "key": "1", "ch": "1", "item": "D098", "rep": 1, "pos": 3}
+{"t": 10282.458434, "type": "release", "id": 853}
+{"t": 10282.594696, "type": "press", "id": 854, "key": "e", "ch": "e", "item": "D098", "rep": 1, "pos": 4}
+{"t": 10282.690458, "type": "release", "id": 854}
+{"t": 10282.914842, "type": "press", "id": 855, "key": "n", "ch": "n", "item": "D098", "rep": 1, "pos": 5}
+{"t": 10283.010464, "type": "release", "id": 855}
+{"t": 10283.63444, "type": "press", "id": 856, "key": "u", "ch": "u", "item": "D098", "rep": 1, "pos": 6}
+{"t": 10283.73075, "type": "release", "id": 856}
+{"t": 10283.954429, "type": "other", "name": "backspace", "item": "D098"}
+{"t": 10284.124801, "type": "press", "id": 857, "key": "i", "ch": "i", "item": "D098", "rep": 1, "pos": 6}
+{"t": 10284.186477, "type": "release", "id": 857}
+{"t": 10284.674487, "type": "press", "id": 858, "key": "u", "ch": "u", "item": "D098", "rep": 1, "pos": 7}
+{"t": 10284.738472, "type": "release", "id": 858}
+{"t": 10284.898592, "type": "other", "name": "enter", "item": "D098"}
+{"t": 10284.898592, "type": "item", "item": "D098", "rep": 1, "kind": "pw", "text": "8n01eniu", "chars": "8n01eniu", "kept": [850, 851, 852, 853, 854, 855, 857, 858], "pressed": [850, 851, 852, 853, 854, 855, 856, 857, 858], "backs": 1, "first": 10280.962483}
+{"t": 10285.61846, "type": "press", "id": 859, "key": "w", "ch": "w", "item": "D034", "rep": 1, "pos": 0}
+{"t": 10285.714446, "type": "release", "id": 859}
+{"t": 10285.746457, "type": "press", "id": 860, "key": "l", "ch": "l", "item": "D034", "rep": 1, "pos": 1}
+{"t": 10285.84258, "type": "release", "id": 860}
+{"t": 10286.53054, "type": "press", "id": 861, "key": "5", "ch": "5", "item": "D034", "rep": 1, "pos": 2}
+{"t": 10286.628621, "type": "release", "id": 861}
+{"t": 10287.179075, "type": "press", "id": 862, "key": "w", "ch": "w", "item": "D034", "rep": 1, "pos": 3}
+{"t": 10287.242469, "type": "release", "id": 862}
+{"t": 10287.506494, "type": "press", "id": 863, "key": "h", "ch": "h", "item": "D034", "rep": 1, "pos": 4}
+{"t": 10287.602417, "type": "release", "id": 863}
+{"t": 10287.794632, "type": "press", "id": 864, "key": "y", "ch": "y", "item": "D034", "rep": 1, "pos": 5}
+{"t": 10287.858494, "type": "release", "id": 864}
+{"t": 10288.058909, "type": "other", "name": "enter", "item": "D034"}
+{"t": 10289.258715, "type": "press", "id": 865, "key": "7", "ch": "7", "item": "D034", "rep": 1, "pos": 6}
+{"t": 10289.322791, "type": "release", "id": 865}
+{"t": 10289.395394, "type": "press", "id": 866, "key": "k", "ch": "k", "item": "D034", "rep": 1, "pos": 7}
+{"t": 10289.491474, "type": "release", "id": 866}
+{"t": 10289.491725, "type": "other", "name": "enter", "item": "D034"}
+{"t": 10289.491725, "type": "item", "item": "D034", "rep": 1, "kind": "pw", "text": "wl5why7k", "chars": "wl5why7k", "kept": [859, 860, 861, 862, 863, 864, 865, 866], "pressed": [859, 860, 861, 862, 863, 864, 865, 866], "backs": 0, "first": 10285.61846}
+{"t": 10290.434555, "type": "press", "id": 867, "key": "k", "ch": "k", "item": "D012", "rep": 1, "pos": 0}
+{"t": 10290.530562, "type": "release", "id": 867}
+{"t": 10290.986621, "type": "press", "id": 868, "key": "j", "ch": "j", "item": "D012", "rep": 1, "pos": 1}
+{"t": 10291.082425, "type": "release", "id": 868}
+{"t": 10291.410519, "type": "press", "id": 869, "key": "u", "ch": "u", "item": "D012", "rep": 1, "pos": 2}
+{"t": 10291.506573, "type": "release", "id": 869}
+{"t": 10292.386694, "type": "press", "id": 870, "key": "y", "ch": "y", "item": "D012", "rep": 1, "pos": 3}
+{"t": 10292.450472, "type": "release", "id": 870}
+{"t": 10292.643599, "type": "press", "id": 871, "key": "w", "ch": "w", "item": "D012", "rep": 1, "pos": 4}
+{"t": 10292.738402, "type": "release", "id": 871}
+{"t": 10293.2265, "type": "press", "id": 872, "key": "d", "ch": "d", "item": "D012", "rep": 1, "pos": 5}
+{"t": 10293.322455, "type": "release", "id": 872}
+{"t": 10293.586572, "type": "press", "id": 873, "key": "n", "ch": "n", "item": "D012", "rep": 1, "pos": 6}
+{"t": 10293.682468, "type": "release", "id": 873}
+{"t": 10293.819283, "type": "press", "id": 874, "key": "r", "ch": "r", "item": "D012", "rep": 1, "pos": 7}
+{"t": 10293.9144, "type": "release", "id": 874}
+{"t": 10293.978878, "type": "other", "name": "enter", "item": "D012"}
+{"t": 10293.978878, "type": "item", "item": "D012", "rep": 1, "kind": "pw", "text": "kjuywdnr", "chars": "kjuywdnr", "kept": [867, 868, 869, 870, 871, 872, 873, 874], "pressed": [867, 868, 869, 870, 871, 872, 873, 874], "backs": 0, "first": 10290.434555}
+{"t": 10294.954525, "type": "press", "id": 875, "key": "o", "ch": "o", "item": "D096", "rep": 1, "pos": 0}
+{"t": 10295.082438, "type": "release", "id": 875}
+{"t": 10295.242907, "type": "press", "id": 876, "key": "v", "ch": "v", "item": "D096", "rep": 1, "pos": 1}
+{"t": 10295.338523, "type": "release", "id": 876}
+{"t": 10295.834661, "type": "press", "id": 877, "key": "2", "ch": "2", "item": "D096", "rep": 1, "pos": 2}
+{"t": 10295.962405, "type": "release", "id": 877}
+{"t": 10296.026419, "type": "press", "id": 878, "key": "a", "ch": "a", "item": "D096", "rep": 1, "pos": 3}
+{"t": 10296.186504, "type": "release", "id": 878}
+{"t": 10296.81054, "type": "press", "id": 879, "key": "5", "ch": "5", "item": "D096", "rep": 1, "pos": 4}
+{"t": 10296.906424, "type": "release", "id": 879}
+{"t": 10297.09842, "type": "other", "name": "backspace", "item": "D096"}
+{"t": 10297.226556, "type": "press", "id": 880, "key": "4", "ch": "4", "item": "D096", "rep": 1, "pos": 4}
+{"t": 10297.290542, "type": "release", "id": 880}
+{"t": 10297.586469, "type": "press", "id": 881, "key": "s", "ch": "s", "item": "D096", "rep": 1, "pos": 5}
+{"t": 10297.682518, "type": "release", "id": 881}
+{"t": 10297.914578, "type": "press", "id": 882, "key": "1", "ch": "1", "item": "D096", "rep": 1, "pos": 6}
+{"t": 10298.010542, "type": "release", "id": 882}
+{"t": 10298.242569, "type": "press", "id": 883, "key": "z", "ch": "z", "item": "D096", "rep": 1, "pos": 7}
+{"t": 10298.338496, "type": "release", "id": 883}
+{"t": 10298.402487, "type": "other", "name": "enter", "item": "D096"}
+{"t": 10298.402487, "type": "item", "item": "D096", "rep": 1, "kind": "pw", "text": "ov2a4s1z", "chars": "ov2a4s1z", "kept": [875, 876, 877, 878, 880, 881, 882, 883], "pressed": [875, 876, 877, 878, 879, 880, 881, 882, 883], "backs": 1, "first": 10294.954525}
+{"t": 10299.28262, "type": "press", "id": 884, "key": "b", "ch": "b", "item": "D051", "rep": 1, "pos": 0}
+{"t": 10299.38229, "type": "release", "id": 884}
+{"t": 10299.57063, "type": "press", "id": 885, "key": "z", "ch": "z", "item": "D051", "rep": 1, "pos": 1}
+{"t": 10299.666469, "type": "release", "id": 885}
+{"t": 10299.994767, "type": "press", "id": 886, "key": "g", "ch": "g", "item": "D051", "rep": 1, "pos": 2}
+{"t": 10300.090489, "type": "release", "id": 886}
+{"t": 10300.778518, "type": "press", "id": 887, "key": "9", "ch": "9", "item": "D051", "rep": 1, "pos": 3}
+{"t": 10300.874465, "type": "release", "id": 887}
+{"t": 10301.002497, "type": "press", "id": 888, "key": "t", "ch": "t", "item": "D051", "rep": 1, "pos": 4}
+{"t": 10301.098721, "type": "release", "id": 888}
+{"t": 10301.394729, "type": "press", "id": 889, "key": "c", "ch": "c", "item": "D051", "rep": 1, "pos": 5}
+{"t": 10301.490658, "type": "release", "id": 889}
+{"t": 10301.618431, "type": "press", "id": 890, "key": "s", "ch": "s", "item": "D051", "rep": 1, "pos": 6}
+{"t": 10301.682425, "type": "release", "id": 890}
+{"t": 10302.306543, "type": "press", "id": 891, "key": "7", "ch": "7", "item": "D051", "rep": 1, "pos": 7}
+{"t": 10302.370535, "type": "release", "id": 891}
+{"t": 10302.498555, "type": "other", "name": "enter", "item": "D051"}
+{"t": 10302.498555, "type": "item", "item": "D051", "rep": 1, "kind": "pw", "text": "bzg9tcs7", "chars": "bzg9tcs7", "kept": [884, 885, 886, 887, 888, 889, 890, 891], "pressed": [884, 885, 886, 887, 888, 889, 890, 891], "backs": 0, "first": 10299.28262}
+{"t": 10305.504929, "type": "end", "completed": true, "items": 108}

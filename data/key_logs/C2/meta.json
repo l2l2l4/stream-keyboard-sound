@@ -1,0 +1,13 @@
+{
+ "preset": "C2",
+ "order": "shuffled",
+ "presses_per_key": 25,
+ "keys": "0123456789abcdefghijklmnopqrstuvwxyz",
+ "seed": 147725753,
+ "started_at": "2026-12-20T16:44:04",
+ "keyboard": "앱코 CK01TKL",
+ "mic": "JTCM-300 / 윈도우 녹음",
+ "distance_cm": "12",
+ "room": "조용함",
+ "note": "방송하듯 말함"
+}

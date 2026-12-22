@@ -1,0 +1,21 @@
+{
+ "audio_sec": 1781.2,
+ "presses": 900,
+ "clips": 900,
+ "missed": 0,
+ "weak": 105,
+ "missed_keys": "",
+ "clips_per_key_min": 25,
+ "clips_per_key_max": 25,
+ "align_confidence": 15.7,
+ "offset_s": 16.316,
+ "drift_ppm": 4.8,
+ "align_resid_ms": 24.0,
+ "snr_db_median": 16.2,
+ "snr_db_p10": 5.6,
+ "clipped_pct": 0.0,
+ "hold_ms_median": 87,
+ "warnings": [
+  "소음에 묻힌 입력이 105개 (5% 초과)"
+ ]
+}

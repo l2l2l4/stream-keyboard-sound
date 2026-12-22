@@ -1,0 +1,28 @@
+{
+ "audio_sec": 560.4,
+ "presses": 892,
+ "clips": 892,
+ "missed": 0,
+ "weak": 87,
+ "missed_keys": "",
+ "clips_per_key_min": 24,
+ "clips_per_key_max": 28,
+ "align_confidence": 16.8,
+ "align_mode": "기본",
+ "offset_s": 43.941,
+ "drift_ppm": 9.7,
+ "drift_fix_ppm": -23.4,
+ "align_resid_ms": 104.9,
+ "snr_db_median": 13.7,
+ "snr_db_p10": 6.1,
+ "snr_room_db_median": 22.2,
+ "snr_room_db_p10": 15.9,
+ "clipped_pct": 0.0,
+ "hold_ms_median": 96,
+ "quiet_room_10db": 2,
+ "warnings": [
+  "소음에 묻힌 입력이 87개 (5% 초과)",
+  "키 소리가 배경 소음보다 충분히 크지 않음 (중앙값 15dB 미만)",
+  "구간별로 맞춘 위치가 들쭉날쭉함. qc.png 확인 필요"
+ ]
+}

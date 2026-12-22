@@ -1,0 +1,19 @@
+{
+ "audio_sec": 1389.4,
+ "presses": 900,
+ "clips": 900,
+ "missed": 0,
+ "weak": 2,
+ "missed_keys": "",
+ "clips_per_key_min": 25,
+ "clips_per_key_max": 25,
+ "align_confidence": 25.8,
+ "offset_s": 51.638,
+ "drift_ppm": -0.0,
+ "align_resid_ms": 29.9,
+ "snr_db_median": 27.0,
+ "snr_db_p10": 15.6,
+ "clipped_pct": 0.0,
+ "hold_ms_median": 135,
+ "warnings": []
+}

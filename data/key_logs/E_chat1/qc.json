@@ -1,0 +1,23 @@
+{
+ "audio_sec": 437.9,
+ "presses": 1979,
+ "clips": 1979,
+ "missed": 0,
+ "weak": 206,
+ "missed_keys": "",
+ "clips_per_key_min": 1,
+ "clips_per_key_max": 246,
+ "align_confidence": 8.6,
+ "align_mode": "이어 치기",
+ "offset_s": 16.842,
+ "drift_ppm": -0.0,
+ "align_resid_ms": 15.0,
+ "snr_db_median": 12.5,
+ "snr_db_p10": 5.9,
+ "snr_room_db_median": 22.7,
+ "snr_room_db_p10": 16.9,
+ "clipped_pct": 0.0,
+ "hold_ms_median": 89,
+ "quiet_room_10db": 22,
+ "warnings": []
+}

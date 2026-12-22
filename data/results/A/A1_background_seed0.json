@@ -1,0 +1,14 @@
+{
+  "name": "A1_background_seed0",
+  "n": 888,
+  "top1": 0.2432,
+  "ci95": [
+    0.2162,
+    0.2725
+  ],
+  "top5": 0.634,
+  "chance": 0.0278,
+  "sec": 184.4,
+  "epochs": 100,
+  "device": "cuda"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "C2_background_seed0",
+  "n": 888,
+  "top1": 0.0394,
+  "ci95": [
+    0.0285,
+    0.0543
+  ],
+  "top5": 0.1644,
+  "chance": 0.0278,
+  "sec": 412.5,
+  "epochs": 100,
+  "device": "cuda"
+}
